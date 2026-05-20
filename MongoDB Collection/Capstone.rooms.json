@@ -1,0 +1,322 @@
+[{
+  "_id": {
+    "$oid": "6880cbe580b95c255d464143"
+  },
+  "type": "Deluxe",
+  "status": "Available",
+  "floor": 1,
+  "image": "https://kdahweb-static.kokilabenhospital.com/kdah-2019/bed-images/16552019520.jpg",
+  "feature": "Sea view",
+  "description": "A spacious deluxe room on the 1st floor with a beautiful sea view. This single-bed room includes a telephone, television, bedside trolley, cupboard, and an attached bathroom. A comfortable couch is provided for an attendant. Currently available at ₹1500 per day.",
+  "price": 1500,
+  "beds": [
+    {
+      "bedId": "G1-1",
+      "status": "Available"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6880cbe580b95c255d464144"
+  },
+  "type": "Standard",
+  "status": "Available",
+  "floor": 1,
+  "image": "https://kdahweb-static.kokilabenhospital.com/kdah-2019/bed-images/16552017531.jpg",
+  "feature": "Air conditioning",
+  "description": "A cozy standard room on the 1st floor featuring 2 beds, one of which is occupied. The room comes with air conditioning, a common television, telephone extension, bedside trolleys for each bed, and an attached toilet shared between beds. Available bed priced at ₹1000 per day.",
+  "price": 1000,
+  "beds": [
+    {
+      "bedId": "G1-2",
+      "status": "Available"
+    },
+    {
+      "bedId": "G1-3",
+      "status": "Available"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6880cbe580b95c255d464145"
+  },
+  "type": "Suite",
+  "status": "Available",
+  "floor": 2,
+  "image": "https://www.kokilabenhospital.com/images/navi-mumbai/twin_sharing_rooms.jpg",
+  "feature": "Private balcony",
+  "description": "Elegant suite located on the 2nd floor with 3 beds, all currently occupied. Enjoy the privacy of a bathroom and a balcony, plus included amenities like sofa, wardrobe, and minibar. Priced at ₹3000 per day.",
+  "price": 3000,
+  "beds": [
+    {
+      "bedId": "G2-1",
+      "status": "Occupied"
+    },
+    {
+      "bedId": "G2-2",
+      "status": "Available"
+    },
+    {
+      "bedId": "G2-3",
+      "status": "Available"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6880cbe580b95c255d464146"
+  },
+  "type": "Standard",
+  "status": "Available",
+  "floor": 2,
+  "image": "https://kdahweb-static.kokilabenhospital.com/kdah-2019/bed-images/16932054840.jpg",
+  "feature": "Wheelchair accessible",
+  "description": "Wheelchair accessible standard room on the 2nd floor with 2 beds, both available. Includes an attached bathroom and designed for patient comfort. Priced affordably at ₹900 per day.",
+  "price": 900,
+  "beds": [
+    {
+      "bedId": "G2-4",
+      "status": "Available"
+    },
+    {
+      "bedId": "G2-5",
+      "status": "Occupied"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6880cbe580b95c255d464147"
+  },
+  "type": "Deluxe",
+  "status": "Available",
+  "floor": 3,
+  "image": "https://static.bookinghealth.com/uploads/clinics/gallery/m/7299-7653-otr_Depositphotos_251804378_xl-2015-1.jpg",
+  "feature": "Sea view",
+  "description": "Deluxe single-bed room on the 1st floor with sea view and modern conveniences. The bed is currently occupied. Price is ₹1600 per day.",
+  "price": 1600,
+  "beds": [
+    {
+      "bedId": "G3-5",
+      "status": "Available"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6880cbe580b95c255d464148"
+  },
+  "type": "Suite",
+  "status": "Available",
+  "floor": 3,
+  "image": "https://www.practo.com/consumer-ui/_next/image?url=https%3A%2F%2Fimages1-fabric.practo.com%2Fpractices%2F728755%2Fapollo-hospital-bangalore-664da98a94462.png&w=3840&q=75",
+  "feature": "Spa bath",
+  "description": "Spacious suite on the 3rd floor under maintenance, featuring 3 beds and a spa bath for luxurious comfort. Currently unavailable, priced at ₹3500 per day when in service.",
+  "price": 3500,
+  "beds": [
+    {
+      "bedId": "G3-1",
+      "status": "Occupied"
+    },
+    {
+      "bedId": "G3-2",
+      "status": "Occupied"
+    },
+    {
+      "bedId": "G3-3",
+      "status": "Available"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6880cbe580b95c255d464149"
+  },
+  "type": "Standard",
+  "status": "Occupied",
+  "floor": 3,
+  "image": "https://www.arihanthospitals.com/wp-content/uploads/2022/03/162A2390-1.jpg",
+  "feature": "Natural light",
+  "description": "Naturally lit standard room on the 3rd floor with one available bed. Ideal for patients looking for a bright and airy space at ₹950 per day",
+  "price": 950,
+  "beds": [
+    {
+      "bedId": "G3-4",
+      "status": "Occupied"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6880cbe580b95c255d46414a"
+  },
+  "type": "Deluxe",
+  "status": "Available",
+  "floor": 4,
+  "image": "https://www.practo.com/consumer-ui/_next/image?url=https%3A%2F%2Fimages1-fabric.practo.com%2Fmaxcure-hospitals-hyderabad-1468230579-57836bb3d981a.jpg&w=3840&q=75",
+  "feature": "Sea view and balcony",
+  "description": "Deluxe room on the 4th floor with a balcony and sea view. Out of two beds, one is occupied and one is available. Features premium furnishing, priced at ₹1800 per day.",
+  "price": 1800,
+  "beds": [
+    {
+      "bedId": "G4-1",
+      "status": "Available"
+    },
+    {
+      "bedId": "G4-2",
+      "status": "Available"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6880cbe580b95c255d46414b"
+  },
+  "type": "Standard",
+  "status": "Available",
+  "floor": 4,
+  "image": "https://kdahweb-static.kokilabenhospital.com/kdah-2019/bed-images/16552015940.jpg",
+  "feature": "Mini fridge",
+  "description": "Spacious standard room on the 4th floor with 3 available beds. Equipped with mini fridge and free WiFi, ideal for shared accommodation at ₹1100 per day.",
+  "price": 1100,
+  "beds": [
+    {
+      "bedId": "G4-3",
+      "status": "Occupied"
+    },
+    {
+      "bedId": "G4-4",
+      "status": "Available"
+    },
+    {
+      "bedId": "G4-5",
+      "status": "Available"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6880cbe580b95c255d46414c"
+  },
+  "type": "Suite",
+  "status": "Available",
+  "floor": 5,
+  "image": "https://kdahweb-static.kokilabenhospital.com/kdah-2019/product/1660305622.jpg",
+  "feature": "King size beds",
+  "description": "Luxury suite on the 5th floor, fully occupied with 3 king-size beds. Offers a large sitting area and high-end bathroom facilities. Priced at ₹3700 per day.",
+  "price": 3700,
+  "beds": [
+    {
+      "bedId": "G5-1",
+      "status": "Available"
+    },
+    {
+      "bedId": "G5-2",
+      "status": "Occupied"
+    },
+    {
+      "bedId": "G5-3",
+      "status": "Available"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6881c8c570988c6570473072"
+  },
+  "type": "Deluxe",
+  "status": "Available",
+  "floor": 1,
+  "image": "https://www.sakraworldhospital.com/assets/images/accomadation-bnr.png",
+  "feature": "Good ventilation",
+  "description": "A spacious deluxe room on the 1st floor with a beautiful sea view. This single-bed room includes a telephone, television, bedside trolley, cupboard, and an attached bathroom. A comfortable couch is provided for an attendant. Currently available at ₹1500 per day.",
+  "price": 1500,
+  "beds": [
+    {
+      "bedId": "G1-4",
+      "status": "Available"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6884c1bf96a16b7001602f5c"
+  },
+  "type": "Standard",
+  "status": "Available",
+  "floor": 5,
+  "image": "https://vighnahartahospital.in/wp-content/uploads/2024/12/semi-private-1.jpg",
+  "feature": "Having good Equipment in the room",
+  "description": "cost is 1500",
+  "price": 1500,
+  "beds": [
+    {
+      "bedId": "G5-3",
+      "status": "Available"
+    },
+    {
+      "bedId": "G5-4",
+      "status": "Available"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6884fc5796a16b7001602f5d"
+  },
+  "type": "Standard",
+  "status": "Available",
+  "floor": 1,
+  "image": "https://www.jehangirhospital.com/wp-content/uploads/slider28/room-categories_mobilebanner.jpg",
+  "feature": "Air conditioning",
+  "description": "A cozy standard room on the 1st floor featuring 2 beds, one of which is occupied. The room comes with air conditioning, a common television, telephone extension, bedside trolleys for each bed, and an attached toilet shared between beds. Available bed priced at ₹1000 per day.",
+  "price": 1000,
+  "beds": [
+    {
+      "bedId": "G1-5",
+      "status": "Available"
+    },
+    {
+      "bedId": "G1-6",
+      "status": "Available"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6890c18bfd1ac1fbf63d4446"
+  },
+  "type": "Private",
+  "status": "Available",
+  "floor": 5,
+  "image": "https://www.apollohospitals.com/region/noida/wp-content/uploads/2022/09/room.jpg",
+  "feature": "Attached Washroom and will Provide the Wheel Chair for the Patient,good Ventilation",
+  "description": "Naturally lit Private room on the 5rd floor with one available bed. Ideal for patients looking for a bright and airy space at ₹1500 per day",
+  "price": 4000,
+  "beds": [
+    {
+      "bedId": "G5-5",
+      "status": "Available"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6890d1dffd1ac1fbf63d4447"
+  },
+  "type": "Private",
+  "status": "Available",
+  "floor": 5,
+  "image": "https://www.apolloinformationcentre.com/wp-content/uploads/2019/07/mumbai-g5.jpg",
+  "feature": "Attached Washroom and will provide a wheelchair for the patient, good ventilation, privacy for the occupant, emergency nurse call system, television and internet access as available.",
+  "description": "Naturally lit private room on the 5th floor with one available bed. Ideally suited for patients seeking comfort, privacy, and special care. Includes modern amenities and is serviced by round-the-clock nursing staff",
+  "price": 5000,
+  "beds": [
+    {
+      "bedId": "G1-7",
+      "status": "Available"
+    }
+  ]
+}]

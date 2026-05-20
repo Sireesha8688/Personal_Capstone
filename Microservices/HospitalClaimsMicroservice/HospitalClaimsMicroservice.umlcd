@@ -1,0 +1,3018 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<com.yattasolutions.uml.diagrams.classifier:ClassDiagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:com.yattasolutions.uml.diagrams.classifier="http://ns.yatta-solutions.com/umllab/diagrams/classifier/1.1.0" xmi:id="_x3kDYHNQEfCZGI2eLVhxng">
+  <modelElement href="HospitalClaimsMicroservice.uml#_xwi1YHNQEfCZGI2eLVhxng"/>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_ynmZMHNQEfCZGI2eLVhxng" source="_ynnnV3NQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_ydtdYHNQEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_ynmZMXNQEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydtdYnNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_ynnnUHNQEfCZGI2eLVhxng" text=""/>
+    <sourceRole xmi:id="_ynnnUXNQEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydtdYXNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_ynnnUnNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_ynnnU3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_ynnnVHNQEfCZGI2eLVhxng" aggregationKind="NONE" name="mappingMongoConverter" navigable="true">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc6MIHNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_ynnnVXNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_ynnnVnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_yn1CsHNQEfCZGI2eLVhxng" sourceAnchor="521.0,198.0" targetAnchor="527.0,172.0" target="_ypYh4HNQEfCZGI2eLVhxng" source="_yn1pwHNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_ydy88XNQEfCZGI2eLVhxng"/>
+    <bendpoints xmi:id="_KoNLInNUEfCZGI2eLVhxng" sourceX="1200" targetX="2515" targetY="1595"/>
+    <bendpoints xmi:id="_KoNLI3NUEfCZGI2eLVhxng" sourceX="1200" sourceY="-1595" targetX="2515"/>
+    <stereotypes xmi:id="_yn1CsXNQEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydzkAHNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_yn1CsnNQEfCZGI2eLVhxng" text="">
+      <visualProperties xmi:id="_y74AEHNQEfCZGI2eLVhxng" position="-77.0,778.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_yn1Cs3NQEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydy88nNQEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_y73ZAnNQEfCZGI2eLVhxng" position="0.9999999999999929,41.0"/>
+      <visibility xmi:id="_yn1CtHNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yn1CtXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_yn1CtnNQEfCZGI2eLVhxng" aggregationKind="NONE" name="hospitalClaimService" navigable="true">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydTNsHNQEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_y74AEXNQEfCZGI2eLVhxng" position="1.0000000000004547,-90.0"/>
+      <visibility xmi:id="_yn1Ct3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yn1CuHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_yoH9oHNQEfCZGI2eLVhxng" sourceAnchor="267.0,0.0" targetAnchor="399.0,48.0" target="_ypMUoHNQEfCZGI2eLVhxng" source="_yoIksHNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_ydtdY3NQEfCZGI2eLVhxng"/>
+    <bendpoints xmi:id="_KoNLN3NUEfCZGI2eLVhxng" sourceY="-245" targetX="306"/>
+    <stereotypes xmi:id="_yoH9oXNQEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydtdZXNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_yoH9onNQEfCZGI2eLVhxng" text="">
+      <visualProperties xmi:id="_y74nIHNQEfCZGI2eLVhxng" position="-185.99999999999997,2.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_yoH9o3NQEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydtdZHNQEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_y74AEnNQEfCZGI2eLVhxng" position="2.0,-83.0"/>
+      <visibility xmi:id="_yoH9pHNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yoH9pXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_yoH9pnNQEfCZGI2eLVhxng" aggregationKind="NONE" name="notificationService" navigable="true">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc6zMXNQEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_y75OMHNQEfCZGI2eLVhxng" position="65.00000000000003,-51.0"/>
+      <visibility xmi:id="_yoH9p3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yoH9qHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_yoPSYHNQEfCZGI2eLVhxng" sourceAnchor="73.0,0.0" targetAnchor="0.0,108.0" target="_ypMUoHNQEfCZGI2eLVhxng" source="_yoTj0HNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_ydhQIHNQEfCZGI2eLVhxng"/>
+    <bendpoints xmi:id="_KoNLMnNUEfCZGI2eLVhxng" sourceY="-135" targetX="-156"/>
+    <nameVisual xmi:id="_yoRHkHNQEfCZGI2eLVhxng" text="">
+      <visualProperties xmi:id="_y751QXNQEfCZGI2eLVhxng" position="41.0,1.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_yoRHkXNQEfCZGI2eLVhxng" aggregationKind="NONE" name="allNotifications" navigable="true">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yU9xFXNQEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_y751QHNQEfCZGI2eLVhxng" position="1.0,-94.0"/>
+      <visibility xmi:id="_yoRuoHNQEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_yoRHk3NQEfCZGI2eLVhxng" label="1..*" max="-1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_yoRHknNQEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydhQIXNQEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_y751QnNQEfCZGI2eLVhxng" position="-29.0,2.0"/>
+      <visibility xmi:id="_yoRuonNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yoRuoXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_yoS8wHNQEfCZGI2eLVhxng" source="_yoTj0HNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_ydtdZnNQEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_yoS8wXNQEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yduEcHNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_yoS8wnNQEfCZGI2eLVhxng" text=""/>
+    <sourceRole xmi:id="_yoS8w3NQEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydtdZ3NQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yoS8xHNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yoS8xXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_yoS8xnNQEfCZGI2eLVhxng" aggregationKind="NONE" name="_id" navigable="true">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc7aQXNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yoS8x3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yoS8yHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_yoYcUHNQEfCZGI2eLVhxng" sourceAnchor="0.0,222.0" targetAnchor="136.0,276.0" target="_yoa4lHNQEfCZGI2eLVhxng" source="_yotMcHNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_ydvSkXNQEfCZGI2eLVhxng"/>
+    <bendpoints xmi:id="_KoNLJHNUEfCZGI2eLVhxng" sourceX="-938" targetY="1427"/>
+    <stereotypes xmi:id="_yoaRg3NQEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydvSk3NQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_yoaRgHNQEfCZGI2eLVhxng" text="">
+      <visualProperties xmi:id="_y76cUXNQEfCZGI2eLVhxng" position="1.0,-724.0000000000001"/>
+    </nameVisual>
+    <sourceRole xmi:id="_yoaRgXNQEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydvSknNQEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_y76cUHNQEfCZGI2eLVhxng" position="-74.0,-52.0"/>
+      <visibility xmi:id="_yoa4kXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yoa4kHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_yoaRgnNQEfCZGI2eLVhxng" aggregationKind="NONE" name="treatmentDetails" navigable="true">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydQKYXNQEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_y76cUnNQEfCZGI2eLVhxng" position="-105.0,86.0"/>
+      <visibility xmi:id="_yoa4k3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yoa4knNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_yoei8HNQEfCZGI2eLVhxng" sourceAnchor="127.0,0.0" targetAnchor="71.0,0.0" target="_yogYIXNQEfCZGI2eLVhxng" source="_yotMcHNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_ydv5oXNQEfCZGI2eLVhxng"/>
+    <bendpoints xmi:id="_KoNLJXNUEfCZGI2eLVhxng" sourceY="-40" targetX="-448" targetY="509"/>
+    <bendpoints xmi:id="_KoNLJnNUEfCZGI2eLVhxng" sourceX="721" sourceY="-40" targetX="273" targetY="509"/>
+    <bendpoints xmi:id="_KoNLJ3NUEfCZGI2eLVhxng" sourceX="721" sourceY="-581" targetX="273" targetY="-32"/>
+    <bendpoints xmi:id="_KoNLKHNUEfCZGI2eLVhxng" sourceX="448" sourceY="-581" targetY="-32"/>
+    <stereotypes xmi:id="_yofxEnNQEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydv5o3NQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_yofKAHNQEfCZGI2eLVhxng" text="">
+      <visualProperties xmi:id="_y77DYHNQEfCZGI2eLVhxng" position="-42.0,211.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_yofxEHNQEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydv5onNQEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_y76cU3NQEfCZGI2eLVhxng" position="101.0,-91.0"/>
+      <visibility xmi:id="_yofxFHNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yofxE3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_yofxEXNQEfCZGI2eLVhxng" aggregationKind="NONE" name="verifierDocuments" navigable="true">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydRYgXNQEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_y77DYXNQEfCZGI2eLVhxng" position="54.0,-83.0"/>
+      <visibility xmi:id="_yogYIHNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yofxFXNQEfCZGI2eLVhxng" label="1..*" max="-1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_yokpkHNQEfCZGI2eLVhxng" sourceAnchor="0.0,251.0" targetAnchor="264.0,0.0" target="_ypYh4HNQEfCZGI2eLVhxng" source="_yotMcHNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_ydh3MXNQEfCZGI2eLVhxng"/>
+    <bendpoints xmi:id="_KoNLKXNUEfCZGI2eLVhxng" sourceX="-1089" targetX="-634" targetY="1813"/>
+    <bendpoints xmi:id="_KoNLKnNUEfCZGI2eLVhxng" sourceX="-1089" sourceY="-1873" targetX="-634" targetY="-60"/>
+    <bendpoints xmi:id="_KoNLK3NUEfCZGI2eLVhxng" sourceX="-455" sourceY="-1873" targetY="-60"/>
+    <nameVisual xmi:id="_yooT8HNQEfCZGI2eLVhxng" text="">
+      <visualProperties xmi:id="_y77DY3NQEfCZGI2eLVhxng" position="0.9999999999990905,41.000000000000455"/>
+    </nameVisual>
+    <sourceRole xmi:id="_yooT8XNQEfCZGI2eLVhxng" aggregationKind="NONE" name="allClaims" navigable="true">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVGT8HNQEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_y77DYnNQEfCZGI2eLVhxng" position="-62.0,-24.0"/>
+      <visibility xmi:id="_yoo7A3NQEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_yoo7AnNQEfCZGI2eLVhxng" label="1..*" max="-1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_yooT8nNQEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydh3MnNQEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_y77DZHNQEfCZGI2eLVhxng" position="-57.0,-59.0"/>
+      <visibility xmi:id="_yopiEXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yopiEHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_yolQoHNQEfCZGI2eLVhxng" sourceAnchor="0.0,192.0" targetAnchor="264.0,343.0" target="_ypYh4HNQEfCZGI2eLVhxng" source="_yotMcHNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_ydieQHNQEfCZGI2eLVhxng"/>
+    <bendpoints xmi:id="_KoNLLHNUEfCZGI2eLVhxng" sourceX="-455" targetY="1411"/>
+    <nameVisual xmi:id="_yooT83NQEfCZGI2eLVhxng" text="">
+      <visualProperties xmi:id="_y77qcXNQEfCZGI2eLVhxng" position="1.0,-716.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_yooT9HNQEfCZGI2eLVhxng" aggregationKind="NONE" name="claimsWhereInsurerIdIsNull" navigable="true">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVHiEnNQEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_y77qcHNQEfCZGI2eLVhxng" position="-258.0,-51.999999999999986"/>
+      <visibility xmi:id="_yopiE3NQEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_yopiEnNQEfCZGI2eLVhxng" label="1..*" max="-1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_yooT9XNQEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydieQXNQEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_y77qcnNQEfCZGI2eLVhxng" position="-18.0,85.0"/>
+      <visibility xmi:id="_yopiFXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yopiFHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_yolQoXNQEfCZGI2eLVhxng" source="_yotMcHNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_yduEcXNQEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_yoo7AXNQEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydurgHNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_yooT9nNQEfCZGI2eLVhxng" text=""/>
+    <sourceRole xmi:id="_yooT93NQEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yduEcnNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yopiF3NQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yopiFnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_yoo7AHNQEfCZGI2eLVhxng" aggregationKind="NONE" name="_id" navigable="true">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc_EoHNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yopiGXNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yopiGHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_yorXQHNQEfCZGI2eLVhxng" sourceAnchor="0.0,281.0" targetAnchor="3.0,0.0" target="_yo_gUHNQEfCZGI2eLVhxng" source="_yotMcHNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_ydurgXNQEfCZGI2eLVhxng"/>
+    <bendpoints xmi:id="_KoNLLXNUEfCZGI2eLVhxng" sourceX="-1119" targetX="-1608" targetY="705"/>
+    <bendpoints xmi:id="_KoNLLnNUEfCZGI2eLVhxng" sourceX="-1119" sourceY="-1933" targetX="-1608" targetY="-1228"/>
+    <bendpoints xmi:id="_KoNLL3NUEfCZGI2eLVhxng" sourceX="489" sourceY="-1933" targetY="-1228"/>
+    <stereotypes xmi:id="_yorXQXNQEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydvSkHNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_yorXQnNQEfCZGI2eLVhxng" text="">
+      <visualProperties xmi:id="_y77qdHNQEfCZGI2eLVhxng" position="1531.0000000000005,1.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_yorXQ3NQEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydurgnNQEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_y77qc3NQEfCZGI2eLVhxng" position="-16.0,41.0"/>
+      <visibility xmi:id="_yorXRHNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yorXRXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_yorXRnNQEfCZGI2eLVhxng" aggregationKind="NONE" name="preAuthorization" navigable="true">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydQKYHNQEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_y78RgHNQEfCZGI2eLVhxng" position="41.0,-50.000000000000114"/>
+      <visibility xmi:id="_yorXR3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yorXSHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_yoslYHNQEfCZGI2eLVhxng" sourceAnchor="97.0,0.0" targetAnchor="116.0,116.0" target="_yo7O4HNQEfCZGI2eLVhxng" source="_yotMcHNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_ydvSlHNQEfCZGI2eLVhxng"/>
+    <bendpoints xmi:id="_KoNLMHNUEfCZGI2eLVhxng" sourceY="-92" targetX="-1792" targetY="417"/>
+    <bendpoints xmi:id="_KoNLMXNUEfCZGI2eLVhxng" sourceX="1792" sourceY="-92" targetY="417"/>
+    <stereotypes xmi:id="_yoslYXNQEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydv5oHNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_yoslYnNQEfCZGI2eLVhxng" text="">
+      <visualProperties xmi:id="_y78RgnNQEfCZGI2eLVhxng" position="-97.99999999999989,2.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_yoslY3NQEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydvSlXNQEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_y78RgXNQEfCZGI2eLVhxng" position="1.0,-51.0"/>
+      <visibility xmi:id="_yoslZHNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yoslZXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_yoslZnNQEfCZGI2eLVhxng" aggregationKind="NONE" name="finalClaimSettlement" navigable="true">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydQxdHNQEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_y78Rg3NQEfCZGI2eLVhxng" position="-125.0,41.0"/>
+      <visibility xmi:id="_yoslZ3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yoslaHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_ypR0MHNQEfCZGI2eLVhxng" source="_ypYh4HNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_ydsPQHNQEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_ypTCU3NQEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydsPQnNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_ypTCUHNQEfCZGI2eLVhxng" text=""/>
+    <sourceRole xmi:id="_ypTCUXNQEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydsPQXNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_ypUQcXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_ypUQcHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_ypTCUnNQEfCZGI2eLVhxng" aggregationKind="NONE" name="claimsByInsurerStatusApproved" navigable="true">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVJXQXNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_ypU3gXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_ypU3gHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_ypR0MXNQEfCZGI2eLVhxng" source="_ypYh4HNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_yds2UHNQEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_ypTCV3NQEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yds2UnNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_ypTCVHNQEfCZGI2eLVhxng" text=""/>
+    <sourceRole xmi:id="_ypTCVXNQEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yds2UXNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_ypVekHNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_ypU3g3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_ypTCVnNQEfCZGI2eLVhxng" aggregationKind="NONE" name="claimsByInsurerStatusRejected" navigable="true">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVJ-UHNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_ypVeknNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_ypVekXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_ypR0MnNQEfCZGI2eLVhxng" source="_ypYh4HNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_yds2U3NQEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_ypTpYnNQEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yds2VXNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_ypTCWHNQEfCZGI2eLVhxng" text=""/>
+    <sourceRole xmi:id="_ypTpYHNQEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yds2VHNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_ypWFoXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_ypWFoHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_ypTpYXNQEfCZGI2eLVhxng" aggregationKind="NONE" name="approvedPatients" navigable="true">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVJ-UnNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_ypWFo3NQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_ypWFonNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_yprc0HNQEfCZGI2eLVhxng" sourceAnchor="0.0,222.0" targetAnchor="275.0,111.0" target="_ypEY0HNQEfCZGI2eLVhxng" source="_yp3DAHNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_ydv5pHNQEfCZGI2eLVhxng"/>
+    <bendpoints xmi:id="_KoMkEHNUEfCZGI2eLVhxng" sourceX="-730" targetY="1168"/>
+    <stereotypes xmi:id="_ypt5EnNQEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydwgsHNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_yptSAHNQEfCZGI2eLVhxng" text="">
+      <visualProperties xmi:id="_y784kXNQEfCZGI2eLVhxng" position="2.0000000000002274,-594.0000000000005"/>
+    </nameVisual>
+    <sourceRole xmi:id="_ypt5EHNQEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydv5pXNQEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_y784kHNQEfCZGI2eLVhxng" position="-61.0,1.0"/>
+      <visibility xmi:id="_ypyKgXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_ypyKgHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_ypt5EXNQEfCZGI2eLVhxng" aggregationKind="NONE" name="repo" navigable="true">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydRYg3NQEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_y784knNQEfCZGI2eLVhxng" position="2.0,70.00000000000023"/>
+      <visibility xmi:id="_ypyKg3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_ypyKgnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_ypsD4HNQEfCZGI2eLVhxng" sourceAnchor="264.0,0.0" targetAnchor="0.0,78.0" target="_ypMUoHNQEfCZGI2eLVhxng" source="_yp3DAHNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_ydxHwXNQEfCZGI2eLVhxng"/>
+    <bendpoints xmi:id="_KoMkEXNUEfCZGI2eLVhxng" sourceY="-401" targetX="-548"/>
+    <stereotypes xmi:id="_ypt5FnNQEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydxu0HNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_ypt5E3NQEfCZGI2eLVhxng" text="">
+      <visualProperties xmi:id="_y79foXNQEfCZGI2eLVhxng" position="287.0,2.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_ypt5FHNQEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydxHwnNQEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_y79foHNQEfCZGI2eLVhxng" position="1.0,-89.0"/>
+      <visibility xmi:id="_ypyxkXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_ypyxkHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_ypt5FXNQEfCZGI2eLVhxng" aggregationKind="NONE" name="notificationService" navigable="true">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydSmonNQEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_y7-GsHNQEfCZGI2eLVhxng" position="-200.0,-51.0"/>
+      <visibility xmi:id="_ypyxk3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_ypyxknNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:GeneralizationVisual" xmi:id="_ypsq8HNQEfCZGI2eLVhxng" sourceAnchor="0.0,192.0" targetAnchor="294.0,343.0" dashed="true" superClass="_ypYh4HNQEfCZGI2eLVhxng" subClass="_yp3DAHNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_ycRS8HNQEfCZGI2eLVhxng"/>
+    <bendpoints xmi:id="_KoMkEnNUEfCZGI2eLVhxng" sourceX="-367" targetY="861"/>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_yp2b8HNQEfCZGI2eLVhxng" source="_yp3DAHNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_ydwgsXNQEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_yp2b8XNQEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydxHwHNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_yp2b8nNQEfCZGI2eLVhxng" text=""/>
+    <sourceRole xmi:id="_yp2b83NQEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydwgsnNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yp2b9HNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yp2b9XNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_yp2b9nNQEfCZGI2eLVhxng" aggregationKind="NONE" name="reactiveMongoTemplate" navigable="true">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydR_knNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yp2b93NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yp2b-HNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_yqMaMHNQEfCZGI2eLVhxng" sourceAnchor="211.0,176.0" targetAnchor="216.0,96.0" target="_ypHcIHNQEfCZGI2eLVhxng" source="_yqQEkHNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_ydyV4HNQEfCZGI2eLVhxng"/>
+    <bendpoints xmi:id="_KoNLM3NUEfCZGI2eLVhxng" sourceY="87" targetX="-1304" targetY="22"/>
+    <bendpoints xmi:id="_KoNLNHNUEfCZGI2eLVhxng" sourceX="1304" sourceY="87" targetY="22"/>
+    <stereotypes xmi:id="_yqOPYHNQEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydy88HNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_yqNoUHNQEfCZGI2eLVhxng" text="">
+      <visualProperties xmi:id="_y7-twHNQEfCZGI2eLVhxng" position="39.318181818181756,-21.000000000000114"/>
+    </nameVisual>
+    <sourceRole xmi:id="_yqNoUXNQEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydyV4XNQEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_y7-GsXNQEfCZGI2eLVhxng" position="40.5,37.0"/>
+      <visibility xmi:id="_yqO2cXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yqO2cHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_yqNoUnNQEfCZGI2eLVhxng" aggregationKind="NONE" name="notificationRepository" navigable="true">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydSmpXNQEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_y7-twXNQEfCZGI2eLVhxng" position="-366.30000000000007,24.0"/>
+      <visibility xmi:id="_yqO2c3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yqO2cnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:GeneralizationVisual" xmi:id="_yqNBQHNQEfCZGI2eLVhxng" sourceAnchor="0.0,88.0" targetAnchor="0.0,138.0" dashed="true" superClass="_ypMUoHNQEfCZGI2eLVhxng" subClass="_yqQEkHNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_ycUWQXNQEfCZGI2eLVhxng"/>
+    <bendpoints xmi:id="_KoNLNXNUEfCZGI2eLVhxng" sourceX="-15" targetX="-21" targetY="222"/>
+    <bendpoints xmi:id="_KoNLNnNUEfCZGI2eLVhxng" sourceX="-15" sourceY="-222" targetX="-21"/>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_yqyQEHNQEfCZGI2eLVhxng" sourceAnchor="333.0,123.0" targetAnchor="527.0,202.0" target="_ypYh4HNQEfCZGI2eLVhxng" source="_yq6y8HNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_yd0yIHNQEfCZGI2eLVhxng"/>
+    <bendpoints xmi:id="_KoNLIHNUEfCZGI2eLVhxng" sourceX="1701" targetX="2485" targetY="1484"/>
+    <bendpoints xmi:id="_KoNLIXNUEfCZGI2eLVhxng" sourceX="1701" sourceY="-1484" targetX="2485"/>
+    <stereotypes xmi:id="_yqzeM3NQEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yd0yInNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_yqzeMHNQEfCZGI2eLVhxng" text="">
+      <visualProperties xmi:id="_y7_U0HNQEfCZGI2eLVhxng" position="-77.0,-741.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_yqzeMXNQEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yd0yIXNQEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_y7-twnNQEfCZGI2eLVhxng" position="1.0,41.0"/>
+      <visibility xmi:id="_yq2hgXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yq2hgHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_yqzeMnNQEfCZGI2eLVhxng" aggregationKind="NONE" name="hospitalClaimService" navigable="true">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydUb0XNQEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_y7_U0XNQEfCZGI2eLVhxng" position="1.0000000000002274,40.99999999999977"/>
+      <visibility xmi:id="_yq2hg3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yq2hgnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_yq0FQHNQEfCZGI2eLVhxng" source="_yq6y8HNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_yd1ZM3NQEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_yq3IknNQEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yd2AQHNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_yq2hhXNQEfCZGI2eLVhxng" text=""/>
+    <sourceRole xmi:id="_yq3IkHNQEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yd1ZNHNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yq4WsXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yq4WsHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_yq3IkXNQEfCZGI2eLVhxng" aggregationKind="NONE" name="claimObjectId" navigable="true">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydVC4HNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yq4Ws3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yq4WsnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_yq5k0HNQEfCZGI2eLVhxng" source="_yq6y8HNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_yd0LEHNQEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_yq5k0XNQEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yd0LEnNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_yq5k0nNQEfCZGI2eLVhxng" text=""/>
+    <sourceRole xmi:id="_yq5k03NQEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yd0LEXNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yq5k1HNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yq5k1XNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_yq5k1nNQEfCZGI2eLVhxng" aggregationKind="NONE" name="mockMvc" navigable="true">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydT0wHNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yq5k13NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yq5k2HNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_yq6L4HNQEfCZGI2eLVhxng" source="_yq6y8HNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_yd1ZMHNQEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_yq6L4XNQEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yd1ZMnNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_yq6L4nNQEfCZGI2eLVhxng" text=""/>
+    <sourceRole xmi:id="_yq6L43NQEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yd1ZMXNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yq6L5HNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yq6L5XNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_yq6L5nNQEfCZGI2eLVhxng" aggregationKind="NONE" name="mapper" navigable="true">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydUb1HNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yq6L53NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yq6L6HNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_yrKDgHNQEfCZGI2eLVhxng" sourceAnchor="0.0,82.0" targetAnchor="399.0,78.0" target="_ypMUoHNQEfCZGI2eLVhxng" source="_yrPjEHNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_yd2nUXNQEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_yrLRo3NQEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yd2nU3NQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_yrLRoHNQEfCZGI2eLVhxng" text="">
+      <visualProperties xmi:id="_y7_U03NQEfCZGI2eLVhxng" position="-10.0,-21.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_yrLRoXNQEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yd2nUnNQEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_y7_U0nNQEfCZGI2eLVhxng" position="-84.00000000000004,-90.0"/>
+      <visibility xmi:id="_yrNG1HNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yrNG03NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_yrLRonNQEfCZGI2eLVhxng" aggregationKind="NONE" name="notificationService" navigable="true">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydWRAHNQEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_y7_U1HNQEfCZGI2eLVhxng" position="-13.0,2.0"/>
+      <visibility xmi:id="_yrNG1nNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yrNG1XNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_yrKqkHNQEfCZGI2eLVhxng" source="_yrPjEHNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_yd2AQXNQEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_yrNG0nNQEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yd2nUHNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_yrMfwHNQEfCZGI2eLVhxng" text=""/>
+    <sourceRole xmi:id="_yrNG0HNQEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yd2AQnNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yrOU8HNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yrNt43NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_yrNG0XNQEfCZGI2eLVhxng" aggregationKind="NONE" name="mockMvc" navigable="true">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydVp8XNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yrOU8nNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yrOU8XNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_yrLRpHNQEfCZGI2eLVhxng" source="_yrPjEHNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_yd2nVHNQEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_yrNt4nNQEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yd3OYHNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_yrNG2HNQEfCZGI2eLVhxng" text=""/>
+    <sourceRole xmi:id="_yrNt4HNQEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yd2nVXNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yrO8AXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yrO8AHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_yrNt4XNQEfCZGI2eLVhxng" aggregationKind="NONE" name="mapper" navigable="true">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydWRA3NQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yrO8A3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yrO8AnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_yrIOUHNQEfCZGI2eLVhxng" name="Exception">
+    <modelElement href="HospitalClaimsMicroservice.uml#_yc3I0HNQEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_yrIOUXNQEfCZGI2eLVhxng" position="-391.0,-107.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_yrIOUnNQEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc3I0XNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_yrIOU3NQEfCZGI2eLVhxng" label="+"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:InterfaceVisual" xmi:id="_ypEY0HNQEfCZGI2eLVhxng" name="HospitalClaimRepository" associationsIn="_yprc0HNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_yVDQonNQEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_ypEY0XNQEfCZGI2eLVhxng" position="-2196.0,-1853.0" size="313.0,111.0"/>
+    <stereotypes xmi:id="_ypEY0nNQEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVD3sHNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_ypEY03NQEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVEexXNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_ypEY1HNQEfCZGI2eLVhxng" label="+"/>
+    <operations xmi:id="_ypEY1XNQEfCZGI2eLVhxng" name="findByInsurerIdIsNull">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVD3sXNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_ypEY1nNQEfCZGI2eLVhxng" name="StyledElement">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVD3tHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_ypEY13NQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_ypEY2HNQEfCZGI2eLVhxng" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_ypEY2XNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVD3snNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_ypEY2nNQEfCZGI2eLVhxng" name="HospitalClaim">
+          <modelElement href="HospitalClaimsMicroservice.uml#_yVNosHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_ypEY23NQEfCZGI2eLVhxng" name="findByInsurerId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVEewHNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_ypEY3HNQEfCZGI2eLVhxng" name="StyledElement">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVEexHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_ypEY3XNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_ypEY3nNQEfCZGI2eLVhxng" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_ypEY33NQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVEewnNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_ypEY4HNQEfCZGI2eLVhxng" name="HospitalClaim">
+          <modelElement href="HospitalClaimsMicroservice.uml#_yVNosHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_ypEY4XNQEfCZGI2eLVhxng" name="id">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVEewXNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_ypEY4nNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_ypEY43NQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_yoa4lHNQEfCZGI2eLVhxng" name="TreatmentDetails" associationsIn="_yoYcUHNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_yVA0YnNQEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_yoa4lXNQEfCZGI2eLVhxng" position="-2207.0,-1727.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_yoa4lnNQEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVBbcHNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_yoa4l3NQEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVCCgHNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_yoa4mHNQEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_yoa4mXNQEfCZGI2eLVhxng" name="roomId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc9Pc3NQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yoa4mnNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yoa4m3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yoa4nHNQEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yoa4nXNQEfCZGI2eLVhxng" name="bedId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc9PdHNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yoa4nnNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yoa4n3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yoa4oHNQEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yoa4oXNQEfCZGI2eLVhxng" name="isAdmitted">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc92gHNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yoa4onNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yoa4o3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yoa4pHNQEfCZGI2eLVhxng" name="Boolean">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yoa4pXNQEfCZGI2eLVhxng" name="dateOfAdmission">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc92gXNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yoa4pnNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yoa4p3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yoa4qHNQEfCZGI2eLVhxng" name="Date">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycFswHNQEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yoa4qXNQEfCZGI2eLVhxng" name="admissionNotes">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc92gnNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yoa4qnNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yoa4q3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yoa4rHNQEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yoa4rXNQEfCZGI2eLVhxng" name="isDischarged">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc92g3NQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yoa4rnNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yoa4r3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yoa4sHNQEfCZGI2eLVhxng" name="Boolean">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yoa4sXNQEfCZGI2eLVhxng" name="dateOfDischarge">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc92hHNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yoa4snNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yoa4s3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yoa4tHNQEfCZGI2eLVhxng" name="Date">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycFswHNQEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yoa4tXNQEfCZGI2eLVhxng" name="patientPaidNonMedicalExpenses">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc-dkHNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yoa4tnNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yoa4t3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yoa4uHNQEfCZGI2eLVhxng" name="Integer">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yoa4uXNQEfCZGI2eLVhxng" name="hospitalFinalBill">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc-dkXNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yoa4unNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yoa4u3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yoa4vHNQEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yoa4vXNQEfCZGI2eLVhxng" name="hospitalFinalBillAmount">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc-dknNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yoa4vnNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yoa4v3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yoa4wHNQEfCZGI2eLVhxng" name="Integer">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yoa4wXNQEfCZGI2eLVhxng" name="dischargeSummaryUrl">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc-dk3NQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yoa4wnNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yoa4w3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yoa4xHNQEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:InterfaceVisual" xmi:id="_ypYh4HNQEfCZGI2eLVhxng" name="HospitalClaimService" associationsIn="_yokpkHNQEfCZGI2eLVhxng _yolQoHNQEfCZGI2eLVhxng _yn1CsHNQEfCZGI2eLVhxng _yqyQEHNQEfCZGI2eLVhxng" associationsOut="_ypR0MHNQEfCZGI2eLVhxng _ypR0MXNQEfCZGI2eLVhxng _ypR0MnNQEfCZGI2eLVhxng" subclassedBy="_ypsq8HNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_yVFs5XNQEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_ypYh4XNQEfCZGI2eLVhxng" position="-1852.0,-1808.0" size="-1.0,-1.0"/>
+    <visibility xmi:id="_ypYh4nNQEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_ypYh43NQEfCZGI2eLVhxng" name="allClaims">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVGT8HNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_ypYh5HNQEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_ypYh5XNQEfCZGI2eLVhxng" label="1..*" max="-1" min="1"/>
+      <type xmi:id="_ypYh5nNQEfCZGI2eLVhxng" name="HospitalClaim">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVNosHNQEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_ypYh53NQEfCZGI2eLVhxng" name="claimsWhereInsurerIdIsNull">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVHiEnNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_ypYh6HNQEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_ypYh6XNQEfCZGI2eLVhxng" label="1..*" max="-1" min="1"/>
+      <type xmi:id="_ypYh6nNQEfCZGI2eLVhxng" name="HospitalClaim">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVNosHNQEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_ypYh63NQEfCZGI2eLVhxng" name="claimsByInsurerStatusApproved">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVJXQXNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_ypYh7HNQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVJXQnNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_ypYh7XNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_ypYh7nNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_ypYh73NQEfCZGI2eLVhxng" name="Flux">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycJ-MHNQEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_ypYh8HNQEfCZGI2eLVhxng" name="claimsByInsurerStatusRejected">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVJ-UHNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_ypYh8XNQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVJ-UXNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_ypYh8nNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_ypYh83NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_ypYh9HNQEfCZGI2eLVhxng" name="Flux">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycJ-MHNQEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_ypYh9XNQEfCZGI2eLVhxng" name="approvedPatients">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVJ-UnNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_ypYh9nNQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVKlYHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_ypYh93NQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_ypYh-HNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_ypYh-XNQEfCZGI2eLVhxng" name="Flux">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycJ-MHNQEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_ypYh-nNQEfCZGI2eLVhxng" name="getClaimById">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVGT8nNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_ypYh-3NQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVG7AXNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_ypYh_HNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_ypYh_XNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_ypYh_nNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycvNAXNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_ypYh_3NQEfCZGI2eLVhxng" name="Optional">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycJ-NHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_ypYiAHNQEfCZGI2eLVhxng" name="id">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVG7AHNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_ypYiAXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_ypYiAnNQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_ypYiA3NQEfCZGI2eLVhxng" name="deleteClaim">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVG7AnNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_ypYiBHNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_ypYiBXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_ypYiBnNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVHiEXNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_ypYiB3NQEfCZGI2eLVhxng" name="boolean">
+          <modelElement href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_ypYiCHNQEfCZGI2eLVhxng" name="id">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVHiEHNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_ypYiCXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_ypYiCnNQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_ypYiC3NQEfCZGI2eLVhxng" name="getClaimByInsurerId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVHiE3NQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_ypYiDHNQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVIJIHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_ypYiDXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_ypYiDnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_ypYiD3NQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycwbJHNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_ypYiEHNQEfCZGI2eLVhxng" name="Flux">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycJ-MHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_ypYiEXNQEfCZGI2eLVhxng" name="id">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVHiFHNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_ypYiEnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_ypYiE3NQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_ypYiFHNQEfCZGI2eLVhxng" name="getPreAuthInitiatedClaims">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVIJIXNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_ypYiFXNQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVIJI3NQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_ypYiFnNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_ypYiF3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_ypYiGHNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycxCMHNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_ypYiGXNQEfCZGI2eLVhxng" name="Flux">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycJ-MHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_ypYiGnNQEfCZGI2eLVhxng" name="hospitalId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVIJInNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_ypYiG3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_ypYiHHNQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_ypZI8HNQEfCZGI2eLVhxng" name="getAdmittedCustomersClaims">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVIwMHNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_ypZI8XNQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVIwMnNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_ypZI8nNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_ypZI83NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_ypZI9HNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycxCMXNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_ypZI9XNQEfCZGI2eLVhxng" name="Flux">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycJ-MHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_ypZI9nNQEfCZGI2eLVhxng" name="hospitalId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVIwMXNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_ypZI93NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_ypZI-HNQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_ypZI-XNQEfCZGI2eLVhxng" name="getTrackingClaimsByHospitalId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVIwM3NQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_ypZI-nNQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVJXQHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_ypZI-3NQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_ypZI_HNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_ypZI_XNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycxCMnNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_ypZI_nNQEfCZGI2eLVhxng" name="Flux">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycJ-MHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_ypZI_3NQEfCZGI2eLVhxng" name="id">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVIwNHNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_ypZJAHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_ypZJAXNQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_ypZJAnNQEfCZGI2eLVhxng" name="updateRoomBedByClaimId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVKlYXNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_ypZJA3NQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVLMcHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_ypZJBHNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_ypZJBXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_ypZJBnNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycxCM3NQEfCZGI2eLVhxng"/>
+        <type xmi:id="_ypZJB3NQEfCZGI2eLVhxng" name="Mono">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycJ-MnNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_ypZJCHNQEfCZGI2eLVhxng" name="claimId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVKlYnNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_ypZJCXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_ypZJCnNQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_ypZJC3NQEfCZGI2eLVhxng" name="roomId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVKlY3NQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_ypZJDHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_ypZJDXNQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_ypZJDnNQEfCZGI2eLVhxng" name="bedId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVKlZHNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_ypZJD3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_ypZJEHNQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_ypZJEXNQEfCZGI2eLVhxng" name="getClaimByCustomerId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVLMcXNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_ypZJEnNQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVLzgHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_ypZJE3NQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_ypZJFHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_ypZJFXNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycxCNHNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_ypZJFnNQEfCZGI2eLVhxng" name="Optional">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycJ-NHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_ypZJF3NQEfCZGI2eLVhxng" name="customerId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVLMcnNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_ypZJGHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_ypZJGXNQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_ypZJGnNQEfCZGI2eLVhxng" name="getLatestClaimByCustomerId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVLzgXNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_ypZJG3NQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVLzg3NQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_ypZJHHNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_ypZJHXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_ypZJHnNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycxCNXNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_ypZJH3NQEfCZGI2eLVhxng" name="Optional">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycJ-NHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_ypZJIHNQEfCZGI2eLVhxng" name="customerId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVLzgnNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_ypZJIXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_ypZJInNQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_ypZJI3NQEfCZGI2eLVhxng" name="createClaim">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ycKlQ3NQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_ypZJJHNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_ypZJJXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_ypZJJnNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycLMUHNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_ypZJJ3NQEfCZGI2eLVhxng" name="HospitalClaim">
+          <modelElement href="HospitalClaimsMicroservice.uml#_yVNosHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_ypZJKHNQEfCZGI2eLVhxng" name="claim">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycKlRHNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_ypZJKXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_ypZJKnNQEfCZGI2eLVhxng" name="HospitalClaim">
+          <modelElement href="HospitalClaimsMicroservice.uml#_yVNosHNQEfCZGI2eLVhxng"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_ypZJK3NQEfCZGI2eLVhxng" name="updateClaim">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ycv0EHNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_ypZJLHNQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycwbInNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_ypZJLXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_ypZJLnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_ypZJL3NQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycwbI3NQEfCZGI2eLVhxng"/>
+        <type xmi:id="_ypZJMHNQEfCZGI2eLVhxng" name="Mono">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycJ-MnNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_ypZJMXNQEfCZGI2eLVhxng" name="id">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycwbIHNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_ypZJMnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_ypZJM3NQEfCZGI2eLVhxng" name="ObjectId">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycCpdHNQEfCZGI2eLVhxng"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_ypZJNHNQEfCZGI2eLVhxng" name="claimDetails">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycwbIXNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_ypZJNXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_ypZJNnNQEfCZGI2eLVhxng" name="HospitalClaim">
+          <modelElement href="HospitalClaimsMicroservice.uml#_yVNosHNQEfCZGI2eLVhxng"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_yp3DAHNQEfCZGI2eLVhxng" name="HospitalClaimServiceImpl" associationsOut="_yprc0HNQEfCZGI2eLVhxng _ypsD4HNQEfCZGI2eLVhxng _yp2b8HNQEfCZGI2eLVhxng" generalizations="_ypsq8HNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_yVRTEHNQEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_yp3DAXNQEfCZGI2eLVhxng" position="-1191.0,-796.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_yp3DAnNQEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVRTEXNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_yp3DA3NQEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVhxwnNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_yp3DBHNQEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_yp3DBXNQEfCZGI2eLVhxng" name="repo">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydRYg3NQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yp3DBnNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ydR_kHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yp3DB3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yp3DCHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yp3DCXNQEfCZGI2eLVhxng" name="HospitalClaimRepository">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVDQonNQEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yp3DCnNQEfCZGI2eLVhxng" name="reactiveMongoTemplate">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydR_knNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yp3DC3NQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ydSmoHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yp3DDHNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yp3DDXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yp3DDnNQEfCZGI2eLVhxng" name="ReactiveMongoTemplate">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycPdwnNQEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yp3DD3NQEfCZGI2eLVhxng" name="notificationService">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydSmonNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yp3DEHNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ydSmo3NQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yp3DEXNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yp3DEnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yp3DE3NQEfCZGI2eLVhxng" name="NotificationService">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yU9KAnNQEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_yp3DFHNQEfCZGI2eLVhxng" name="getAllClaims">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVShMHNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yp3DFXNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVTIQHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yp3DFnNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yp3DF3NQEfCZGI2eLVhxng" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_yp3DGHNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVShMXNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yp3DGXNQEfCZGI2eLVhxng" name="HospitalClaim">
+          <modelElement href="HospitalClaimsMicroservice.uml#_yVNosHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_yp3DGnNQEfCZGI2eLVhxng" name="getClaimById">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVTIQnNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yp3DG3NQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVTvUHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_yp3DHHNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVTvUXNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yp3DHXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yp3DHnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yp3DH3NQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycyQUHNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yp3DIHNQEfCZGI2eLVhxng" name="Optional">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycJ-NHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_yp3DIXNQEfCZGI2eLVhxng" name="id">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVTIQ3NQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yp3DInNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yp3DI3NQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_yp3DJHNQEfCZGI2eLVhxng" name="createClaimApprovedNotification">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVUWYXNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yp3DJXNQEfCZGI2eLVhxng" name="StyledElement">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVU9cXNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yp3DJnNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yp3DJ3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <parameters xmi:id="_yp3DKHNQEfCZGI2eLVhxng" name="patientId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVU9cHNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yp3DKXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yp3DKnNQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_yp3DK3NQEfCZGI2eLVhxng" name="deleteClaim">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVVkgHNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yp3DLHNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVWLkHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yp3DLXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yp3DLnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yp3DL3NQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVVkgnNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yp3DMHNQEfCZGI2eLVhxng" name="boolean">
+          <modelElement href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_yp3DMXNQEfCZGI2eLVhxng" name="id">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVVkgXNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yp3DMnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yp3DM3NQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_yp3DNHNQEfCZGI2eLVhxng" name="getClaimsWhereInsurerIdIsNull">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVWLknNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yp3DNXNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVXZsHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yp3DNnNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yp3DN3NQEfCZGI2eLVhxng" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_yp3DOHNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVWyoHNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yp3DOXNQEfCZGI2eLVhxng" name="HospitalClaim">
+          <modelElement href="HospitalClaimsMicroservice.uml#_yVNosHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_yp3DOnNQEfCZGI2eLVhxng" name="getClaimByInsurerId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVXZsnNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yp3DO3NQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVYn0HNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_yp3DPHNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVYn0XNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yp3DPXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yp3DPnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yp3DP3NQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yczedXNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yp3DQHNQEfCZGI2eLVhxng" name="Flux">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycJ-MHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_yp3DQXNQEfCZGI2eLVhxng" name="id">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVYAwHNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yp3DQnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yp3DQ3NQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_yp3DRHNQEfCZGI2eLVhxng" name="getTrackingClaimsByHospitalId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVZO4XNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yp3DRXNQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVZ18HNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_yp3DRnNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVZ18XNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yp3DR3NQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yp3DSHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yp3DSXNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yczednNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yp3DSnNQEfCZGI2eLVhxng" name="Flux">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycJ-MHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_yp3DS3NQEfCZGI2eLVhxng" name="id">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVZO4nNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yp3DTHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yp3DTXNQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_yp3DTnNQEfCZGI2eLVhxng" name="getPreAuthInitiatedClaims">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVadAHNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yp3DT3NQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVadAnNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_yp3DUHNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVbEEHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yp3DUXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yp3DUnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yp3DU3NQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yc0FgHNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yp3DVHNQEfCZGI2eLVhxng" name="Flux">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycJ-MHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_yp3DVXNQEfCZGI2eLVhxng" name="hospitalId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVadAXNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yp3DVnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yp3DV3NQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_yp3DWHNQEfCZGI2eLVhxng" name="getAdmittedCustomersClaims">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVbEEnNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yp3DWXNQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVbrIHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_yp3DWnNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVbrIXNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yp3DW3NQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yp3DXHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yp3DXXNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yc0FgXNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yp3DXnNQEfCZGI2eLVhxng" name="Flux">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycJ-MHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_yp3DX3NQEfCZGI2eLVhxng" name="hospitalId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVbEE3NQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yp3DYHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yp3DYXNQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_yp3DYnNQEfCZGI2eLVhxng" name="getClaimsByInsurerStatusApproved">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVbrI3NQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yp3DY3NQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVbrJHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_yp3DZHNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVcSMHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yp3DZXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yp3DZnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yp3DZ3NQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yc0FgnNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yp3DaHNQEfCZGI2eLVhxng" name="Flux">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycJ-MHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_yp3DaXNQEfCZGI2eLVhxng" name="getClaimsByInsurerStatusRejected">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVcSMnNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yp3DanNQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVcSM3NQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_yp3Da3NQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVc5QHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yp3DbHNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yp3DbXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yp3DbnNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yc0Fg3NQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yp3Db3NQEfCZGI2eLVhxng" name="Flux">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycJ-MHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_yp3DcHNQEfCZGI2eLVhxng" name="getApprovedPatients">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVc5QnNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yp3DcXNQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVdgUHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_yp3DcnNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVeHYHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yp3Dc3NQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yp3DdHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yp3DdXNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yc0FhHNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yp3DdnNQEfCZGI2eLVhxng" name="Flux">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycJ-MHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_yp3Dd3NQEfCZGI2eLVhxng" name="updateRoomBedByClaimId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVeucHNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yp3DeHNQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVfVgHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_yp3DeXNQEfCZGI2eLVhxng" name="StyledElement">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVfVgXNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yp3DenNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yp3De3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yp3DfHNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yc0FhXNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yp3DfXNQEfCZGI2eLVhxng" name="Mono">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycJ-MnNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_yp3DfnNQEfCZGI2eLVhxng" name="claimId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVeucXNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yp3Df3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yp3DgHNQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_yp3DgXNQEfCZGI2eLVhxng" name="roomId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVeucnNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yp3DgnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yp3Dg3NQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_yp3DhHNQEfCZGI2eLVhxng" name="bedId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVeuc3NQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yp3DhXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yp3DhnNQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_yp3Dh3NQEfCZGI2eLVhxng" name="getClaimByCustomerId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVf8kHNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yp3DiHNQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVgjoHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_yp3DiXNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVgjoXNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yp3DinNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yp3Di3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yp3DjHNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yc0FhnNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yp3DjXNQEfCZGI2eLVhxng" name="Optional">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycJ-NHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_yp3DjnNQEfCZGI2eLVhxng" name="customerId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVf8kXNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yp3Dj3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yp3DkHNQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_yp3DkXNQEfCZGI2eLVhxng" name="getLatestClaimByCustomerId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVhKsXNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yp3DknNQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVhKs3NQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_yp3Dk3NQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVhxwHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yp3DlHNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yp3DlXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yp3DlnNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yc0Fh3NQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yp3Dl3NQEfCZGI2eLVhxng" name="Optional">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycJ-NHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_yp3DmHNQEfCZGI2eLVhxng" name="customerId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVhKsnNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yp3DmXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yp3DmnNQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_yp3Dm3NQEfCZGI2eLVhxng" name="createClaim">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ycR6AHNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yp3DnHNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycR6A3NQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yp3DnXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yp3DnnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yp3Dn3NQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycR6AnNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yp3DoHNQEfCZGI2eLVhxng" name="HospitalClaim">
+          <modelElement href="HospitalClaimsMicroservice.uml#_yVNosHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_yp3DoXNQEfCZGI2eLVhxng" name="claim">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycR6AXNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yp3DonNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yp3Do3NQEfCZGI2eLVhxng" name="HospitalClaim">
+          <modelElement href="HospitalClaimsMicroservice.uml#_yVNosHNQEfCZGI2eLVhxng"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_yp3DpHNQEfCZGI2eLVhxng" name="updateClaim">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ycy3YHNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yp3DpXNQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycy3Y3NQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_yp3DpnNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycy3ZXNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yp3Dp3NQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yp3DqHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yp3DqXNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycy3ZHNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yp3DqnNQEfCZGI2eLVhxng" name="Mono">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycJ-MnNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_yp3Dq3NQEfCZGI2eLVhxng" name="id">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycy3YXNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yp3DrHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yp3DrXNQEfCZGI2eLVhxng" name="ObjectId">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycCpdHNQEfCZGI2eLVhxng"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_yp3DrnNQEfCZGI2eLVhxng" name="claimDetails">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycy3YnNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yp3Dr3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yp3DsHNQEfCZGI2eLVhxng" name="HospitalClaim">
+          <modelElement href="HospitalClaimsMicroservice.uml#_yVNosHNQEfCZGI2eLVhxng"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_yp3DsXNQEfCZGI2eLVhxng" name="createDischargeNotification">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yczecXNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yp3DsnNQEfCZGI2eLVhxng" name="StyledElement">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yczedHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yp3Ds3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yp3DtHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <parameters xmi:id="_yp3DtXNQEfCZGI2eLVhxng" name="patientId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yczecnNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yp3DtnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yp3Dt3NQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_yp3DuHNQEfCZGI2eLVhxng" name="dischargeDate">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yczec3NQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yp3DuXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yp3DunNQEfCZGI2eLVhxng" name="Date">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycFswHNQEfCZGI2eLVhxng"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_yogYIXNQEfCZGI2eLVhxng" name="VerifierDocument" associationsIn="_yoei8HNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_yVCpkHNQEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_yogYInNQEfCZGI2eLVhxng" position="-629.0,-795.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_yogYI3NQEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVCpkXNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_yogYJHNQEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVDQoHNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_yogYJXNQEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_yogYJnNQEfCZGI2eLVhxng" name="fileName">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc-dlHNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yogYJ3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yogYKHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yogYKXNQEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yogYKnNQEfCZGI2eLVhxng" name="fileUrl">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc-dlXNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yogYK3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yogYLHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yogYLXNQEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_yo_gUHNQEfCZGI2eLVhxng" name="PreAuthorization" associationsIn="_yorXQHNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_yVANUHNQEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_yo_gUXNQEfCZGI2eLVhxng" position="-647.0,-670.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_yo_gUnNQEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVANUXNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_yo_gU3NQEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVA0YHNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_yo_gVHNQEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_yo_gVXNQEfCZGI2eLVhxng" name="responseDateTime">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc9PcHNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yo_gVnNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yo_gV3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yo_gWHNQEfCZGI2eLVhxng" name="Date">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycFswHNQEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yo_gWXNQEfCZGI2eLVhxng" name="approvedAmount">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc9PcXNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yo_gWnNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yo_gW3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yo_gXHNQEfCZGI2eLVhxng" name="Integer">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yo_gXXNQEfCZGI2eLVhxng" name="insurerComments">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc9PcnNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yo_gXnNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yo_gX3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yo_gYHNQEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_yqvz0HNQEfCZGI2eLVhxng" name="HospitalClaimsMicroserviceApplicationTests">
+    <modelElement href="HospitalClaimsMicroservice.uml#_yU2cUHNQEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_yqwa4HNQEfCZGI2eLVhxng" position="-647.0,-532.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_yqwa4XNQEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yU2cVHNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_yqwa4nNQEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yU3DY3NQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_yqwa43NQEfCZGI2eLVhxng" label="~"/>
+    <operations xmi:id="_yqwa5HNQEfCZGI2eLVhxng" name="contextLoads">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yU3DYHNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yqwa5XNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yU3DYXNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yqwa5nNQEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_yqwa53NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_ynfrgHNQEfCZGI2eLVhxng" name="HospitalClaimsMicroserviceApplication">
+    <modelElement href="HospitalClaimsMicroservice.uml#_yUwVsHNQEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_ynfrgXNQEfCZGI2eLVhxng" position="-647.0,-429.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_ynfrgnNQEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yUw8wHNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_ynfrg3NQEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yUzZAHNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_ynfrhHNQEfCZGI2eLVhxng" label="+"/>
+    <operations xmi:id="_ynfrhXNQEfCZGI2eLVhxng" name="main" staticOperation="true">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yUxj0HNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_ynfrhnNQEfCZGI2eLVhxng" name="StyledElement">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yUyK4XNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_ynfrh3NQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_ynfriHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <parameters xmi:id="_ynfriXNQEfCZGI2eLVhxng" name="args">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yUyK4HNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_ynfrinNQEfCZGI2eLVhxng" label="1..*" max="-1" min="1"/>
+        <type xmi:id="_ynfri3NQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_yq6y8HNQEfCZGI2eLVhxng" name="HospitalClaimControllerTest" associationsOut="_yqyQEHNQEfCZGI2eLVhxng _yq0FQHNQEfCZGI2eLVhxng _yq5k0HNQEfCZGI2eLVhxng _yq6L4HNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_yV160HNQEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_yq6y8XNQEfCZGI2eLVhxng" position="-874.0,-245.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_yq6y8nNQEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yV2h43NQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_yq6y83NQEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yV_EwHNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_yq6y9HNQEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_yq6y9XNQEfCZGI2eLVhxng" name="mockMvc">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydT0wHNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yq6y9nNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ydT0wXNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yq6y93NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yq6y-HNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yq6y-XNQEfCZGI2eLVhxng" name="MockMvc">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycdgMXNQEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yq6y-nNQEfCZGI2eLVhxng" name="hospitalClaimService">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydUb0XNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yq6y-3NQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ydUb0nNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yq6y_HNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yq6y_XNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yq6y_nNQEfCZGI2eLVhxng" name="HospitalClaimService">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVFs5XNQEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yq6y_3NQEfCZGI2eLVhxng" name="mapper">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydUb1HNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yq6zAHNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yq6zAXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yq6zAnNQEfCZGI2eLVhxng" name="ObjectMapper">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycQr43NQEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yq6zA3NQEfCZGI2eLVhxng" defaultValue="&quot;689214cd7488a9d028027e5e&quot;" name="claimId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydUb1XNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yq6zBHNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yq6zBXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yq6zBnNQEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yq6zB3NQEfCZGI2eLVhxng" defaultValue="new ObjectId(claimId)" name="claimObjectId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydVC4HNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yq6zCHNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yq6zCXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yq6zCnNQEfCZGI2eLVhxng" name="ObjectId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycCpdHNQEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yq6zC3NQEfCZGI2eLVhxng" defaultValue="&quot;688708e7b3d48ebb31c28161&quot;" name="hospitalId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydVC4nNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yq6zDHNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yq6zDXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yq6zDnNQEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yq6zD3NQEfCZGI2eLVhxng" defaultValue="&quot;687a017c3e994f1ed3ce17d3&quot;" name="insurerId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydVC5HNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yq6zEHNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yq6zEXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yq6zEnNQEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yq6zE3NQEfCZGI2eLVhxng" defaultValue="&quot;6880cbe580b95c255d464144&quot;" name="roomId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydVC5nNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yq6zFHNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yq6zFXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yq6zFnNQEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yq6zF3NQEfCZGI2eLVhxng" defaultValue="&quot;G1-2&quot;" name="bedId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydVC6HNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yq6zGHNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yq6zGXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yq6zGnNQEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_yq6zG3NQEfCZGI2eLVhxng" name="setUp">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yV3I8HNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yq6zHHNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yV3I8XNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yq6zHXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yq6zHnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_yq6zH3NQEfCZGI2eLVhxng" name="testGetAllClaims">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yV3wAHNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yq6zIHNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yV3wAXNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yq6zIXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yq6zInNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_yq6zI3NQEfCZGI2eLVhxng" name="testGetClaimById_Found">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yV4XEHNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yq6zJHNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yV4XEXNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yq6zJXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yq6zJnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_yq6zJ3NQEfCZGI2eLVhxng" name="testGetClaimById_NotFound">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yV4-IHNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yq6zKHNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yV4-IXNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yq6zKXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yq6zKnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_yq6zK3NQEfCZGI2eLVhxng" name="testCreateClaim">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yV5lMHNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yq6zLHNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yV5lMXNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yq6zLXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yq6zLnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_yq6zL3NQEfCZGI2eLVhxng" name="testDeleteClaim_Success">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yV6MQHNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yq6zMHNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yV6MQXNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yq6zMXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yq6zMnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_yq6zM3NQEfCZGI2eLVhxng" name="testDeleteClaim_NotFound">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yV6zUHNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yq6zNHNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yV6zUXNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yq6zNXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yq6zNnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_yq6zN3NQEfCZGI2eLVhxng" name="testGetClaimsWithNoInsurer">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yV6zU3NQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yq6zOHNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yV6zVHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yq6zOXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yq6zOnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_yq6zO3NQEfCZGI2eLVhxng" name="testGetCurrentRoomBedForClaim_Found">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yV8BcHNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yq6zPHNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yV8BcXNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yq6zPXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yq6zPnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_yq6zP3NQEfCZGI2eLVhxng" name="testGetCurrentRoomBedForClaim_NotFound">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yV8Bc3NQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yq6zQHNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yV8ogHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yq6zQXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yq6zQnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_yq6zQ3NQEfCZGI2eLVhxng" name="testGetClaimByCustomerId_Found">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yV8ognNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yq6zRHNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yV9PkHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yq6zRXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yq6zRnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_yq6zR3NQEfCZGI2eLVhxng" name="testGetClaimByCustomerId_NotFound">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yV9PknNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yq6zSHNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yV92oHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yq6zSXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yq6zSnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_yq6zS3NQEfCZGI2eLVhxng" name="testGetLatestClaimByCustomerId_Found">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yV92onNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yq6zTHNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yV92o3NQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yq6zTXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yq6zTnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_yq6zT3NQEfCZGI2eLVhxng" name="testGetLatestClaimByCustomerId_NotFound">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yV92pXNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yq6zUHNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yV-dsHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yq6zUXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yq6zUnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_yq6zU3NQEfCZGI2eLVhxng" name="testGetDischargeStatusByClaimId_Found">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yV-dsnNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yq6zVHNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yV-ds3NQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yq6zVXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yq6zVnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_yq6zV3NQEfCZGI2eLVhxng" name="testGetDischargeStatusByClaimId_NotFound">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yV-dtXNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yq6zWHNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yV-dtnNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yq6zWXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yq6zWnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_yn1pwHNQEfCZGI2eLVhxng" name="HospitalClaimController" associationsOut="_yn1CsHNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_yVn4YHNQEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_yn1pwXNQEfCZGI2eLVhxng" position="-531.0,-239.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_yn1pwnNQEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVn4YXNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_yn1pw3NQEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVy3hXNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_yn1pxHNQEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_yn1pxXNQEfCZGI2eLVhxng" name="hospitalClaimService">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydTNsHNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yn1pxnNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ydTNsXNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yn1px3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yn1pyHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yn1pyXNQEfCZGI2eLVhxng" name="HospitalClaimService">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVFs5XNQEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_yn1pynNQEfCZGI2eLVhxng" name="getAllClaims">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVofcHNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yn1py3NQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVofc3NQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yn1pzHNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yn1pzXNQEfCZGI2eLVhxng" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_yn1pznNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVofcXNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yn1pz3NQEfCZGI2eLVhxng" name="HospitalClaim">
+          <modelElement href="HospitalClaimsMicroservice.uml#_yVNosHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_yn1p0HNQEfCZGI2eLVhxng" name="getClaimById">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVofdnNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yn1p0XNQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVpGgXNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_yn1p0nNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVpGhHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yn1p03NQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yn1p1HNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yn1p1XNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yc1ToHNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yn1p1nNQEfCZGI2eLVhxng" name="ResponseEntity">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycDQgXNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_yn1p13NQEfCZGI2eLVhxng" name="id">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVpGgHNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yn1p2HNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yn1p2XNQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_yn1p2nNQEfCZGI2eLVhxng" name="deleteClaim">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVptkHNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yn1p23NQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVptknNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_yn1p3HNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVqUonNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yn1p3XNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yn1p3nNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yn1p33NQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yc1To3NQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yn1p4HNQEfCZGI2eLVhxng" name="ResponseEntity">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycDQgXNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_yn1p4XNQEfCZGI2eLVhxng" name="id">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVptkXNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yn1p4nNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yn1p43NQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_yn1p5HNQEfCZGI2eLVhxng" name="getClaimsWithNoInsurer">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVqUpXNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yn1p5XNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVqUqHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yn1p5nNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yn1p53NQEfCZGI2eLVhxng" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_yn1p6HNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVqUpnNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yn1p6XNQEfCZGI2eLVhxng" name="HospitalClaim">
+          <modelElement href="HospitalClaimsMicroservice.uml#_yVNosHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_yn1p6nNQEfCZGI2eLVhxng" name="getClaimByInsurerId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVq7snNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yn1p63NQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVq7tHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_yn1p7HNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVriw3NQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yn1p7XNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yn1p7nNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yn1p73NQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yc1TpHNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yn1p8HNQEfCZGI2eLVhxng" name="Flux">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycJ-MHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_yn1p8XNQEfCZGI2eLVhxng" name="id">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVq7s3NQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yn1p8nNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yn1p83NQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_yn1p9HNQEfCZGI2eLVhxng" name="getPreAuthInitiatedClaims">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVrixnNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yn1p9XNQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVsJ0HNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_yn1p9nNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVsJ1XNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yn1p93NQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yn1p-HNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yn1p-XNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yc1TpXNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yn1p-nNQEfCZGI2eLVhxng" name="Flux">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycJ-MHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_yn1p-3NQEfCZGI2eLVhxng" name="hospitalId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVrix3NQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yn1p_HNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yn1p_XNQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_yn1p_nNQEfCZGI2eLVhxng" name="getAdmittedCustomersClaims">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVsJ2HNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yn1p_3NQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVsw4HNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_yn1qAHNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVsw5XNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yn1qAXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yn1qAnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yn1qA3NQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yc1TpnNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yn1qBHNQEfCZGI2eLVhxng" name="Flux">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycJ-MHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_yn1qBXNQEfCZGI2eLVhxng" name="hospitalId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVsJ2XNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yn1qBnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yn1qB3NQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_yn1qCHNQEfCZGI2eLVhxng" name="getTrackingClaimsByHospitalId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVtX8HNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yn1qCXNQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVtX8nNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_yn1qCnNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVt_AHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yn1qC3NQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yn1qDHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yn1qDXNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yc16sHNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yn1qDnNQEfCZGI2eLVhxng" name="Flux">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycJ-MHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_yn1qD3NQEfCZGI2eLVhxng" name="hospitalId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVtX8XNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yn1qEHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yn1qEXNQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_yn1qEnNQEfCZGI2eLVhxng" name="getClaimsInsurerApproved">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVt_A3NQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yn1qE3NQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVt_BHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_yn1qFHNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVumEHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yn1qFXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yn1qFnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yn1qF3NQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yc16sXNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yn1qGHNQEfCZGI2eLVhxng" name="Flux">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycJ-MHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_yn1qGXNQEfCZGI2eLVhxng" name="getApprovedPatientList">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVumE3NQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yn1qGnNQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVumFHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_yn1qG3NQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVvNIHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yn1qHHNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yn1qHXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yn1qHnNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yc16snNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yn1qH3NQEfCZGI2eLVhxng" name="Flux">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycJ-MHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_yn1qIHNQEfCZGI2eLVhxng" name="updateRoomBedForClaim">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVvNI3NQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yn1qIXNQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVvNJ3NQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_yn1qInNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVv0NnNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yn1qI3NQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yn1qJHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yn1qJXNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yc16s3NQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yn1qJnNQEfCZGI2eLVhxng" name="Mono">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycJ-MnNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_yn1qJ3NQEfCZGI2eLVhxng" name="claimId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVvNJHNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yn1qKHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yn1qKXNQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_yn1qKnNQEfCZGI2eLVhxng" name="roomId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVvNJXNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yn1qK3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yn1qLHNQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_yn1qLXNQEfCZGI2eLVhxng" name="bedId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVvNJnNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yn1qLnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yn1qL3NQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_yn1qMHNQEfCZGI2eLVhxng" name="getCurrentRoomBedForClaim">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVwbQHNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yn1qMXNQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVwbQnNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_yn1qMnNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVwbRXNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yn1qM3NQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yn1qNHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yn1qNXNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yc16tHNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yn1qNnNQEfCZGI2eLVhxng" name="ResponseEntity">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycDQgXNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_yn1qN3NQEfCZGI2eLVhxng" name="claimId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVwbQXNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yn1qOHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yn1qOXNQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_yn1qOnNQEfCZGI2eLVhxng" name="getClaimByCustomerId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVxCUXNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yn1qO3NQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVxCU3NQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_yn1qPHNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVxpYHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yn1qPXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yn1qPnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yn1qP3NQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yc16tXNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yn1qQHNQEfCZGI2eLVhxng" name="ResponseEntity">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycDQgXNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_yn1qQXNQEfCZGI2eLVhxng" name="customerId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVxCUnNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yn1qQnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yn1qQ3NQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_yn1qRHNQEfCZGI2eLVhxng" name="getLatestClaimByCustomerId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVxpY3NQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yn1qRXNQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVxpZXNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_yn1qRnNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVyQcnNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yn1qR3NQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yn1qSHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yn1qSXNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yc16tnNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yn1qSnNQEfCZGI2eLVhxng" name="ResponseEntity">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycDQgXNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_yn1qS3NQEfCZGI2eLVhxng" name="customerId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVxpZHNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yn1qTHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yn1qTXNQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_yn1qTnNQEfCZGI2eLVhxng" name="getDischargeStatusByClaimId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVyQdXNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yn1qT3NQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVyQd3NQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_yn1qUHNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVy3gnNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yn1qUXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yn1qUnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yn1qU3NQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yc16t3NQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yn1qVHNQEfCZGI2eLVhxng" name="ResponseEntity">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycDQgXNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_yn1qVXNQEfCZGI2eLVhxng" name="claimId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVyQdnNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yn1qVnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yn1qV3NQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_yn1qWHNQEfCZGI2eLVhxng" name="createClaim">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ycVkYnNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yn1qWXNQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycWLcHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_yn1qWnNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycWLc3NQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yn1qW3NQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yn1qXHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yn1qXXNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yc1ToXNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yn1qXnNQEfCZGI2eLVhxng" name="ResponseEntity">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycDQgXNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_yn1qX3NQEfCZGI2eLVhxng" name="claim">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycVkY3NQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yn1qYHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yn1qYXNQEfCZGI2eLVhxng" name="HospitalClaim">
+          <modelElement href="HospitalClaimsMicroservice.uml#_yVNosHNQEfCZGI2eLVhxng"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_yn1qYnNQEfCZGI2eLVhxng" name="updateClaim">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ycWygHNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yn1qY3NQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycWyg3NQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_yn1qZHNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycXZknNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yn1qZXNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yn1qZnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yn1qZ3NQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yc1TonNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yn1qaHNQEfCZGI2eLVhxng" name="Mono">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycJ-MnNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_yn1qaXNQEfCZGI2eLVhxng" name="id">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycWygXNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yn1qanNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yn1qa3NQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_yn1qbHNQEfCZGI2eLVhxng" name="claim">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycWygnNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yn1qbXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yn1qbnNQEfCZGI2eLVhxng" name="HospitalClaim">
+          <modelElement href="HospitalClaimsMicroservice.uml#_yVNosHNQEfCZGI2eLVhxng"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_yotMcHNQEfCZGI2eLVhxng" name="HospitalClaim" associationsOut="_yoYcUHNQEfCZGI2eLVhxng _yoei8HNQEfCZGI2eLVhxng _yokpkHNQEfCZGI2eLVhxng _yolQoHNQEfCZGI2eLVhxng _yolQoXNQEfCZGI2eLVhxng _yorXQHNQEfCZGI2eLVhxng _yoslYHNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_yVNosHNQEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_yotMcXNQEfCZGI2eLVhxng" position="-1133.0,-246.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_yotMcnNQEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVNosXNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_yotMc3NQEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVPd4HNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_yotMdHNQEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_yotMdXNQEfCZGI2eLVhxng" name="_id">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc_EoHNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yotMdnNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yc_EoXNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yotMd3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yotMeHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yotMeXNQEfCZGI2eLVhxng" name="ObjectId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycCpdHNQEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yotMenNQEfCZGI2eLVhxng" name="hospitalId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc_Eo3NQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yotMe3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yotMfHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yotMfXNQEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yotMfnNQEfCZGI2eLVhxng" name="customerName">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc_EpHNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yotMf3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yotMgHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yotMgXNQEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yotMgnNQEfCZGI2eLVhxng" name="customerAadharNumber">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc_EpXNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yotMg3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yotMhHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yotMhXNQEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yotMhnNQEfCZGI2eLVhxng" name="customerId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc_rsHNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yotMh3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yotMiHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yotMiXNQEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yotMinNQEfCZGI2eLVhxng" name="treatmentOffered">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc_rsXNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yotMi3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yotMjHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yotMjXNQEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yotMjnNQEfCZGI2eLVhxng" name="claimTypeId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc_rsnNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yotMj3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yotMkHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yotMkXNQEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yotMknNQEfCZGI2eLVhxng" name="estimatedCostToHospital">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc_rs3NQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yotMk3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yotMlHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yotMlXNQEfCZGI2eLVhxng" name="Integer">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yotMlnNQEfCZGI2eLVhxng" name="hospitalStatus">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydASwHNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yotMl3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yotMmHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yotMmXNQEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yotMmnNQEfCZGI2eLVhxng" name="insurerId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydASwXNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yotMm3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yotMnHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yotMnXNQEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yotMnnNQEfCZGI2eLVhxng" name="insurerStatus">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydPjUHNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yotMn3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yotMoHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yotMoXNQEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yotMonNQEfCZGI2eLVhxng" name="preAuthorization">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydQKYHNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yotMo3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yotMpHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yotMpXNQEfCZGI2eLVhxng" name="PreAuthorization">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVANUHNQEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yotMpnNQEfCZGI2eLVhxng" name="treatmentDetails">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydQKYXNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yotMp3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yotMqHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yotMqXNQEfCZGI2eLVhxng" name="TreatmentDetails">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVA0YnNQEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yotMqnNQEfCZGI2eLVhxng" name="verifierAssigned">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydQxcHNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yotMq3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yotMrHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yotMrXNQEfCZGI2eLVhxng" name="Boolean">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yotMrnNQEfCZGI2eLVhxng" name="verifierId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydQxcXNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yotMr3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yotMsHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yotMsXNQEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yotMsnNQEfCZGI2eLVhxng" name="verifierComments">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydQxcnNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yotMs3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yotMtHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yotMtXNQEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yotMtnNQEfCZGI2eLVhxng" name="verifierStatus">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydQxc3NQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yotMt3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yotMuHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yotMuXNQEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yotMunNQEfCZGI2eLVhxng" name="finalClaimSettlement">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydQxdHNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yotMu3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yotMvHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yotMvXNQEfCZGI2eLVhxng" name="FinalClaimSettlement">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yU8i8HNQEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yotMvnNQEfCZGI2eLVhxng" name="hospitalReRaiseClaimMessage">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydQxdXNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yotMv3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yotMwHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yotMwXNQEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yotMwnNQEfCZGI2eLVhxng" name="createdAt">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydQxdnNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yotMw3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yotMxHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yotMxXNQEfCZGI2eLVhxng" name="Date">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycFswHNQEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yotMxnNQEfCZGI2eLVhxng" name="updatedAt">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydRYgHNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yotMx3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yotMyHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yotMyXNQEfCZGI2eLVhxng" name="Date">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycFswHNQEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yotMynNQEfCZGI2eLVhxng" name="verifierDocuments">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydRYgXNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yotMy3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yotMzHNQEfCZGI2eLVhxng" label="1..*" max="-1" min="1"/>
+      <type xmi:id="_yotMzXNQEfCZGI2eLVhxng" name="VerifierDocument">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVCpkHNQEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_yotMznNQEfCZGI2eLVhxng" name="get_id_asString">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVO20HNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yotMz3NQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVO20nNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yotM0HNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yotM0XNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yotM0nNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVO20XNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yotM03NQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </outParameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_yoTj0HNQEfCZGI2eLVhxng" name="Notification" associationsOut="_yoPSYHNQEfCZGI2eLVhxng _yoS8wHNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_yU-_MHNQEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_yoTj0XNQEfCZGI2eLVhxng" position="-608.0,-1032.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_yoTj0nNQEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yU-_MXNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_yoTj03NQEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yU_mQHNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_yoTj1HNQEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_yoTj1XNQEfCZGI2eLVhxng" name="_id">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc7aQXNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yoTj1nNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yc7aQnNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yoTj13NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yoTj2HNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yoTj2XNQEfCZGI2eLVhxng" name="ObjectId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycCpdHNQEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yoTj2nNQEfCZGI2eLVhxng" name="patientId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc8BUnNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yoTj23NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yoTj3HNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yoTj3XNQEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yoTj3nNQEfCZGI2eLVhxng" name="title">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc8BU3NQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yoTj33NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yoTj4HNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yoTj4XNQEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yoTj4nNQEfCZGI2eLVhxng" name="message">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc8oYHNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yoTj43NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yoTj5HNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yoTj5XNQEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yoTj5nNQEfCZGI2eLVhxng" name="type">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc8oYXNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yoTj53NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yoTj6HNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yoTj6XNQEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yoTj6nNQEfCZGI2eLVhxng" name="read">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc8oYnNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yoTj63NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yoTj7HNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yoTj7XNQEfCZGI2eLVhxng" name="boolean">
+        <modelElement href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yoTj7nNQEfCZGI2eLVhxng" name="createdAt">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc8oY3NQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yoTj73NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yoTj8HNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yoTj8XNQEfCZGI2eLVhxng" name="Date">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycFswHNQEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yoTj8nNQEfCZGI2eLVhxng" name="readAt">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc8oZHNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yoTj83NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yoTj9HNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yoTj9XNQEfCZGI2eLVhxng" name="Date">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycFswHNQEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_ynnnV3NQEfCZGI2eLVhxng" name="MongoConfig" associationsOut="_ynmZMHNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_yUzZA3NQEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_ynnnWHNQEfCZGI2eLVhxng" position="-382.0,-1113.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_ynnnWXNQEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yU0nIHNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_ynnnWnNQEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yU1OM3NQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_ynnnW3NQEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_ynnnXHNQEfCZGI2eLVhxng" name="mappingMongoConverter">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc6MIHNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_ynnnXXNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yc6MIXNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_ynnnXnNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_ynnnX3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_ynnnYHNQEfCZGI2eLVhxng" name="MappingMongoConverter">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycA0QXNQEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_ynnnYXNQEfCZGI2eLVhxng" name="setUp">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yU1OMHNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_ynnnYnNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yU1OMXNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_ynnnY3NQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_ynnnZHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_yqQEkHNQEfCZGI2eLVhxng" name="NotificationServiceImpl" associationsOut="_yqMaMHNQEfCZGI2eLVhxng" generalizations="_yqNBQHNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_yVkOAHNQEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_yqQEkXNQEfCZGI2eLVhxng" position="-385.0,-1003.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_yqQEknNQEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVk1EHNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_yqQEk3NQEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVmqQnNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_yqQElHNQEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_yqQElXNQEfCZGI2eLVhxng" name="notificationRepository">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydSmpXNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yqQElnNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yqQEl3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yqQEmHNQEfCZGI2eLVhxng" name="NotificationRepository">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVFF0HNQEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_yqQEmXNQEfCZGI2eLVhxng" name="getNotificationsByPatientId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVk1EXNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yqQEmnNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVlcIXNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yqQEm3NQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yqQEnHNQEfCZGI2eLVhxng" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_yqQEnXNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVk1E3NQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yqQEnnNQEfCZGI2eLVhxng" name="Notification">
+          <modelElement href="HospitalClaimsMicroservice.uml#_yU-_MHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_yqQEn3NQEfCZGI2eLVhxng" name="patientId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVk1EnNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yqQEoHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yqQEoXNQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_yqQEonNQEfCZGI2eLVhxng" name="markAllAsReadByPatientId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVlcI3NQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yqQEo3NQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVmDMHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yqQEpHNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yqQEpXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <parameters xmi:id="_yqQEpnNQEfCZGI2eLVhxng" name="patientId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVlcJHNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yqQEp3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yqQEqHNQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_yqQEqXNQEfCZGI2eLVhxng" name="countUnreadByPatientId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVmDMnNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yqQEqnNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVmDNXNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yqQEq3NQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yqQErHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yqQErXNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVmDNHNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yqQErnNQEfCZGI2eLVhxng" name="long">
+          <modelElement href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#long"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_yqQEr3NQEfCZGI2eLVhxng" name="patientId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVmDM3NQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yqQEsHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yqQEsXNQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_yqQEsnNQEfCZGI2eLVhxng" name="getAllNotifications">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVmDN3NQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yqQEs3NQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVmqQHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yqQEtHNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yqQEtXNQEfCZGI2eLVhxng" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_yqQEtnNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVmDOHNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yqQEt3NQEfCZGI2eLVhxng" name="Notification">
+          <modelElement href="HospitalClaimsMicroservice.uml#_yU-_MHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_yqQEuHNQEfCZGI2eLVhxng" name="createNotification">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ycUWQnNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yqQEuXNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycU9UHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yqQEunNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yqQEu3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yqQEvHNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycUWRHNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yqQEvXNQEfCZGI2eLVhxng" name="Notification">
+          <modelElement href="HospitalClaimsMicroservice.uml#_yU-_MHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_yqQEvnNQEfCZGI2eLVhxng" name="notification">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycUWQ3NQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yqQEv3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yqQEwHNQEfCZGI2eLVhxng" name="Notification">
+          <modelElement href="HospitalClaimsMicroservice.uml#_yU-_MHNQEfCZGI2eLVhxng"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_yqQEwXNQEfCZGI2eLVhxng" name="markAsRead">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc0skHNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yqQEwnNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yc0sk3NQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yqQEw3NQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yqQExHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yqQExXNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yc0sknNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yqQExnNQEfCZGI2eLVhxng" name="Notification">
+          <modelElement href="HospitalClaimsMicroservice.uml#_yU-_MHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_yqQEx3NQEfCZGI2eLVhxng" name="notificationObjectId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yc0skXNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yqQEyHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yqQEyXNQEfCZGI2eLVhxng" name="ObjectId">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycCpdHNQEfCZGI2eLVhxng"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_yoIksHNQEfCZGI2eLVhxng" name="NotificationController" associationsOut="_yoH9oHNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_yU3DZXNQEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_yoIksXNQEfCZGI2eLVhxng" position="59.0,-982.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_yoIksnNQEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yU3qcHNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_yoIks3NQEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yU7U1XNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_yoIktHNQEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_yoIktXNQEfCZGI2eLVhxng" name="notificationService">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc6zMXNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yoIktnNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yoIkt3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yoIkuHNQEfCZGI2eLVhxng" name="NotificationService">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yU9KAnNQEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_yoIkuXNQEfCZGI2eLVhxng" name="getNotificationsByPatientId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yU4RgHNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yoIkunNQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yU4RgnNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_yoIku3NQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yU44kHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yoIkvHNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yoIkvXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yoIkvnNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycofUHNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yoIkv3NQEfCZGI2eLVhxng" name="ResponseEntity">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycDQgXNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_yoIkwHNQEfCZGI2eLVhxng" name="patientId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yU4RgXNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yoIkwXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yoIkwnNQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_yoIkw3NQEfCZGI2eLVhxng" name="markAsRead">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yU44k3NQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yoIkxHNQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yU5foHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_yoIkxXNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yU5fo3NQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yoIkxnNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yoIkx3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yoIkyHNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycofUXNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yoIkyXNQEfCZGI2eLVhxng" name="ResponseEntity">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycDQgXNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_yoIkynNQEfCZGI2eLVhxng" name="notificationId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yU44lHNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yoIky3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yoIkzHNQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_yoIkzXNQEfCZGI2eLVhxng" name="markAllAsRead">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yU5fpnNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yoIkznNQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yU6GsXNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_yoIkz3NQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yU6GtHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yoIk0HNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yoIk0XNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yoIk0nNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycpGYHNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yoIk03NQEfCZGI2eLVhxng" name="ResponseEntity">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycDQgXNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_yoIk1HNQEfCZGI2eLVhxng" name="patientId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yU6GsHNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yoIk1XNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yoIk1nNQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_yoIk13NQEfCZGI2eLVhxng" name="getUnreadCount">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yU6twnNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yoIk2HNQEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yU6txHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_yoIk2XNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yU7U0nNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yoIk2nNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yoIk23NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yoIk3HNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycpGYXNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yoIk3XNQEfCZGI2eLVhxng" name="ResponseEntity">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycDQgXNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_yoIk3nNQEfCZGI2eLVhxng" name="patientId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yU6tw3NQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yoIk33NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yoIk4HNQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_yoIk4XNQEfCZGI2eLVhxng" name="NotificationController">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ycDQg3NQEfCZGI2eLVhxng"/>
+      <keywords xmi:id="_yoIk4nNQEfCZGI2eLVhxng" keyword="create"/>
+      <stereotypes xmi:id="_yoIk43NQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycD3lHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yoIk5HNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_yoIk5XNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yoIk5nNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycD3k3NQEfCZGI2eLVhxng"/>
+        <type xmi:id="_yoIk53NQEfCZGI2eLVhxng" name="NotificationController">
+          <modelElement href="HospitalClaimsMicroservice.uml#_yU3DZXNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_yoIk6HNQEfCZGI2eLVhxng" name="notificationService">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycD3kHNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_yoIk6XNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_yoIk6nNQEfCZGI2eLVhxng" name="NotificationService">
+          <modelElement href="HospitalClaimsMicroservice.uml#_yU9KAnNQEfCZGI2eLVhxng"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_yrPjEHNQEfCZGI2eLVhxng" name="NotificationControllerTest" associationsOut="_yrKDgHNQEfCZGI2eLVhxng _yrKqkHNQEfCZGI2eLVhxng _yrLRpHNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_yWA58HNQEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_yrPjEXNQEfCZGI2eLVhxng" position="105.0,-1279.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_yrPjEnNQEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yWBhA3NQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_yrPjE3NQEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yWD9RXNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_yrPjFHNQEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_yrPjFXNQEfCZGI2eLVhxng" name="mockMvc">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydVp8XNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yrPjFnNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ydVp8nNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yrPjF3NQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yrPjGHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yrPjGXNQEfCZGI2eLVhxng" name="MockMvc">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycdgMXNQEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yrPjGnNQEfCZGI2eLVhxng" name="notificationService">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydWRAHNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yrPjG3NQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ydWRAXNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yrPjHHNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yrPjHXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yrPjHnNQEfCZGI2eLVhxng" name="NotificationService">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yU9KAnNQEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yrPjH3NQEfCZGI2eLVhxng" name="mapper">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydWRA3NQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yrPjIHNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yrPjIXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yrPjInNQEfCZGI2eLVhxng" name="ObjectMapper">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycQr43NQEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yrPjI3NQEfCZGI2eLVhxng" defaultValue="&quot;patient123&quot;" name="examplePatientId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydWRBHNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yrPjJHNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yrPjJXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yrPjJnNQEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yrPjJ3NQEfCZGI2eLVhxng" defaultValue="&quot;64c198fa3466a72bfadb681c&quot;" name="exampleNotificationId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ydWRBnNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yrPjKHNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yrPjKXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yrPjKnNQEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_yrPjK3NQEfCZGI2eLVhxng" name="setup">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yWCIEHNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yrPjLHNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yWCvIHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yrPjLXNQEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_yrPjLnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_yrPjL3NQEfCZGI2eLVhxng" name="testGetNotificationsByPatientId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yWCvInNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yrPjMHNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yWCvI3NQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yrPjMXNQEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_yrPjMnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_yrPjM3NQEfCZGI2eLVhxng" name="testMarkAsRead_Found">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yWDWMXNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yrPjNHNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yWDWMnNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yrPjNXNQEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_yrPjNnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_yrPjN3NQEfCZGI2eLVhxng" name="testMarkAsRead_NotFound">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yWDWNHNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yrPjOHNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yWDWNXNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yrPjOXNQEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_yrPjOnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_yrPjO3NQEfCZGI2eLVhxng" name="testMarkAllAsRead">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yWDWN3NQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yrPjPHNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yWD9QHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yrPjPXNQEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_yrPjPnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_yrPjP3NQEfCZGI2eLVhxng" name="testGetUnreadCount">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yWD9QnNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_yrPjQHNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yWD9Q3NQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_yrPjQXNQEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_yrPjQnNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:InterfaceVisual" xmi:id="_ypMUoHNQEfCZGI2eLVhxng" name="NotificationService" associationsIn="_yoPSYHNQEfCZGI2eLVhxng _yoH9oHNQEfCZGI2eLVhxng _ypsD4HNQEfCZGI2eLVhxng _yrKDgHNQEfCZGI2eLVhxng" subclassedBy="_yqNBQHNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_yU9KAnNQEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_ypMUoXNQEfCZGI2eLVhxng" position="-379.0,-1275.0" size="-1.0,-1.0"/>
+    <visibility xmi:id="_ypMUonNQEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_ypMUo3NQEfCZGI2eLVhxng" name="allNotifications">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yU9xFXNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_ypMUpHNQEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_ypMUpXNQEfCZGI2eLVhxng" label="1..*" max="-1" min="1"/>
+      <type xmi:id="_ypMUpnNQEfCZGI2eLVhxng" name="Notification">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yU-_MHNQEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_ypMUp3NQEfCZGI2eLVhxng" name="getNotificationsByPatientId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yU9KA3NQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_ypMUqHNQEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_ypMUqXNQEfCZGI2eLVhxng" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_ypMUqnNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yU9xEXNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_ypMUq3NQEfCZGI2eLVhxng" name="Notification">
+          <modelElement href="HospitalClaimsMicroservice.uml#_yU-_MHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_ypMUrHNQEfCZGI2eLVhxng" name="patientId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yU9xEHNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_ypMUrXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_ypMUrnNQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_ypMUr3NQEfCZGI2eLVhxng" name="markAllAsReadByPatientId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yU9xE3NQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_ypMUsHNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_ypMUsXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <parameters xmi:id="_ypMUsnNQEfCZGI2eLVhxng" name="patientId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yU9xFHNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_ypMUs3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_ypMUtHNQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_ypMUtXNQEfCZGI2eLVhxng" name="countUnreadByPatientId">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yU-YIXNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_ypMUtnNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_ypMUt3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_ypMUuHNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yU-YI3NQEfCZGI2eLVhxng"/>
+        <type xmi:id="_ypMUuXNQEfCZGI2eLVhxng" name="long">
+          <modelElement href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#long"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_ypMUunNQEfCZGI2eLVhxng" name="patientId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yU-YInNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_ypMUu3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_ypMUvHNQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_ypMUvXNQEfCZGI2eLVhxng" name="createNotification">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ycFFsXNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_ypMUvnNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_ypMUv3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_ypMUwHNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycFFs3NQEfCZGI2eLVhxng"/>
+        <type xmi:id="_ypMUwXNQEfCZGI2eLVhxng" name="Notification">
+          <modelElement href="HospitalClaimsMicroservice.uml#_yU-_MHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_ypMUwnNQEfCZGI2eLVhxng" name="notification">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycFFsnNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_ypMUw3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_ypMUxHNQEfCZGI2eLVhxng" name="Notification">
+          <modelElement href="HospitalClaimsMicroservice.uml#_yU-_MHNQEfCZGI2eLVhxng"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_ypMUxXNQEfCZGI2eLVhxng" name="markAsRead">
+      <modelElement href="HospitalClaimsMicroservice.uml#_ycqUgHNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_ypMUxnNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_ypMUx3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_ypMUyHNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycq7kHNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_ypMUyXNQEfCZGI2eLVhxng" name="Notification">
+          <modelElement href="HospitalClaimsMicroservice.uml#_yU-_MHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_ypMUynNQEfCZGI2eLVhxng" name="notificationObjectId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_ycqUgXNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_ypMUy3NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_ypMUzHNQEfCZGI2eLVhxng" name="ObjectId">
+          <modelElement href="HospitalClaimsMicroservice.uml#_ycCpdHNQEfCZGI2eLVhxng"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_yo7O4HNQEfCZGI2eLVhxng" name="FinalClaimSettlement" associationsIn="_yoslYHNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_yU8i8HNQEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_yo7O4XNQEfCZGI2eLVhxng" position="640.0,-871.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_yo7O4nNQEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yU8i8XNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_yo7O43NQEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yU9KAHNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_yo7O5HNQEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_yo7O5XNQEfCZGI2eLVhxng" name="insurerApprovedAmount">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc6zMnNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yo7O5nNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yo7O53NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yo7O6HNQEfCZGI2eLVhxng" name="Integer">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yo7O6XNQEfCZGI2eLVhxng" name="insurerFinalBill">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc6zM3NQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yo7O6nNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yo7O63NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yo7O7HNQEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yo7O7XNQEfCZGI2eLVhxng" name="insurerMessage">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yc7aQHNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_yo7O7nNQEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_yo7O73NQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_yo7O8HNQEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:InterfaceVisual" xmi:id="_ypHcIHNQEfCZGI2eLVhxng" name="NotificationRepository" associationsIn="_yqMaMHNQEfCZGI2eLVhxng">
+    <modelElement href="HospitalClaimsMicroservice.uml#_yVFF0HNQEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_ypHcIXNQEfCZGI2eLVhxng" position="914.0,-858.0" size="-1.0,-1.0"/>
+    <visibility xmi:id="_ypHcInNQEfCZGI2eLVhxng" label="+"/>
+    <operations xmi:id="_ypHcI3NQEfCZGI2eLVhxng" name="findByPatientIdOrderByCreatedAtDesc">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVFF0XNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_ypHcJHNQEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_ypHcJXNQEfCZGI2eLVhxng" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_ypHcJnNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVFs4HNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_ypHcJ3NQEfCZGI2eLVhxng" name="Notification">
+          <modelElement href="HospitalClaimsMicroservice.uml#_yU-_MHNQEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_ypHcKHNQEfCZGI2eLVhxng" name="patientId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVFF0nNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_ypHcKXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_ypHcKnNQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_ypHcK3NQEfCZGI2eLVhxng" name="countByPatientIdAndReadFalse">
+      <modelElement href="HospitalClaimsMicroservice.uml#_yVFs4nNQEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_ypHcLHNQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_ypHcLXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_ypHcLnNQEfCZGI2eLVhxng">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVFs5HNQEfCZGI2eLVhxng"/>
+        <type xmi:id="_ypHcL3NQEfCZGI2eLVhxng" name="long">
+          <modelElement href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#long"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_ypHcMHNQEfCZGI2eLVhxng" name="patientId">
+        <modelElement href="HospitalClaimsMicroservice.uml#_yVFs43NQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_ypHcMXNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_ypHcMnNQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+</com.yattasolutions.uml.diagrams.classifier:ClassDiagram>

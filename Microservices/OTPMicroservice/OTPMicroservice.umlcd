@@ -1,0 +1,1016 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<com.yattasolutions.uml.diagrams.classifier:ClassDiagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:com.yattasolutions.uml.diagrams.classifier="http://ns.yatta-solutions.com/umllab/diagrams/classifier/1.1.0" xmi:id="_KZsJ0HNbEfCZGI2eLVhxng">
+  <modelElement href="OTPMicroservice.uml#_K-aAcXNbEfCZGI2eLVhxng"/>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_L0hwIHNbEfCZGI2eLVhxng" sourceAnchor="0.0,48.0" targetAnchor="200.0,96.0" target="_L0xnwHNbEfCZGI2eLVhxng" source="_L0hwKXNbEfCZGI2eLVhxng">
+    <modelElement href="OTPMicroservice.uml#_LctGAHNbEfCZGI2eLVhxng"/>
+    <bendpoints xmi:id="__nt4M3NeEfCZGI2eLVhxng" sourceX="-634" targetY="41"/>
+    <stereotypes xmi:id="_L0hwIXNbEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="OTPMicroservice.uml#_LcttEHNbEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_L0hwInNbEfCZGI2eLVhxng" text="">
+      <visualProperties xmi:id="_MJQqBHNbEfCZGI2eLVhxng" position="41.0,-20.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_L0hwI3NbEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="OTPMicroservice.uml#_LctGAXNbEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_MJQqA3NbEfCZGI2eLVhxng" position="-54.5625,-51.00000000000006"/>
+      <visibility xmi:id="_L0hwJHNbEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_L0hwJXNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_L0hwJnNbEfCZGI2eLVhxng" aggregationKind="NONE" name="otpService" navigable="true">
+      <modelElement href="OTPMicroservice.uml#_LcY883NbEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_MJQqBXNbEfCZGI2eLVhxng" position="225.79999999999995,-10.000000000000057"/>
+      <visibility xmi:id="_L0hwJ3NbEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_L0hwKHNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_L0mooHNbEfCZGI2eLVhxng" source="_L0n2yXNbEfCZGI2eLVhxng">
+    <modelElement href="OTPMicroservice.uml#_LcttEXNbEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_L0mooXNbEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="OTPMicroservice.uml#_LcuUIHNbEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_L0moonNbEfCZGI2eLVhxng" text=""/>
+    <sourceRole xmi:id="_L0moo3NbEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="OTPMicroservice.uml#_LcttEnNbEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_L0mopHNbEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_L0mopXNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_L0mopnNbEfCZGI2eLVhxng" aggregationKind="NONE" name="id" navigable="true">
+      <modelElement href="OTPMicroservice.uml#_LcZkAnNbEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_L0mop3NbEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_L0moqHNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_L0nPsHNbEfCZGI2eLVhxng" source="_L0n2yXNbEfCZGI2eLVhxng">
+    <modelElement href="OTPMicroservice.uml#_LcuUIXNbEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_L0nPsXNbEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="OTPMicroservice.uml#_Lcu7MHNbEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_L0nPsnNbEfCZGI2eLVhxng" text=""/>
+    <sourceRole xmi:id="_L0nPs3NbEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="OTPMicroservice.uml#_LcuUInNbEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_L0nPtHNbEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_L0nPtXNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_L0nPtnNbEfCZGI2eLVhxng" aggregationKind="NONE" name="createdAt" navigable="true">
+      <modelElement href="OTPMicroservice.uml#_LcbZMHNbEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_L0nPt3NbEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_L0nPuHNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_L0n2wHNbEfCZGI2eLVhxng" source="_L0n2yXNbEfCZGI2eLVhxng">
+    <modelElement href="OTPMicroservice.uml#_Lcu7MXNbEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_L0n2wXNbEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="OTPMicroservice.uml#_LcviQHNbEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_L0n2wnNbEfCZGI2eLVhxng" text=""/>
+    <sourceRole xmi:id="_L0n2w3NbEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="OTPMicroservice.uml#_Lcu7MnNbEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_L0n2xHNbEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_L0n2xXNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_L0n2xnNbEfCZGI2eLVhxng" aggregationKind="NONE" name="expiresAt" navigable="true">
+      <modelElement href="OTPMicroservice.uml#_LccAQXNbEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_L0n2x3NbEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_L0n2yHNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:GeneralizationVisual" xmi:id="_L03HUHNbEfCZGI2eLVhxng" sourceAnchor="194.0,103.0" targetAnchor="194.0,0.0" dashed="true" superClass="_L015MHNbEfCZGI2eLVhxng" subClass="_L04VeXNbEfCZGI2eLVhxng">
+    <modelElement href="OTPMicroservice.uml#_Lb9fIXNbEfCZGI2eLVhxng"/>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_L04VcHNbEfCZGI2eLVhxng" source="_L04VeXNbEfCZGI2eLVhxng">
+    <modelElement href="OTPMicroservice.uml#_LcviQXNbEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_L04VcXNbEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="OTPMicroservice.uml#_LcwJUHNbEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_L04VcnNbEfCZGI2eLVhxng" text=""/>
+    <sourceRole xmi:id="_L04Vc3NbEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="OTPMicroservice.uml#_LcviQnNbEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_L04VdHNbEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_L04VdXNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_L04VdnNbEfCZGI2eLVhxng" aggregationKind="NONE" name="logger" navigable="true">
+      <modelElement href="OTPMicroservice.uml#_LcdOZHNbEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_L04Vd3NbEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_L04VeHNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_L05jkHNbEfCZGI2eLVhxng" sourceAnchor="0.0,47.0" targetAnchor="541.0,58.0" target="_L0tWUHNbEfCZGI2eLVhxng" source="_L09N8HNbEfCZGI2eLVhxng">
+    <modelElement href="OTPMicroservice.uml#_LcwJUXNbEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_L06xsHNbEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="OTPMicroservice.uml#_LcwJU3NbEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_L06KonNbEfCZGI2eLVhxng" text="">
+      <visualProperties xmi:id="_MJRREXNbEfCZGI2eLVhxng" position="-18.0,1.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_L06Ko3NbEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="OTPMicroservice.uml#_LcwJUnNbEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_MJRREHNbEfCZGI2eLVhxng" position="-14.0,-52.0"/>
+      <visibility xmi:id="_L07_0XNbEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_L07_0HNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_L06KpHNbEfCZGI2eLVhxng" aggregationKind="NONE" name="userOtpRepository" navigable="true">
+      <modelElement href="OTPMicroservice.uml#_LcecgXNbEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_MJRREnNbEfCZGI2eLVhxng" position="-51.0,40.0"/>
+      <visibility xmi:id="_L07_03NbEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_L07_0nNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_L06KoHNbEfCZGI2eLVhxng" sourceAnchor="422.0,72.0" targetAnchor="214.0,103.0" target="_L00rEHNbEfCZGI2eLVhxng" source="_L09N8HNbEfCZGI2eLVhxng">
+    <modelElement href="OTPMicroservice.uml#_LcwJVHNbEfCZGI2eLVhxng"/>
+    <bendpoints xmi:id="__nt4MHNeEfCZGI2eLVhxng" sourceX="2161" targetX="2650" targetY="-289"/>
+    <bendpoints xmi:id="__nt4MXNeEfCZGI2eLVhxng" sourceX="2161" sourceY="524" targetX="2650" targetY="235"/>
+    <bendpoints xmi:id="__nt4MnNeEfCZGI2eLVhxng" sourceX="-489" sourceY="524" targetY="235"/>
+    <stereotypes xmi:id="_L06xtHNbEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="OTPMicroservice.uml#_LcwwYXNbEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_L06xsXNbEfCZGI2eLVhxng" text="">
+      <visualProperties xmi:id="_MJRRFHNbEfCZGI2eLVhxng" position="-1346.0,2.0000000000001137"/>
+    </nameVisual>
+    <sourceRole xmi:id="_L06xsnNbEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="OTPMicroservice.uml#_LcwwYHNbEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_MJRRE3NbEfCZGI2eLVhxng" position="1.0,40.0"/>
+      <visibility xmi:id="_L07_1nNbEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_L07_1XNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_L06xs3NbEfCZGI2eLVhxng" aggregationKind="NONE" name="smsSenderService" navigable="true">
+      <modelElement href="OTPMicroservice.uml#_LcechHNbEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_MJR4IHNbEfCZGI2eLVhxng" position="2.0,36.999999999999886"/>
+      <visibility xmi:id="_L07_2HNbEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_L07_13NbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:GeneralizationVisual" xmi:id="_L06KoXNbEfCZGI2eLVhxng" sourceAnchor="167.0,143.0" targetAnchor="200.0,0.0" dashed="true" superClass="_L0xnwHNbEfCZGI2eLVhxng" subClass="_L09N8HNbEfCZGI2eLVhxng">
+    <modelElement href="OTPMicroservice.uml#_Lb_UUXNbEfCZGI2eLVhxng"/>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_L1DUkHNbEfCZGI2eLVhxng" sourceAnchor="268.0,97.0" targetAnchor="0.0,60.0" target="_L0xnwHNbEfCZGI2eLVhxng" source="_L1HmBnNbEfCZGI2eLVhxng">
+    <modelElement href="OTPMicroservice.uml#_LcxXcXNbEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_L1D7onNbEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="OTPMicroservice.uml#_Lcx-gHNbEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_L1DUkXNbEfCZGI2eLVhxng" text="">
+      <visualProperties xmi:id="_MJR4InNbEfCZGI2eLVhxng" position="-45.0,2.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_L1D7oHNbEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="OTPMicroservice.uml#_LcxXcnNbEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_MJR4IXNbEfCZGI2eLVhxng" position="14.0,2.0"/>
+      <visibility xmi:id="_L1Fw0XNbEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_L1Fw0HNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_L1D7oXNbEfCZGI2eLVhxng" aggregationKind="NONE" name="otpService" navigable="true">
+      <modelElement href="OTPMicroservice.uml#_LcfqonNbEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_MJR4I3NbEfCZGI2eLVhxng" position="-117.0,2.0"/>
+      <visibility xmi:id="_L1Fw03NbEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_L1Fw0nNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_L1G-8HNbEfCZGI2eLVhxng" source="_L1HmBnNbEfCZGI2eLVhxng">
+    <modelElement href="OTPMicroservice.uml#_LcwwYnNbEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_L1G-8XNbEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="OTPMicroservice.uml#_LcxXcHNbEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_L1G-8nNbEfCZGI2eLVhxng" text=""/>
+    <sourceRole xmi:id="_L1G-83NbEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="OTPMicroservice.uml#_LcwwY3NbEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_L1G-9HNbEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_L1G-9XNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_L1G-9nNbEfCZGI2eLVhxng" aggregationKind="NONE" name="mockMvc" navigable="true">
+      <modelElement href="OTPMicroservice.uml#_LcfDknNbEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_L1G-93NbEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_L1G--HNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_L1G--XNbEfCZGI2eLVhxng" source="_L1HmBnNbEfCZGI2eLVhxng">
+    <modelElement href="OTPMicroservice.uml#_Lcx-gXNbEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_L1G--nNbEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="OTPMicroservice.uml#_LcylkHNbEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_L1G--3NbEfCZGI2eLVhxng" text=""/>
+    <sourceRole xmi:id="_L1HmAHNbEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="OTPMicroservice.uml#_Lcx-gnNbEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_L1HmAXNbEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_L1HmAnNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_L1HmA3NbEfCZGI2eLVhxng" aggregationKind="NONE" name="mapper" navigable="true">
+      <modelElement href="OTPMicroservice.uml#_LcgRsHNbEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_L1HmBHNbEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_L1HmBXNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_L0zc8HNbEfCZGI2eLVhxng" name="Exception">
+    <modelElement href="OTPMicroservice.uml#_LcUrgXNbEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_L0zc8XNbEfCZGI2eLVhxng" position="61.0,-234.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_L0zc8nNbEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="OTPMicroservice.uml#_LcUrgnNbEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_L0zc83NbEfCZGI2eLVhxng" label="+"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:InterfaceVisual" xmi:id="_L0tWUHNbEfCZGI2eLVhxng" name="UserOtpRepository" associationsIn="_L05jkHNbEfCZGI2eLVhxng">
+    <modelElement href="OTPMicroservice.uml#_K_4nIHNbEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_L0tWUXNbEfCZGI2eLVhxng" position="-2687.0,-653.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_L0tWUnNbEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="OTPMicroservice.uml#_K_5OMHNbEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_L0tWU3NbEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="OTPMicroservice.uml#_K_9foHNbEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_L0tWVHNbEfCZGI2eLVhxng" label="+"/>
+    <operations xmi:id="_L0tWVXNbEfCZGI2eLVhxng" name="findByUserIdAndPhoneAndOtp">
+      <modelElement href="OTPMicroservice.uml#_K_51QHNbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L0tWVnNbEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="OTPMicroservice.uml#_K_7DYHNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_L0tWV3NbEfCZGI2eLVhxng" name="StyledElement">
+        <modelElement href="OTPMicroservice.uml#_K_7qcHNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L0tWWHNbEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_L0tWWXNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_L0tWWnNbEfCZGI2eLVhxng">
+        <modelElement href="OTPMicroservice.uml#_LcUEcXNbEfCZGI2eLVhxng"/>
+        <type xmi:id="_L0tWW3NbEfCZGI2eLVhxng" name="Optional">
+          <modelElement href="OTPMicroservice.uml#_Lb1jUHNbEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_L0tWXHNbEfCZGI2eLVhxng" name="userId">
+        <modelElement href="OTPMicroservice.uml#_K_51QXNbEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_L0tWXXNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_L0tWXnNbEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_L0tWX3NbEfCZGI2eLVhxng" name="phone">
+        <modelElement href="OTPMicroservice.uml#_K_6cUHNbEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_L0tWYHNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_L0tWYXNbEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_L0tWYnNbEfCZGI2eLVhxng" name="otp">
+        <modelElement href="OTPMicroservice.uml#_K_6cUXNbEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_L0tWY3NbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_L0tWZHNbEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_L0tWZXNbEfCZGI2eLVhxng" name="deleteByUserIdAndPhone">
+      <modelElement href="OTPMicroservice.uml#_K_8RgHNbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L0tWZnNbEfCZGI2eLVhxng" name="StyledElement">
+        <modelElement href="OTPMicroservice.uml#_K_84kHNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L0tWZ3NbEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_L0tWaHNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <parameters xmi:id="_L0tWaXNbEfCZGI2eLVhxng" name="userId">
+        <modelElement href="OTPMicroservice.uml#_K_8RgXNbEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_L0tWanNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_L0tWa3NbEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_L0tWbHNbEfCZGI2eLVhxng" name="phone">
+        <modelElement href="OTPMicroservice.uml#_K_8RgnNbEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_L0tWbXNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_L0tWbnNbEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_L1HmBnNbEfCZGI2eLVhxng" name="OtpControllerTest" associationsOut="_L1DUkHNbEfCZGI2eLVhxng _L1G-8HNbEfCZGI2eLVhxng _L1G--XNbEfCZGI2eLVhxng">
+    <modelElement href="OTPMicroservice.uml#_LAVTEXNbEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_L1HmB3NbEfCZGI2eLVhxng" position="-2688.0,-525.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_L1HmCHNbEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="OTPMicroservice.uml#_LAV6I3NbEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_L1HmCXNbEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="OTPMicroservice.uml#_LAhgUHNbEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_L1HmCnNbEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_L1HmC3NbEfCZGI2eLVhxng" name="mockMvc">
+      <modelElement href="OTPMicroservice.uml#_LcfDknNbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L1HmDHNbEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="OTPMicroservice.uml#_LcfqoHNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L1HmDXNbEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_L1HmDnNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_L1HmD3NbEfCZGI2eLVhxng" name="MockMvc">
+        <modelElement href="OTPMicroservice.uml#_LcEM0HNbEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_L1HmEHNbEfCZGI2eLVhxng" name="otpService">
+      <modelElement href="OTPMicroservice.uml#_LcfqonNbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L1HmEXNbEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="OTPMicroservice.uml#_Lcfqo3NbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L1HmEnNbEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_L1HmE3NbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_L1HmFHNbEfCZGI2eLVhxng" name="OtpService">
+        <modelElement href="OTPMicroservice.uml#_K_-GsHNbEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_L1HmFXNbEfCZGI2eLVhxng" name="mapper">
+      <modelElement href="OTPMicroservice.uml#_LcgRsHNbEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_L1HmFnNbEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_L1HmF3NbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_L1HmGHNbEfCZGI2eLVhxng" name="ObjectMapper">
+        <modelElement href="OTPMicroservice.uml#_LcEM0nNbEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_L1HmGXNbEfCZGI2eLVhxng" name="setup">
+      <modelElement href="OTPMicroservice.uml#_LAXIQHNbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L1HmGnNbEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="OTPMicroservice.uml#_LAXIQXNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L1HmG3NbEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_L1HmHHNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_L1HmHXNbEfCZGI2eLVhxng" name="sendOtp_success">
+      <modelElement href="OTPMicroservice.uml#_LAXvUHNbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L1HmHnNbEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="OTPMicroservice.uml#_LAXvUXNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L1HmH3NbEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_L1HmIHNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_L1HmIXNbEfCZGI2eLVhxng" name="sendOtp_missingUserId">
+      <modelElement href="OTPMicroservice.uml#_LAYWYHNbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L1HmInNbEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="OTPMicroservice.uml#_LAY9cHNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L1HmI3NbEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_L1HmJHNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_L1HmJXNbEfCZGI2eLVhxng" name="sendOtp_missingPhone">
+      <modelElement href="OTPMicroservice.uml#_LAY9cnNbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L1HmJnNbEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="OTPMicroservice.uml#_LAaLkHNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L1HmJ3NbEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_L1HmKHNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_L1HmKXNbEfCZGI2eLVhxng" name="sendOtp_emptyPhone">
+      <modelElement href="OTPMicroservice.uml#_LAaLknNbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L1HmKnNbEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="OTPMicroservice.uml#_LAayoHNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L1HmK3NbEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_L1HmLHNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_L1HmLXNbEfCZGI2eLVhxng" name="sendOtp_serviceThrowsException">
+      <modelElement href="OTPMicroservice.uml#_LAbZsHNbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L1HmLnNbEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="OTPMicroservice.uml#_LAcAwHNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L1HmL3NbEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_L1HmMHNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_L1HmMXNbEfCZGI2eLVhxng" name="verifyOtp_success">
+      <modelElement href="OTPMicroservice.uml#_LAcAwnNbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L1HmMnNbEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="OTPMicroservice.uml#_LAcn0HNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L1HmM3NbEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_L1HmNHNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_L1HmNXNbEfCZGI2eLVhxng" name="verifyOtp_missingUserId">
+      <modelElement href="OTPMicroservice.uml#_LAdO4HNbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L1HmNnNbEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="OTPMicroservice.uml#_LAd18HNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L1HmN3NbEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_L1HmOHNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_L1HmOXNbEfCZGI2eLVhxng" name="verifyOtp_missingPhone">
+      <modelElement href="OTPMicroservice.uml#_LAd18nNbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L1HmOnNbEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="OTPMicroservice.uml#_LAedAHNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L1HmO3NbEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_L1HmPHNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_L1HmPXNbEfCZGI2eLVhxng" name="verifyOtp_missingOtp">
+      <modelElement href="OTPMicroservice.uml#_LAfEEHNbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L1HmPnNbEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="OTPMicroservice.uml#_LAfrIHNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L1HmP3NbEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_L1HmQHNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_L1HmQXNbEfCZGI2eLVhxng" name="verifyOtp_invalidOtp">
+      <modelElement href="OTPMicroservice.uml#_LAgSMHNbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L1HmQnNbEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="OTPMicroservice.uml#_LAgSMXNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L1HmQ3NbEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_L1HmRHNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_L1BfYHNbEfCZGI2eLVhxng" name="OtpMicroserviceApplicationTests">
+    <modelElement href="OTPMicroservice.uml#_LAS20HNbEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_L1BfYXNbEfCZGI2eLVhxng" position="-2398.0,-519.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_L1BfYnNbEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="OTPMicroservice.uml#_LATd43NbEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_L1BfY3NbEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="OTPMicroservice.uml#_LAUsAnNbEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_L1BfZHNbEfCZGI2eLVhxng" label="~"/>
+    <operations xmi:id="_L1BfZXNbEfCZGI2eLVhxng" name="contextLoads">
+      <modelElement href="OTPMicroservice.uml#_LAUE8HNbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L1BfZnNbEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="OTPMicroservice.uml#_LAUsAHNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L1BfZ3NbEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_L1BfaHNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_L09N8HNbEfCZGI2eLVhxng" name="OtpServiceImpl" associationsOut="_L05jkHNbEfCZGI2eLVhxng _L06KoHNbEfCZGI2eLVhxng" generalizations="_L06KoXNbEfCZGI2eLVhxng">
+    <modelElement href="OTPMicroservice.uml#_LAK7AHNbEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_L09N8XNbEfCZGI2eLVhxng" position="-2133.0,-642.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_L09N8nNbEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="OTPMicroservice.uml#_LALiEHNbEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_L09N83NbEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="OTPMicroservice.uml#_LAPzgXNbEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_L09N9HNbEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_L09N9XNbEfCZGI2eLVhxng" defaultValue="5" name="OTP_EXPIRY_MINUTES" staticAttribute="true">
+      <modelElement href="OTPMicroservice.uml#_Lcd1cnNbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L09N9nNbEfCZGI2eLVhxng" name="StyledElement">
+        <modelElement href="OTPMicroservice.uml#_LcecgHNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L09N93NbEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_L09N-HNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_L09N-XNbEfCZGI2eLVhxng" name="int">
+        <modelElement href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_L09N-nNbEfCZGI2eLVhxng" name="userOtpRepository">
+      <modelElement href="OTPMicroservice.uml#_LcecgXNbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L09N-3NbEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="OTPMicroservice.uml#_LcecgnNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L09N_HNbEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_L09N_XNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_L09N_nNbEfCZGI2eLVhxng" name="UserOtpRepository">
+        <modelElement href="OTPMicroservice.uml#_K_4nIHNbEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_L09N_3NbEfCZGI2eLVhxng" name="smsSenderService">
+      <modelElement href="OTPMicroservice.uml#_LcechHNbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L09OAHNbEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="OTPMicroservice.uml#_LcfDkHNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L09OAXNbEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_L09OAnNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_L09OA3NbEfCZGI2eLVhxng" name="SmsSenderService">
+        <modelElement href="OTPMicroservice.uml#_LABKAXNbEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_L09OBHNbEfCZGI2eLVhxng" name="generateOtp">
+      <modelElement href="OTPMicroservice.uml#_LAMJIHNbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L09OBXNbEfCZGI2eLVhxng" name="StyledElement">
+        <modelElement href="OTPMicroservice.uml#_LAMwMXNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L09OBnNbEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_L09OB3NbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_L09OCHNbEfCZGI2eLVhxng">
+        <modelElement href="OTPMicroservice.uml#_LAMwMHNbEfCZGI2eLVhxng"/>
+        <type xmi:id="_L09OCXNbEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_L09OCnNbEfCZGI2eLVhxng" name="generateAndSendOtp">
+      <modelElement href="OTPMicroservice.uml#_LAMwMnNbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L09OC3NbEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="OTPMicroservice.uml#_LAN-UHNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L09ODHNbEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_L09ODXNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <parameters xmi:id="_L09ODnNbEfCZGI2eLVhxng" name="userId">
+        <modelElement href="OTPMicroservice.uml#_LAMwM3NbEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_L09OD3NbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_L09OEHNbEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_L09OEXNbEfCZGI2eLVhxng" name="phone">
+        <modelElement href="OTPMicroservice.uml#_LAMwNHNbEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_L09OEnNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_L09OE3NbEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_L09OFHNbEfCZGI2eLVhxng" name="verifyOtp">
+      <modelElement href="OTPMicroservice.uml#_LAOlYHNbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L09OFXNbEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="OTPMicroservice.uml#_LAPMcXNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L09OFnNbEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_L09OF3NbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_L09OGHNbEfCZGI2eLVhxng">
+        <modelElement href="OTPMicroservice.uml#_LAPMcHNbEfCZGI2eLVhxng"/>
+        <type xmi:id="_L09OGXNbEfCZGI2eLVhxng" name="boolean">
+          <modelElement href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_L09OGnNbEfCZGI2eLVhxng" name="userId">
+        <modelElement href="OTPMicroservice.uml#_LAOlYXNbEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_L09OG3NbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_L09OHHNbEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_L09OHXNbEfCZGI2eLVhxng" name="phone">
+        <modelElement href="OTPMicroservice.uml#_LAOlYnNbEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_L09OHnNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_L09OH3NbEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_L09OIHNbEfCZGI2eLVhxng" name="otp">
+        <modelElement href="OTPMicroservice.uml#_LAOlY3NbEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_L09OIXNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_L09OInNbEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:InterfaceVisual" xmi:id="_L0xnwHNbEfCZGI2eLVhxng" name="OtpService" associationsIn="_L0hwIHNbEfCZGI2eLVhxng _L1DUkHNbEfCZGI2eLVhxng" subclassedBy="_L06KoXNbEfCZGI2eLVhxng">
+    <modelElement href="OTPMicroservice.uml#_K_-GsHNbEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_L0xnwXNbEfCZGI2eLVhxng" position="-2166.0,-488.0" size="-1.0,-1.0"/>
+    <visibility xmi:id="_L0xnwnNbEfCZGI2eLVhxng" label="+"/>
+    <operations xmi:id="_L0xnw3NbEfCZGI2eLVhxng" name="generateAndSendOtp">
+      <modelElement href="OTPMicroservice.uml#_K__U0HNbEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_L0xnxHNbEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_L0xnxXNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <parameters xmi:id="_L0xnxnNbEfCZGI2eLVhxng" name="userId">
+        <modelElement href="OTPMicroservice.uml#_K__U0XNbEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_L0xnx3NbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_L0xnyHNbEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_L0xnyXNbEfCZGI2eLVhxng" name="phone">
+        <modelElement href="OTPMicroservice.uml#_K__74HNbEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_L0xnynNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_L0xny3NbEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_L0xnzHNbEfCZGI2eLVhxng" name="verifyOtp">
+      <modelElement href="OTPMicroservice.uml#_LAAi8HNbEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_L0xnzXNbEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_L0xnznNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_L0xnz3NbEfCZGI2eLVhxng">
+        <modelElement href="OTPMicroservice.uml#_LABKAHNbEfCZGI2eLVhxng"/>
+        <type xmi:id="_L0xn0HNbEfCZGI2eLVhxng" name="boolean">
+          <modelElement href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_L0xn0XNbEfCZGI2eLVhxng" name="userId">
+        <modelElement href="OTPMicroservice.uml#_LAAi8XNbEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_L0xn0nNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_L0xn03NbEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_L0xn1HNbEfCZGI2eLVhxng" name="phone">
+        <modelElement href="OTPMicroservice.uml#_LAAi8nNbEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_L0xn1XNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_L0xn1nNbEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_L0xn13NbEfCZGI2eLVhxng" name="otp">
+        <modelElement href="OTPMicroservice.uml#_LAAi83NbEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_L0xn2HNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_L0xn2XNbEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_L00rEHNbEfCZGI2eLVhxng" name="SmsSenderService" associationsIn="_L06KoHNbEfCZGI2eLVhxng">
+    <modelElement href="OTPMicroservice.uml#_LABKAXNbEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_L00rEXNbEfCZGI2eLVhxng" position="-2414.0,-384.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_L00rEnNbEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="OTPMicroservice.uml#_LACYIHNbEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_L00rE3NbEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="OTPMicroservice.uml#_LAENUXNbEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_L00rFHNbEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_L00rFXNbEfCZGI2eLVhxng" name="fromPhoneNumber">
+      <modelElement href="OTPMicroservice.uml#_LcdOYHNbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L00rFnNbEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="OTPMicroservice.uml#_LcdOYXNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L00rF3NbEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_L00rGHNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_L00rGXNbEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_L00rGnNbEfCZGI2eLVhxng" name="sendSms">
+      <modelElement href="OTPMicroservice.uml#_LAC_MHNbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L00rG3NbEfCZGI2eLVhxng" name="StyledElement">
+        <modelElement href="OTPMicroservice.uml#_LAENUHNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L00rHHNbEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_L00rHXNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_L00rHnNbEfCZGI2eLVhxng">
+        <modelElement href="OTPMicroservice.uml#_LADmQnNbEfCZGI2eLVhxng"/>
+        <type xmi:id="_L00rH3NbEfCZGI2eLVhxng" name="boolean">
+          <modelElement href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_L00rIHNbEfCZGI2eLVhxng" name="toPhoneNumber">
+        <modelElement href="OTPMicroservice.uml#_LADmQHNbEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_L00rIXNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_L00rInNbEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_L00rI3NbEfCZGI2eLVhxng" name="messageBody">
+        <modelElement href="OTPMicroservice.uml#_LADmQXNbEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_L00rJHNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_L00rJXNbEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_L0XYEHNbEfCZGI2eLVhxng" name="OtpMicroserviceApplication">
+    <modelElement href="OTPMicroservice.uml#_LAE0YHNbEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_L0XYEXNbEfCZGI2eLVhxng" position="-2414.0,-273.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_L0XYEnNbEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="OTPMicroservice.uml#_LAFbcHNbEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_L0XYE3NbEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="OTPMicroservice.uml#_LAGpkHNbEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_L0XYFHNbEfCZGI2eLVhxng" label="+"/>
+    <operations xmi:id="_L0XYFXNbEfCZGI2eLVhxng" name="main" staticOperation="true">
+      <modelElement href="OTPMicroservice.uml#_LAFbcXNbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L0XYFnNbEfCZGI2eLVhxng" name="StyledElement">
+        <modelElement href="OTPMicroservice.uml#_LAGCgXNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L0XYF3NbEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_L0XYGHNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <parameters xmi:id="_L0XYGXNbEfCZGI2eLVhxng" name="args">
+        <modelElement href="OTPMicroservice.uml#_LAGCgHNbEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_L0XYGnNbEfCZGI2eLVhxng" label="1..*" max="-1" min="1"/>
+        <type xmi:id="_L0XYG3NbEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_L0abYHNbEfCZGI2eLVhxng" name="WebConfig">
+    <modelElement href="OTPMicroservice.uml#_K_qksHNbEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_L0abYXNbEfCZGI2eLVhxng" position="-2086.0,-274.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_L0abYnNbEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="OTPMicroservice.uml#_K_rLwHNbEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_L0abY3NbEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="OTPMicroservice.uml#_K_ry0HNbEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_L0abZHNbEfCZGI2eLVhxng" label="+"/>
+    <operations xmi:id="_L0abZXNbEfCZGI2eLVhxng" name="addCorsMappings">
+      <modelElement href="OTPMicroservice.uml#_LcLhkHNbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L0abZnNbEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="OTPMicroservice.uml#_LcMIoHNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L0abZ3NbEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_L0abaHNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <parameters xmi:id="_L0abaXNbEfCZGI2eLVhxng" name="registry">
+        <modelElement href="OTPMicroservice.uml#_LcLhkXNbEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_L0abanNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_L0aba3NbEfCZGI2eLVhxng" name="CorsRegistry">
+          <modelElement href="OTPMicroservice.uml#_LbqkMHNbEfCZGI2eLVhxng"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_L04VeXNbEfCZGI2eLVhxng" name="DummySmsServiceImpl" associationsOut="_L04VcHNbEfCZGI2eLVhxng" generalizations="_L03HUHNbEfCZGI2eLVhxng">
+    <modelElement href="OTPMicroservice.uml#_LAHQoHNbEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_L04VenNbEfCZGI2eLVhxng" position="-1330.0,-631.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_L04Ve3NbEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="OTPMicroservice.uml#_LAH3sHNbEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_L04VfHNbEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="OTPMicroservice.uml#_LAKT8HNbEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_L04VfXNbEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_L04VfnNbEfCZGI2eLVhxng" defaultValue="LoggerFactory.getLogger(DummySmsServiceImpl.class)" name="logger" staticAttribute="true">
+      <modelElement href="OTPMicroservice.uml#_LcdOZHNbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L04Vf3NbEfCZGI2eLVhxng" name="StyledElement">
+        <modelElement href="OTPMicroservice.uml#_Lcd1cXNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L04VgHNbEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_L04VgXNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_L04VgnNbEfCZGI2eLVhxng" name="Logger">
+        <modelElement href="OTPMicroservice.uml#_Lb8RAHNbEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_L04Vg3NbEfCZGI2eLVhxng" name="sendSms">
+      <modelElement href="OTPMicroservice.uml#_LAIewHNbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L04VhHNbEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="OTPMicroservice.uml#_LAJs4HNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L04VhXNbEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_L04VhnNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_L04Vh3NbEfCZGI2eLVhxng">
+        <modelElement href="OTPMicroservice.uml#_LAJF0XNbEfCZGI2eLVhxng"/>
+        <type xmi:id="_L04ViHNbEfCZGI2eLVhxng" name="boolean">
+          <modelElement href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_L04ViXNbEfCZGI2eLVhxng" name="phoneNumber">
+        <modelElement href="OTPMicroservice.uml#_LAIewXNbEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_L04VinNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_L04Vi3NbEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_L04VjHNbEfCZGI2eLVhxng" name="message">
+        <modelElement href="OTPMicroservice.uml#_LAJF0HNbEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_L04VjXNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_L04VjnNbEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:InterfaceVisual" xmi:id="_L015MHNbEfCZGI2eLVhxng" name="SmsService" subclassedBy="_L03HUHNbEfCZGI2eLVhxng">
+    <modelElement href="OTPMicroservice.uml#_K_lFIHNbEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_L015MXNbEfCZGI2eLVhxng" position="-1330.0,-501.0" size="-1.0,-1.0"/>
+    <visibility xmi:id="_L015MnNbEfCZGI2eLVhxng" label="+"/>
+    <operations xmi:id="_L015M3NbEfCZGI2eLVhxng" name="sendSms">
+      <modelElement href="OTPMicroservice.uml#_K_m6U3NbEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_L015NHNbEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_L015NXNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_L015NnNbEfCZGI2eLVhxng">
+        <modelElement href="OTPMicroservice.uml#_K_nhYHNbEfCZGI2eLVhxng"/>
+        <type xmi:id="_L015N3NbEfCZGI2eLVhxng" name="boolean">
+          <modelElement href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_L015OHNbEfCZGI2eLVhxng" name="phoneNumber">
+        <modelElement href="OTPMicroservice.uml#_K_m6VHNbEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_L015OXNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_L015OnNbEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_L015O3NbEfCZGI2eLVhxng" name="message">
+        <modelElement href="OTPMicroservice.uml#_K_m6VXNbEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_L015PHNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_L015PXNbEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_L0hwKXNbEfCZGI2eLVhxng" name="OtpController" associationsOut="_L0hwIHNbEfCZGI2eLVhxng">
+    <modelElement href="OTPMicroservice.uml#_K_tA8HNbEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_L0hwKnNbEfCZGI2eLVhxng" position="-1332.0,-399.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_L0hwK3NbEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="OTPMicroservice.uml#_K_toAHNbEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_L0hwLHNbEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="OTPMicroservice.uml#_K_uPEHNbEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_L0hwLXNbEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_L0hwLnNbEfCZGI2eLVhxng" name="otpService">
+      <modelElement href="OTPMicroservice.uml#_LcY883NbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L0hwL3NbEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="OTPMicroservice.uml#_LcZkAHNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L0hwMHNbEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_L0hwMXNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_L0hwMnNbEfCZGI2eLVhxng" name="OtpService">
+        <modelElement href="OTPMicroservice.uml#_K_-GsHNbEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_L0hwM3NbEfCZGI2eLVhxng" name="sendOtp">
+      <modelElement href="OTPMicroservice.uml#_LcMvsHNbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L0hwNHNbEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="OTPMicroservice.uml#_LcNWwHNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_L0hwNXNbEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="OTPMicroservice.uml#_LcOk4nNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L0hwNnNbEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_L0hwN3NbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_L0hwOHNbEfCZGI2eLVhxng">
+        <modelElement href="OTPMicroservice.uml#_LcNWwXNbEfCZGI2eLVhxng"/>
+        <type xmi:id="_L0hwOXNbEfCZGI2eLVhxng" name="ResponseEntity">
+          <modelElement href="OTPMicroservice.uml#_LbtAcHNbEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_L0hwOnNbEfCZGI2eLVhxng" name="request">
+        <modelElement href="OTPMicroservice.uml#_LcMvsXNbEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_L0hwO3NbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_L0hwPHNbEfCZGI2eLVhxng" name="Map">
+          <modelElement href="OTPMicroservice.uml#_LbryUHNbEfCZGI2eLVhxng"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_L0hwPXNbEfCZGI2eLVhxng" name="verifyOtp">
+      <modelElement href="OTPMicroservice.uml#_LcPL8XNbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L0hwPnNbEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="OTPMicroservice.uml#_LcPzAHNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_L0hwP3NbEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="OTPMicroservice.uml#_LcRBInNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L0hwQHNbEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_L0hwQXNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_L0hwQnNbEfCZGI2eLVhxng">
+        <modelElement href="OTPMicroservice.uml#_LcQaEHNbEfCZGI2eLVhxng"/>
+        <type xmi:id="_L0hwQ3NbEfCZGI2eLVhxng" name="ResponseEntity">
+          <modelElement href="OTPMicroservice.uml#_LbtAcHNbEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_L0hwRHNbEfCZGI2eLVhxng" name="request">
+        <modelElement href="OTPMicroservice.uml#_LcPL8nNbEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_L0hwRXNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_L0hwRnNbEfCZGI2eLVhxng" name="Map">
+          <modelElement href="OTPMicroservice.uml#_LbryUHNbEfCZGI2eLVhxng"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_L0n2yXNbEfCZGI2eLVhxng" name="UserOtp" associationsOut="_L0mooHNbEfCZGI2eLVhxng _L0nPsHNbEfCZGI2eLVhxng _L0n2wHNbEfCZGI2eLVhxng">
+    <modelElement href="OTPMicroservice.uml#_K_xSYHNbEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_L0n2ynNbEfCZGI2eLVhxng" position="-893.0,-628.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_L0n2y3NbEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="OTPMicroservice.uml#_K_x5cHNbEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_L0n2zHNbEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="OTPMicroservice.uml#_K_1j0HNbEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_L0n2zXNbEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_L0n2znNbEfCZGI2eLVhxng" name="id">
+      <modelElement href="OTPMicroservice.uml#_LcZkAnNbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L0n2z3NbEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="OTPMicroservice.uml#_LcaLEHNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L0n20HNbEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_L0n20XNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_L0n20nNbEfCZGI2eLVhxng" name="ObjectId">
+        <modelElement href="OTPMicroservice.uml#_LbvcsHNbEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_L0n203NbEfCZGI2eLVhxng" name="userId">
+      <modelElement href="OTPMicroservice.uml#_LcaLEnNbEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_L0n21HNbEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_L0n21XNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_L0n21nNbEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_L0n213NbEfCZGI2eLVhxng" name="phone">
+      <modelElement href="OTPMicroservice.uml#_LcayIHNbEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_L0n22HNbEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_L0n22XNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_L0n22nNbEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_L0n223NbEfCZGI2eLVhxng" name="otp">
+      <modelElement href="OTPMicroservice.uml#_LcayIXNbEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_L0n23HNbEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_L0n23XNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_L0n23nNbEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_L0n233NbEfCZGI2eLVhxng" defaultValue="Instant.now()" name="createdAt">
+      <modelElement href="OTPMicroservice.uml#_LcbZMHNbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L0n24HNbEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="OTPMicroservice.uml#_LcbZMnNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L0n24XNbEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_L0n24nNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_L0n243NbEfCZGI2eLVhxng" name="Instant">
+        <modelElement href="OTPMicroservice.uml#_LbygAXNbEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_L0n25HNbEfCZGI2eLVhxng" name="expiresAt">
+      <modelElement href="OTPMicroservice.uml#_LccAQXNbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L0n25XNbEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="OTPMicroservice.uml#_LccAQnNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L0n25nNbEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_L0n253NbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_L0n26HNbEfCZGI2eLVhxng" name="Instant">
+        <modelElement href="OTPMicroservice.uml#_LbygAXNbEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_L0n26XNbEfCZGI2eLVhxng" name="get_id_asString">
+      <modelElement href="OTPMicroservice.uml#_K_0VsHNbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L0n26nNbEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="OTPMicroservice.uml#_K_08wHNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L0n263NbEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_L0n27HNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_L0n27XNbEfCZGI2eLVhxng">
+        <modelElement href="OTPMicroservice.uml#_K_0VsXNbEfCZGI2eLVhxng"/>
+        <type xmi:id="_L0n27nNbEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_L0n273NbEfCZGI2eLVhxng" name="UserOtp">
+      <modelElement href="OTPMicroservice.uml#_LcSPQHNbEfCZGI2eLVhxng"/>
+      <keywords xmi:id="_L0n28HNbEfCZGI2eLVhxng" keyword="create"/>
+      <stereotypes xmi:id="_L0n28XNbEfCZGI2eLVhxng" name="StyledElement">
+        <modelElement href="OTPMicroservice.uml#_LcS2UnNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L0n28nNbEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_L0n283NbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_L0n29HNbEfCZGI2eLVhxng">
+        <modelElement href="OTPMicroservice.uml#_LcS2UXNbEfCZGI2eLVhxng"/>
+        <type xmi:id="_L0n29XNbEfCZGI2eLVhxng" name="UserOtp">
+          <modelElement href="OTPMicroservice.uml#_K_xSYHNbEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_L0n29nNbEfCZGI2eLVhxng" name="userId">
+        <modelElement href="OTPMicroservice.uml#_LcSPQXNbEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_L0n293NbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_L0n2-HNbEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_L0n2-XNbEfCZGI2eLVhxng" name="phone">
+        <modelElement href="OTPMicroservice.uml#_LcSPQnNbEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_L0n2-nNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_L0n2-3NbEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_L0n2_HNbEfCZGI2eLVhxng" name="otp">
+        <modelElement href="OTPMicroservice.uml#_LcSPQ3NbEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_L0n2_XNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_L0n2_nNbEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_L0n2_3NbEfCZGI2eLVhxng" name="expiresAt">
+        <modelElement href="OTPMicroservice.uml#_LcSPRHNbEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_L0n3AHNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_L0n3AXNbEfCZGI2eLVhxng" name="Instant">
+          <modelElement href="OTPMicroservice.uml#_LbygAXNbEfCZGI2eLVhxng"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_L0desHNbEfCZGI2eLVhxng" name="TwilioConfig">
+    <modelElement href="OTPMicroservice.uml#_K_nhYXNbEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_L0desXNbEfCZGI2eLVhxng" position="-914.0,-376.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_L0desnNbEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="OTPMicroservice.uml#_K_oIcHNbEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_L0des3NbEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="OTPMicroservice.uml#_K_p9oHNbEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_L0detHNbEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_L0detXNbEfCZGI2eLVhxng" name="accountSid">
+      <modelElement href="OTPMicroservice.uml#_LcXu0HNbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L0detnNbEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="OTPMicroservice.uml#_LcYV4HNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L0det3NbEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_L0deuHNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_L0deuXNbEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_L0deunNbEfCZGI2eLVhxng" name="authToken">
+      <modelElement href="OTPMicroservice.uml#_LcYV43NbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L0deu3NbEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="OTPMicroservice.uml#_LcY88HNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L0devHNbEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_L0devXNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_L0devnNbEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_L0dev3NbEfCZGI2eLVhxng" name="initTwilio">
+      <modelElement href="OTPMicroservice.uml#_K_ovgHNbEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_L0dewHNbEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="OTPMicroservice.uml#_K_pWkHNbEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_L0dewXNbEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_L0dewnNbEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+  </nodes>
+</com.yattasolutions.uml.diagrams.classifier:ClassDiagram>

@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:UMLLabProfile="http:///schemas/UMLLabProfile/NS/0" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xsi:schemaLocation="http:///schemas/UMLLabProfile/NS/0 pathmap://UMLLAB_PROFILES/UMLLab.profile.uml#UMLLabProfile-Annotation_2-UMLLabProfile">
+  <uml:Model xmi:id="_Sk4qoHNQEfCZGI2eLVhxng" name="ApiGatewayMicroservice">
+    <eAnnotations xmi:id="_SwVssHNQEfCZGI2eLVhxng" source="http://ns.yatta.de/umllab">
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_SwWTwHNQEfCZGI2eLVhxng" source="codegen">
+        <details xmi:id="_SwW60HNQEfCZGI2eLVhxng" key="codegenDirectory" value="/ApiGatewayMicroservice/src/main/java"/>
+        <details xmi:id="_TbVKcHNQEfCZGI2eLVhxng" key="AssociatedSourceCode" value="/ApiGatewayMicroservice/src/main/java/training/iqgateway/ApiGatewayMicroserviceApplication.java;230737198/1;/ApiGatewayMicroservice/src/test/java/cps/ApiGatewayMicroserviceApplicationTests.java;1127063190/1;"/>
+      </contents>
+    </eAnnotations>
+    <elementImport xmi:id="_S3Q0EHNQEfCZGI2eLVhxng">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+    </elementImport>
+    <elementImport xmi:id="_S3Q0EXNQEfCZGI2eLVhxng">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#byte"/>
+    </elementImport>
+    <elementImport xmi:id="_S3Q0EnNQEfCZGI2eLVhxng">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#char"/>
+    </elementImport>
+    <elementImport xmi:id="_S3Q0E3NQEfCZGI2eLVhxng">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#double"/>
+    </elementImport>
+    <elementImport xmi:id="_S3Q0FHNQEfCZGI2eLVhxng">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+    </elementImport>
+    <elementImport xmi:id="_S3RbIHNQEfCZGI2eLVhxng">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+    </elementImport>
+    <elementImport xmi:id="_S3RbIXNQEfCZGI2eLVhxng">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#long"/>
+    </elementImport>
+    <elementImport xmi:id="_S3RbInNQEfCZGI2eLVhxng">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#short"/>
+    </elementImport>
+    <elementImport xmi:id="_S3RbI3NQEfCZGI2eLVhxng">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </elementImport>
+    <packagedElement xmi:type="uml:Package" xmi:id="_S3HqIHNQEfCZGI2eLVhxng" name="training">
+      <packagedElement xmi:type="uml:Package" xmi:id="_S3MioHNQEfCZGI2eLVhxng" name="iqgateway">
+        <packagedElement xmi:type="uml:Class" xmi:id="_S3dBUHNQEfCZGI2eLVhxng" name="ApiGatewayMicroserviceApplication">
+          <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_TYIsgHNQEfCZGI2eLVhxng" name="main" specification="_S3h50HNQEfCZGI2eLVhxng">
+            <ownedParameter xmi:id="_TYIsgXNQEfCZGI2eLVhxng" name="args">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_TYIsgnNQEfCZGI2eLVhxng" value="*"/>
+            </ownedParameter>
+            <language>java</language>
+            <body>SpringApplication.run(ApiGatewayMicroserviceApplication.class, args);
+	</body>
+          </ownedBehavior>
+          <ownedOperation xmi:id="_S3h50HNQEfCZGI2eLVhxng" name="main" isStatic="true" method="_TYIsgHNQEfCZGI2eLVhxng">
+            <ownedParameter xmi:id="_S3h50XNQEfCZGI2eLVhxng" name="args">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_S3jH8HNQEfCZGI2eLVhxng" value="*"/>
+            </ownedParameter>
+          </ownedOperation>
+        </packagedElement>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_S3I4QHNQEfCZGI2eLVhxng" name="org">
+      <packagedElement xmi:type="uml:Package" xmi:id="_S3I4QXNQEfCZGI2eLVhxng" name="springframework">
+        <packagedElement xmi:type="uml:Package" xmi:id="_S3I4QnNQEfCZGI2eLVhxng" name="boot">
+          <packagedElement xmi:type="uml:Package" xmi:id="_S3JfUHNQEfCZGI2eLVhxng" name="autoconfigure">
+            <packagedElement xmi:type="uml:Interface" xmi:id="_TYFpMHNQEfCZGI2eLVhxng" name="SpringBootApplication"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Package" xmi:id="_S3TQUHNQEfCZGI2eLVhxng" name="test">
+            <packagedElement xmi:type="uml:Package" xmi:id="_S3TQUXNQEfCZGI2eLVhxng" name="context">
+              <packagedElement xmi:type="uml:Interface" xmi:id="_TYG3UXNQEfCZGI2eLVhxng" name="SpringBootTest"/>
+            </packagedElement>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Class" xmi:id="_TYEbEHNQEfCZGI2eLVhxng" name="SpringApplication"/>
+        </packagedElement>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_S3SpQHNQEfCZGI2eLVhxng" name="junit">
+        <packagedElement xmi:type="uml:Package" xmi:id="_S3SpQXNQEfCZGI2eLVhxng" name="jupiter">
+          <packagedElement xmi:type="uml:Package" xmi:id="_S3SpQnNQEfCZGI2eLVhxng" name="api">
+            <packagedElement xmi:type="uml:Interface" xmi:id="_TYGQQXNQEfCZGI2eLVhxng" name="Test"/>
+          </packagedElement>
+        </packagedElement>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_S3WToHNQEfCZGI2eLVhxng" name="cps">
+      <packagedElement xmi:type="uml:Class" xmi:id="_S3lkMHNQEfCZGI2eLVhxng" name="ApiGatewayMicroserviceApplicationTests" visibility="package">
+        <eAnnotations xmi:id="_S3mLQHNQEfCZGI2eLVhxng" source="http://ns.yatta.de/umllab">
+          <contents xmi:type="ecore:EAnnotation" xmi:id="_S3mLQXNQEfCZGI2eLVhxng" source="codegen">
+            <details xmi:id="_S3mLQnNQEfCZGI2eLVhxng" key="codegenDirectory" value="/ApiGatewayMicroservice/src/test/java"/>
+          </contents>
+        </eAnnotations>
+        <ownedOperation xmi:id="_S3oAcHNQEfCZGI2eLVhxng" name="contextLoads" visibility="package"/>
+      </packagedElement>
+    </packagedElement>
+    <profileApplication xmi:id="_SwYI8HNQEfCZGI2eLVhxng">
+      <eAnnotations xmi:id="_SwYwAHNQEfCZGI2eLVhxng" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="pathmap://UMLLAB_PROFILES/UMLLab.profile.uml#UMLLabProfile-Annotation_2-UMLLabProfile"/>
+      </eAnnotations>
+      <appliedProfile href="pathmap://UMLLAB_PROFILES/UMLLab.profile.uml#UMLLabProfile"/>
+    </profileApplication>
+  </uml:Model>
+  <UMLLabProfile:TargetLanguage xmi:id="_SwZXEHNQEfCZGI2eLVhxng" base_Package="_Sk4qoHNQEfCZGI2eLVhxng">
+    <languageName>java</languageName>
+  </UMLLabProfile:TargetLanguage>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_S3gEoHNQEfCZGI2eLVhxng" base_Element="_S3dBUHNQEfCZGI2eLVhxng"/>
+  <UMLLabProfile:StyledElement xmi:id="_S3ig4HNQEfCZGI2eLVhxng" base_Element="_S3h50HNQEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_S3kWEHNQEfCZGI2eLVhxng" base_Element="_S3dBUHNQEfCZGI2eLVhxng">
+    <annotations xmi:id="_S3kWEXNQEfCZGI2eLVhxng" name="SpringBootApplication"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_S3myUHNQEfCZGI2eLVhxng" base_Element="_S3lkMHNQEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_S3pOkHNQEfCZGI2eLVhxng" base_Element="_S3oAcHNQEfCZGI2eLVhxng">
+    <annotations xmi:id="_S3pOkXNQEfCZGI2eLVhxng" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_S3qcsHNQEfCZGI2eLVhxng" base_Element="_S3lkMHNQEfCZGI2eLVhxng">
+    <annotations xmi:id="_S3qcsXNQEfCZGI2eLVhxng" name="SpringBootTest"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Reference xmi:id="_TYFCIHNQEfCZGI2eLVhxng" base_Element="_TYEbEHNQEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_TYGQQHNQEfCZGI2eLVhxng" base_Element="_TYFpMHNQEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_TYG3UHNQEfCZGI2eLVhxng" base_Element="_TYGQQXNQEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_TYHeYHNQEfCZGI2eLVhxng" base_Element="_TYG3UXNQEfCZGI2eLVhxng"/>
+</xmi:XMI>

@@ -1,0 +1,2455 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<com.yattasolutions.uml.diagrams.classifier:ClassDiagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:com.yattasolutions.uml.diagrams.classifier="http://ns.yatta-solutions.com/umllab/diagrams/classifier/1.1.0" xmi:id="_z9E6MHNXEfCZGI2eLVhxng">
+  <modelElement href="LoginMicroservice.uml#_z2JLwHNXEfCZGI2eLVhxng"/>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_1eFZ8HNXEfCZGI2eLVhxng" sourceAnchor="148.0,203.0" targetAnchor="171.0,123.0" target="_1fMNMHNXEfCZGI2eLVhxng" source="_1eHPKXNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1PYPkXNXEfCZGI2eLVhxng"/>
+    <bendpoints xmi:id="_ieGah3NaEfCZGI2eLVhxng" sourceY="95" targetX="-810" targetY="290"/>
+    <bendpoints xmi:id="_ieGaiHNaEfCZGI2eLVhxng" sourceX="810" sourceY="95" targetY="290"/>
+    <stereotypes xmi:id="_1eFZ8XNXEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="LoginMicroservice.uml#_1PYPk3NXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_1eFZ8nNXEfCZGI2eLVhxng" text="">
+      <visualProperties xmi:id="_2bHC4HNXEfCZGI2eLVhxng" position="17.0,2.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_1eFZ83NXEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="LoginMicroservice.uml#_1PYPknNXEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_2bGb4HNXEfCZGI2eLVhxng" position="1.0,5.0"/>
+      <visibility xmi:id="_1eFZ9HNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1eFZ9XNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_1eFZ9nNXEfCZGI2eLVhxng" aggregationKind="NONE" name="adminServiceImplRef" navigable="true">
+      <modelElement href="LoginMicroservice.uml#_1O_OBHNXEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_2bHC4XNXEfCZGI2eLVhxng" position="-128.0,39.999999999999886"/>
+      <visibility xmi:id="_1eFZ93NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1eFZ-HNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_1eGBAHNXEfCZGI2eLVhxng" sourceAnchor="274.0,0.0" targetAnchor="0.0,62.0" target="_1fDqUHNXEfCZGI2eLVhxng" source="_1eHPKXNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1PYPlHNXEfCZGI2eLVhxng"/>
+    <bendpoints xmi:id="_ieGaiXNaEfCZGI2eLVhxng" sourceY="-307" targetX="-505"/>
+    <stereotypes xmi:id="_1eGBAXNXEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="LoginMicroservice.uml#_1PY2oHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_1eGBAnNXEfCZGI2eLVhxng" text="">
+      <visualProperties xmi:id="_2bHp8XNXEfCZGI2eLVhxng" position="232.0,-22.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_1eGBA3NXEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="LoginMicroservice.uml#_1PYPlXNXEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_2bHp8HNXEfCZGI2eLVhxng" position="2.000000000000007,-87.0"/>
+      <visibility xmi:id="_1eGBBHNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1eGBBXNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_1eGBBnNXEfCZGI2eLVhxng" aggregationKind="NONE" name="customerServicesImplRef" navigable="true">
+      <modelElement href="LoginMicroservice.uml#_1O_1EnNXEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_2bHp8nNXEfCZGI2eLVhxng" position="-215.0,-52.0"/>
+      <visibility xmi:id="_1eGBB3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1eGBCHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_1eGoEHNXEfCZGI2eLVhxng" sourceAnchor="244.0,0.0" targetAnchor="171.0,0.0" target="_1fJJ4HNXEfCZGI2eLVhxng" source="_1eHPKXNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1PY2oXNXEfCZGI2eLVhxng"/>
+    <bendpoints xmi:id="_ieGainNaEfCZGI2eLVhxng" sourceY="-726" targetX="-1065" targetY="-365"/>
+    <bendpoints xmi:id="_ieGai3NaEfCZGI2eLVhxng" sourceX="1065" sourceY="-726" targetY="-365"/>
+    <stereotypes xmi:id="_1eGoEXNXEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="LoginMicroservice.uml#_1PZdsHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_1eGoEnNXEfCZGI2eLVhxng" text="">
+      <visualProperties xmi:id="_2bIRAHNXEfCZGI2eLVhxng" position="-65.00000000000011,2.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_1eGoE3NXEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="LoginMicroservice.uml#_1PY2onNXEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_2bHp83NXEfCZGI2eLVhxng" position="1.9999999999999982,-112.0"/>
+      <visibility xmi:id="_1eGoFHNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1eGoFXNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_1eGoFnNXEfCZGI2eLVhxng" aggregationKind="NONE" name="hospitalServicesImplRef" navigable="true">
+      <modelElement href="LoginMicroservice.uml#_1PAcIHNXEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_2bIRAXNXEfCZGI2eLVhxng" position="-142.0000000000001,-90.00000000000006"/>
+      <visibility xmi:id="_1eGoF3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1eGoGHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_1eGoGXNXEfCZGI2eLVhxng" sourceAnchor="118.0,203.0" targetAnchor="201.0,123.0" target="_1fP3kHNXEfCZGI2eLVhxng" source="_1eHPKXNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1PZdsXNXEfCZGI2eLVhxng"/>
+    <bendpoints xmi:id="_ieGajHNaEfCZGI2eLVhxng" sourceY="35" targetX="1596" targetY="619"/>
+    <bendpoints xmi:id="_ieGajXNaEfCZGI2eLVhxng" sourceX="-1596" sourceY="35" targetY="619"/>
+    <stereotypes xmi:id="_1eGoGnNXEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="LoginMicroservice.uml#_1PZds3NXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_1eGoG3NXEfCZGI2eLVhxng" text="">
+      <visualProperties xmi:id="_2bIRA3NXEfCZGI2eLVhxng" position="-106.0,-20.999999999999773"/>
+    </nameVisual>
+    <sourceRole xmi:id="_1eGoHHNXEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="LoginMicroservice.uml#_1PZdsnNXEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_2bIRAnNXEfCZGI2eLVhxng" position="-163.0,37.0"/>
+      <visibility xmi:id="_1eGoHXNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1eGoHnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_1eGoH3NXEfCZGI2eLVhxng" aggregationKind="NONE" name="insurerServiceImplRef" navigable="true">
+      <modelElement href="LoginMicroservice.uml#_1PAcI3NXEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_2bI4EHNXEfCZGI2eLVhxng" position="10.999999999999773,21.00000000000091"/>
+      <visibility xmi:id="_1eGoIHNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1eGoIXNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_1eHPIHNXEfCZGI2eLVhxng" sourceAnchor="34.0,0.0" targetAnchor="171.0,0.0" target="_1fGGkHNXEfCZGI2eLVhxng" source="_1eHPKXNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1PaEwHNXEfCZGI2eLVhxng"/>
+    <bendpoints xmi:id="_2bF0yXNXEfCZGI2eLVhxng" sourceY="-422" targetX="-1181" targetY="-244"/>
+    <bendpoints xmi:id="_2bF0ynNXEfCZGI2eLVhxng" sourceX="1181" sourceY="-422" targetY="-244"/>
+    <stereotypes xmi:id="_1eHPIXNXEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="LoginMicroservice.uml#_1PaEwnNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_1eHPInNXEfCZGI2eLVhxng" text="">
+      <visualProperties xmi:id="_2bI4EnNXEfCZGI2eLVhxng" position="-601.4251704009803,221.26710111556682"/>
+    </nameVisual>
+    <sourceRole xmi:id="_1eHPI3NXEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="LoginMicroservice.uml#_1PaEwXNXEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_2bI4EXNXEfCZGI2eLVhxng" position="3.158870558715833,-70.59651264914234"/>
+      <visibility xmi:id="_1eHPJHNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1eHPJXNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_1eHPJnNXEfCZGI2eLVhxng" aggregationKind="NONE" name="verifierServiceImplRef" navigable="true">
+      <modelElement href="LoginMicroservice.uml#_1PBDMHNXEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_2bI4E3NXEfCZGI2eLVhxng" position="-1233.9324746368457,-189.77504989779834"/>
+      <visibility xmi:id="_1eHPJ3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1eHPKHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_1eYU4HNXEfCZGI2eLVhxng" source="_1eYU6XNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1PUlMXNXEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_1eYU4XNXEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="LoginMicroservice.uml#_1PUlM3NXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_1eYU4nNXEfCZGI2eLVhxng" text=""/>
+    <sourceRole xmi:id="_1eYU43NXEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="LoginMicroservice.uml#_1PUlMnNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1eYU5HNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1eYU5XNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_1eYU5nNXEfCZGI2eLVhxng" aggregationKind="NONE" name="_id" navigable="true">
+      <modelElement href="LoginMicroservice.uml#_1O5HYXNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1eYU53NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1eYU6HNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_1ecmUHNXEfCZGI2eLVhxng" source="_1ed0dHNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1PT-IHNXEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_1edNY3NXEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="LoginMicroservice.uml#_1PUlMHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_1edNYHNXEfCZGI2eLVhxng" text=""/>
+    <sourceRole xmi:id="_1edNYXNXEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="LoginMicroservice.uml#_1PT-IXNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1ed0cHNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1edNZHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_1edNYnNXEfCZGI2eLVhxng" aggregationKind="NONE" name="_id" navigable="true">
+      <modelElement href="LoginMicroservice.uml#_1O3SMnNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1ed0cnNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1ed0cXNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_1efpoHNXEfCZGI2eLVhxng" source="_1eg3wHNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1PXohHNXEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_1egQs3NXEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="LoginMicroservice.uml#_1PYPkHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_1egQsHNXEfCZGI2eLVhxng" text=""/>
+    <sourceRole xmi:id="_1egQsXNXEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="LoginMicroservice.uml#_1PXohXNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1egQtXNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1egQtHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_1egQsnNXEfCZGI2eLVhxng" aggregationKind="NONE" name="_id" navigable="true">
+      <modelElement href="LoginMicroservice.uml#_1O-m8HNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1egQt3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1egQtnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_1eiF4HNXEfCZGI2eLVhxng" sourceAnchor="0.0,131.0" targetAnchor="69.0,156.0" target="_1eOj4HNXEfCZGI2eLVhxng" source="_1elJMHNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1PXBdHNXEfCZGI2eLVhxng"/>
+    <bendpoints xmi:id="_ieGag3NaEfCZGI2eLVhxng" sourceX="-1374" targetY="74"/>
+    <stereotypes xmi:id="_1ejUBHNXEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="LoginMicroservice.uml#_1PXBdnNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_1ejUAXNXEfCZGI2eLVhxng" text="">
+      <visualProperties xmi:id="_2bJfIHNXEfCZGI2eLVhxng" position="1.0,-60.00000000000068"/>
+    </nameVisual>
+    <sourceRole xmi:id="_1ejUAnNXEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="LoginMicroservice.uml#_1PXBdXNXEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_2bI4FHNXEfCZGI2eLVhxng" position="-101.0,-51.0"/>
+      <visibility xmi:id="_1ej7FXNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1ej7FHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_1ejUA3NXEfCZGI2eLVhxng" aggregationKind="NONE" name="address" navigable="true">
+      <modelElement href="LoginMicroservice.uml#_1O9Y1nNXEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_2bJfIXNXEfCZGI2eLVhxng" position="165.0,23.000000000000654"/>
+      <visibility xmi:id="_1ekiIXNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1ekiIHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_1eis8HNXEfCZGI2eLVhxng" sourceAnchor="0.0,161.0" targetAnchor="90.0,116.0" target="_1eUDcHNXEfCZGI2eLVhxng" source="_1elJMHNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1PXBd3NXEfCZGI2eLVhxng"/>
+    <bendpoints xmi:id="_ieGahHNaEfCZGI2eLVhxng" sourceX="-1547" targetY="143"/>
+    <stereotypes xmi:id="_1ejUCHNXEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="LoginMicroservice.uml#_1PXogHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_1ejUBXNXEfCZGI2eLVhxng" text="">
+      <visualProperties xmi:id="_2bJfI3NXEfCZGI2eLVhxng" position="41.00000000000023,-20.000000000000426"/>
+    </nameVisual>
+    <sourceRole xmi:id="_1ejUBnNXEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="LoginMicroservice.uml#_1PXBeHNXEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_2bJfInNXEfCZGI2eLVhxng" position="-107.0,7.0"/>
+      <visibility xmi:id="_1ekiI3NXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1ekiInNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_1ejUB3NXEfCZGI2eLVhxng" aggregationKind="NONE" name="bank_account_details" navigable="true">
+      <modelElement href="LoginMicroservice.uml#_1O9_4HNXEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_2bJfJHNXEfCZGI2eLVhxng" position="1.0000000000002274,53.00000000000054"/>
+      <visibility xmi:id="_1ekiJXNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1ekiJHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_1eis8XNXEfCZGI2eLVhxng" sourceAnchor="0.0,191.0" targetAnchor="0.0,58.0" target="_1eV4oHNXEfCZGI2eLVhxng" source="_1elJMHNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1PXogXNXEfCZGI2eLVhxng"/>
+    <bendpoints xmi:id="_ieGahXNaEfCZGI2eLVhxng" sourceX="-1659" targetX="-20" targetY="389"/>
+    <bendpoints xmi:id="_ieGahnNaEfCZGI2eLVhxng" sourceX="-1659" sourceY="-389" targetX="-20"/>
+    <stereotypes xmi:id="_1ejUDHNXEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="LoginMicroservice.uml#_1PXog3NXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_1ejUCXNXEfCZGI2eLVhxng" text="">
+      <visualProperties xmi:id="_2bKGMXNXEfCZGI2eLVhxng" position="1.0,135.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_1ejUCnNXEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="LoginMicroservice.uml#_1PXognNXEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_2bKGMHNXEfCZGI2eLVhxng" position="-16.0,41.0"/>
+      <visibility xmi:id="_1ekiJ3NXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1ekiJnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_1ejUC3NXEfCZGI2eLVhxng" aggregationKind="NONE" name="policies" navigable="true">
+      <modelElement href="LoginMicroservice.uml#_1O9_4XNXEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_2bKGMnNXEfCZGI2eLVhxng" position="-76.0,42.999999999999545"/>
+      <visibility xmi:id="_1ekiKXNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1ekiKHNXEfCZGI2eLVhxng" label="1..*" max="-1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_1ejUAHNXEfCZGI2eLVhxng" source="_1elJMHNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1PXBcXNXEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_1ej7E3NXEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="LoginMicroservice.uml#_1PXBc3NXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_1ej7EHNXEfCZGI2eLVhxng" text=""/>
+    <sourceRole xmi:id="_1ej7EXNXEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="LoginMicroservice.uml#_1PXBcnNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1ekiK3NXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1ekiKnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_1ej7EnNXEfCZGI2eLVhxng" aggregationKind="NONE" name="_id" navigable="true">
+      <modelElement href="LoginMicroservice.uml#_1O8xwHNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1ekiLXNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1ekiLHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_1eozkHNXEfCZGI2eLVhxng" sourceAnchor="107.0,183.0" targetAnchor="138.0,63.0" target="_1eOj4HNXEfCZGI2eLVhxng" source="_1erP1nNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1PVMQnNXEfCZGI2eLVhxng"/>
+    <bendpoints xmi:id="_ieGagHNaEfCZGI2eLVhxng" sourceY="148" targetX="322"/>
+    <stereotypes xmi:id="_1epapHNXEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="LoginMicroservice.uml#_1PVMRHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_1epaoXNXEfCZGI2eLVhxng" text="">
+      <visualProperties xmi:id="_2bKtQXNXEfCZGI2eLVhxng" position="-195.0,-21.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_1epaonNXEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="LoginMicroservice.uml#_1PVMQ3NXEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_2bKtQHNXEfCZGI2eLVhxng" position="-17.0,58.0"/>
+      <visibility xmi:id="_1eqoxXNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1eqoxHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_1epao3NXEfCZGI2eLVhxng" aggregationKind="NONE" name="address" navigable="true">
+      <modelElement href="LoginMicroservice.uml#_1O7jonNXEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_2bKtQnNXEfCZGI2eLVhxng" position="44.0,1.9999999999999432"/>
+      <visibility xmi:id="_1eqox3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1eqoxnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_1eozkXNXEfCZGI2eLVhxng" sourceAnchor="0.0,52.0" targetAnchor="129.0,48.0" target="_1eS1UHNXEfCZGI2eLVhxng" source="_1erP1nNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1PVzUHNXEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_1epaqHNXEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="LoginMicroservice.uml#_1PWaYHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_1epapXNXEfCZGI2eLVhxng" text="">
+      <visualProperties xmi:id="_2bKtRHNXEfCZGI2eLVhxng" position="-27.0,-21.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_1epapnNXEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="LoginMicroservice.uml#_1PVzUXNXEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_2bKtQ3NXEfCZGI2eLVhxng" position="-27.0,-51.0"/>
+      <visibility xmi:id="_1eqoyXNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1eqoyHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_1epap3NXEfCZGI2eLVhxng" aggregationKind="NONE" name="contact_info" navigable="true">
+      <modelElement href="LoginMicroservice.uml#_1O8KsHNXEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_2bKtRXNXEfCZGI2eLVhxng" position="5.0,2.0"/>
+      <visibility xmi:id="_1eqoy3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1eqoynNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_1eozknNXEfCZGI2eLVhxng" sourceAnchor="77.0,183.0" targetAnchor="109.0,0.0" target="_1eUDcHNXEfCZGI2eLVhxng" source="_1erP1nNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1PWaYXNXEfCZGI2eLVhxng"/>
+    <bendpoints xmi:id="_ieGagXNaEfCZGI2eLVhxng" sourceY="69" targetX="515" targetY="-17"/>
+    <bendpoints xmi:id="_ieGagnNaEfCZGI2eLVhxng" sourceX="-515" sourceY="69" targetY="-17"/>
+    <stereotypes xmi:id="_1eparHNXEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="LoginMicroservice.uml#_1PXBcHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_1epaqXNXEfCZGI2eLVhxng" text="">
+      <visualProperties xmi:id="_2bLUUHNXEfCZGI2eLVhxng" position="3.0,2.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_1epaqnNXEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="LoginMicroservice.uml#_1PWaYnNXEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_2bKtRnNXEfCZGI2eLVhxng" position="-57.0,19.0"/>
+      <visibility xmi:id="_1eqozXNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1eqozHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_1epaq3NXEfCZGI2eLVhxng" aggregationKind="NONE" name="bankDetails" navigable="true">
+      <modelElement href="LoginMicroservice.uml#_1O8KsXNXEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_2bLUUXNXEfCZGI2eLVhxng" position="1.0,-41.99999999999997"/>
+      <visibility xmi:id="_1erP0HNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1eqoznNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_1epaoHNXEfCZGI2eLVhxng" source="_1erP1nNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1PUlNHNXEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_1eqow3NXEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="LoginMicroservice.uml#_1PVMQXNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_1eqowHNXEfCZGI2eLVhxng" text=""/>
+    <sourceRole xmi:id="_1eqowXNXEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="LoginMicroservice.uml#_1PVMQHNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1erP0nNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1erP0XNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_1eqownNXEfCZGI2eLVhxng" aggregationKind="NONE" name="_id" navigable="true">
+      <modelElement href="LoginMicroservice.uml#_1O68kHNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1erP1HNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1erP03NXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:GeneralizationVisual" xmi:id="_1eykkHNXEfCZGI2eLVhxng" sourceAnchor="15.0,0.0" targetAnchor="203.0,96.0" dashed="true" superClass="_1ezysHNXEfCZGI2eLVhxng" subClass="_1fP3kHNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1ONK4HNXEfCZGI2eLVhxng"/>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:GeneralizationVisual" xmi:id="_1e0ZwHNXEfCZGI2eLVhxng" sourceAnchor="171.0,0.0" targetAnchor="157.0,0.0" dashed="true" superClass="_1e22AnNXEfCZGI2eLVhxng" subClass="_1fDqUHNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1OLVsHNXEfCZGI2eLVhxng"/>
+    <bendpoints xmi:id="_ieHBk3NaEfCZGI2eLVhxng" sourceY="-387" targetX="-667" targetY="-541"/>
+    <bendpoints xmi:id="_ieHBlHNaEfCZGI2eLVhxng" sourceX="667" sourceY="-387" targetY="-541"/>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_1e1n4HNXEfCZGI2eLVhxng" source="_1fDqUHNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1Par0XNXEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_1e2O83NXEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="LoginMicroservice.uml#_1PbS4HNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_1e2O8HNXEfCZGI2eLVhxng" text=""/>
+    <sourceRole xmi:id="_1e2O8XNXEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="LoginMicroservice.uml#_1Par0nNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1e2O9XNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1e2O9HNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_1e2O8nNXEfCZGI2eLVhxng" aggregationKind="NONE" name="reactiveMongoTemplate" navigable="true">
+      <modelElement href="LoginMicroservice.uml#_1PBqQ3NXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1e22AHNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1e2O9nNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:GeneralizationVisual" xmi:id="_1e4EIHNXEfCZGI2eLVhxng" sourceAnchor="141.0,123.0" targetAnchor="151.0,0.0" dashed="true" superClass="_1e5SSXNXEfCZGI2eLVhxng" subClass="_1fJJ4HNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1OMj0HNXEfCZGI2eLVhxng"/>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_1e4rMHNXEfCZGI2eLVhxng" source="_1fJJ4HNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1PbS4XNXEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_1e5SQ3NXEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="LoginMicroservice.uml#_1PbS43NXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_1e5SQHNXEfCZGI2eLVhxng" text=""/>
+    <sourceRole xmi:id="_1e5SQXNXEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="LoginMicroservice.uml#_1PbS4nNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1e5SRXNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1e5SRHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_1e5SQnNXEfCZGI2eLVhxng" aggregationKind="NONE" name="reactiveMongoTemplate" navigable="true">
+      <modelElement href="LoginMicroservice.uml#_1PCRUHNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1e5SR3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1e5SRnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:GeneralizationVisual" xmi:id="_1e6gYHNXEfCZGI2eLVhxng" sourceAnchor="201.0,0.0" targetAnchor="150.0,0.0" dashed="true" superClass="_1e8Vl3NXEfCZGI2eLVhxng" subClass="_1fGGkHNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1OOZAHNXEfCZGI2eLVhxng"/>
+    <bendpoints xmi:id="_2bGb1HNXEfCZGI2eLVhxng" sourceY="-394" targetX="-1971" targetY="-243"/>
+    <bendpoints xmi:id="_2bGb1XNXEfCZGI2eLVhxng" sourceX="1971" sourceY="-394" targetY="-243"/>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_1e7HcHNXEfCZGI2eLVhxng" source="_1fGGkHNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1Pb58XNXEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_1e8VkXNXEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="LoginMicroservice.uml#_1PchAHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_1e7ugHNXEfCZGI2eLVhxng" text=""/>
+    <sourceRole xmi:id="_1e7ugXNXEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="LoginMicroservice.uml#_1Pb58nNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1e8Vk3NXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1e8VknNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_1e8VkHNXEfCZGI2eLVhxng" aggregationKind="NONE" name="reactiveMongoTemplate" navigable="true">
+      <modelElement href="LoginMicroservice.uml#_1PC4YnNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1e8VlXNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1e8VlHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:GeneralizationVisual" xmi:id="_1e9jsHNXEfCZGI2eLVhxng" sourceAnchor="342.0,57.0" targetAnchor="0.0,48.0" dashed="true" superClass="_1fB1JXNXEfCZGI2eLVhxng" subClass="_1fMNMHNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1OKHkHNXEfCZGI2eLVhxng"/>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_1e__8HNXEfCZGI2eLVhxng" source="_1fMNMHNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1PaEw3NXEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_1fAnA3NXEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="LoginMicroservice.uml#_1Par0HNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_1fAnAHNXEfCZGI2eLVhxng" text=""/>
+    <sourceRole xmi:id="_1fAnAXNXEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="LoginMicroservice.uml#_1PaExHNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1fB1IXNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1fB1IHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_1fAnAnNXEfCZGI2eLVhxng" aggregationKind="NONE" name="reactiveMongoTemplate" navigable="true">
+      <modelElement href="LoginMicroservice.uml#_1PBqQHNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1fB1I3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1fB1InNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_1fPQgHNXEfCZGI2eLVhxng" source="_1fP3kHNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1PbS5HNXEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_1fPQgXNXEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="LoginMicroservice.uml#_1Pb58HNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_1fPQgnNXEfCZGI2eLVhxng" text=""/>
+    <sourceRole xmi:id="_1fPQg3NXEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="LoginMicroservice.uml#_1PbS5XNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1fPQhHNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1fPQhXNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_1fPQhnNXEfCZGI2eLVhxng" aggregationKind="NONE" name="reactiveMongoTemplate" navigable="true">
+      <modelElement href="LoginMicroservice.uml#_1PCRU3NXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1fPQh3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1fPQiHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_1fTh8HNXEfCZGI2eLVhxng" sourceAnchor="395.0,199.0" targetAnchor="0.0,61.0" target="_1fMNMHNXEfCZGI2eLVhxng" source="_1fdS-XNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1PchBHNXEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_1fUwE3NXEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="LoginMicroservice.uml#_1PdIEHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_1fUwEHNXEfCZGI2eLVhxng" text="">
+      <visualProperties xmi:id="_2bL7YHNXEfCZGI2eLVhxng" position="-10.0,-21.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_1fUwEXNXEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="LoginMicroservice.uml#_1PchBXNXEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_2bLUUnNXEfCZGI2eLVhxng" position="11.0,-51.0"/>
+      <visibility xmi:id="_1fXzYXNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1fXzYHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_1fUwEnNXEfCZGI2eLVhxng" aggregationKind="NONE" name="adminServiceImplRef" navigable="true">
+      <modelElement href="LoginMicroservice.uml#_1PDfc3NXEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_2bL7YXNXEfCZGI2eLVhxng" position="-93.0,17.0"/>
+      <visibility xmi:id="_1fXzY3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1fXzYnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_1fTh8XNXEfCZGI2eLVhxng" sourceAnchor="395.0,51.0" targetAnchor="171.0,123.0" target="_1fDqUHNXEfCZGI2eLVhxng" source="_1fdS-XNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1PdIEXNXEfCZGI2eLVhxng"/>
+    <bendpoints xmi:id="_ieGajnNaEfCZGI2eLVhxng" sourceX="253" targetY="44"/>
+    <stereotypes xmi:id="_1fVXI3NXEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="LoginMicroservice.uml#_1PdIE3NXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_1fVXIHNXEfCZGI2eLVhxng" text="">
+      <visualProperties xmi:id="_2bMicXNXEfCZGI2eLVhxng" position="-77.0,-20.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_1fVXIXNXEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="LoginMicroservice.uml#_1PdIEnNXEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_2bMicHNXEfCZGI2eLVhxng" position="15.0,2.0"/>
+      <visibility xmi:id="_1fYacnNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1fYacXNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_1fVXInNXEfCZGI2eLVhxng" aggregationKind="NONE" name="customerServicesImplRef" navigable="true">
+      <modelElement href="LoginMicroservice.uml#_1PEGgXNXEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_2bMicnNXEfCZGI2eLVhxng" position="-183.0,46.0"/>
+      <visibility xmi:id="_1fYadHNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1fYac3NXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_1fUJAHNXEfCZGI2eLVhxng" sourceAnchor="395.0,97.0" targetAnchor="171.0,123.0" target="_1fJJ4HNXEfCZGI2eLVhxng" source="_1fdS-XNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1PdIFHNXEfCZGI2eLVhxng"/>
+    <bendpoints xmi:id="_ieGaj3NaEfCZGI2eLVhxng" sourceX="612" targetY="82"/>
+    <stereotypes xmi:id="_1fVXJ3NXEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="LoginMicroservice.uml#_1PdIFnNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_1fVXJHNXEfCZGI2eLVhxng" text="">
+      <visualProperties xmi:id="_2bNJgHNXEfCZGI2eLVhxng" position="2.0,-69.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_1fVXJXNXEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="LoginMicroservice.uml#_1PdIFXNXEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_2bMic3NXEfCZGI2eLVhxng" position="38.0,2.0"/>
+      <visibility xmi:id="_1fYad3NXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1fYadnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_1fVXJnNXEfCZGI2eLVhxng" aggregationKind="NONE" name="hospitalServicesImplRef" navigable="true">
+      <modelElement href="LoginMicroservice.uml#_1PEGhHNXEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_2bNJgXNXEfCZGI2eLVhxng" position="-326.0,39.0"/>
+      <visibility xmi:id="_1fYaeXNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1fYaeHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_1fUJAXNXEfCZGI2eLVhxng" sourceAnchor="0.0,521.0" targetAnchor="129.0,0.0" target="_1fP3kHNXEfCZGI2eLVhxng" source="_1fdS-XNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1PdIF3NXEfCZGI2eLVhxng"/>
+    <bendpoints xmi:id="_ieHBkHNaEfCZGI2eLVhxng" sourceX="-2214" targetX="-362" targetY="772"/>
+    <bendpoints xmi:id="_ieHBkXNaEfCZGI2eLVhxng" sourceX="-2214" sourceY="-964" targetX="-362" targetY="-192"/>
+    <bendpoints xmi:id="_ieHBknNaEfCZGI2eLVhxng" sourceX="-1852" sourceY="-964" targetY="-192"/>
+    <stereotypes xmi:id="_1fV-MXNXEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="LoginMicroservice.uml#_1PdvIHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_1fVXKHNXEfCZGI2eLVhxng" text="">
+      <visualProperties xmi:id="_2bNJg3NXEfCZGI2eLVhxng" position="324.99999999999955,41.00000000000102"/>
+    </nameVisual>
+    <sourceRole xmi:id="_1fVXKXNXEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="LoginMicroservice.uml#_1PdIGHNXEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_2bNJgnNXEfCZGI2eLVhxng" position="-16.0,41.0"/>
+      <visibility xmi:id="_1fYafHNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1fYae3NXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_1fV-MHNXEfCZGI2eLVhxng" aggregationKind="NONE" name="insurerServiceImplRef" navigable="true">
+      <modelElement href="LoginMicroservice.uml#_1PEGh3NXEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_2bNJhHNXEfCZGI2eLVhxng" position="2.0000000000002274,-121.00000000000023"/>
+      <visibility xmi:id="_1fYafnNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1fYafXNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_1fUJAnNXEfCZGI2eLVhxng" sourceAnchor="395.0,291.0" targetAnchor="171.0,123.0" target="_1fGGkHNXEfCZGI2eLVhxng" source="_1fdS-XNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1PeWMHNXEfCZGI2eLVhxng"/>
+    <bendpoints xmi:id="_2bGb33NXEfCZGI2eLVhxng" sourceX="394" targetY="474"/>
+    <stereotypes xmi:id="_1fV-NXNXEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="LoginMicroservice.uml#_1PeWMnNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_1fV-MnNXEfCZGI2eLVhxng" text="">
+      <visualProperties xmi:id="_2bNwkHNXEfCZGI2eLVhxng" position="-403.47710412486686,0.7780491869103798"/>
+    </nameVisual>
+    <sourceRole xmi:id="_1fV-M3NXEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="LoginMicroservice.uml#_1PeWMXNXEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_2bNJhXNXEfCZGI2eLVhxng" position="43.5563976177807,-13.148997175602517"/>
+      <visibility xmi:id="_1fYagXNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1fYagHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_1fV-NHNXEfCZGI2eLVhxng" aggregationKind="NONE" name="verifierServiceImplRef" navigable="true">
+      <modelElement href="LoginMicroservice.uml#_1PEGinNXEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_2bNwkXNXEfCZGI2eLVhxng" position="-483.4472211758724,461.5190682967951"/>
+      <visibility xmi:id="_1fYag3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1fYagnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_1fV-NnNXEfCZGI2eLVhxng" source="_1fdS-XNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1PfkUHNXEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_1fZBgXNXEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="LoginMicroservice.uml#_1PfkUnNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_1fYahXNXEfCZGI2eLVhxng" text=""/>
+    <sourceRole xmi:id="_1fYahnNXEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="LoginMicroservice.uml#_1PfkUXNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1fa2sXNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1fa2sHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_1fZBgHNXEfCZGI2eLVhxng" aggregationKind="NONE" name="validAdminObjectId" navigable="true">
+      <modelElement href="LoginMicroservice.uml#_1PEtlXNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1fa2s3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1fa2snNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_1fV-N3NXEfCZGI2eLVhxng" source="_1fdS-XNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1PgLYHNXEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_1fZBhXNXEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="LoginMicroservice.uml#_1PgLYnNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_1fZBgnNXEfCZGI2eLVhxng" text=""/>
+    <sourceRole xmi:id="_1fZBg3NXEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="LoginMicroservice.uml#_1PgLYXNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1fa2tXNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1fa2tHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_1fZBhHNXEfCZGI2eLVhxng" aggregationKind="NONE" name="validCustomerObjectId" navigable="true">
+      <modelElement href="LoginMicroservice.uml#_1PFUo3NXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1fa2t3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1fa2tnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_1fWlQHNXEfCZGI2eLVhxng" source="_1fdS-XNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1PgycHNXEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_1fZoknNXEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="LoginMicroservice.uml#_1PgycnNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_1fZBhnNXEfCZGI2eLVhxng" text=""/>
+    <sourceRole xmi:id="_1fZokHNXEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="LoginMicroservice.uml#_1PgycXNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1fa2uXNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1fa2uHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_1fZokXNXEfCZGI2eLVhxng" aggregationKind="NONE" name="validHospitalObjectId" navigable="true">
+      <modelElement href="LoginMicroservice.uml#_1PF7sXNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1fa2u3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1fa2unNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_1fWlQXNXEfCZGI2eLVhxng" source="_1fdS-XNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1PhZgHNXEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_1fZolnNXEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="LoginMicroservice.uml#_1PhZgnNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_1fZok3NXEfCZGI2eLVhxng" text=""/>
+    <sourceRole xmi:id="_1fZolHNXEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="LoginMicroservice.uml#_1PhZgXNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1fa2vXNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1fa2vHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_1fZolXNXEfCZGI2eLVhxng" aggregationKind="NONE" name="validInsurerObjectId" navigable="true">
+      <modelElement href="LoginMicroservice.uml#_1PF7tXNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1fa2v3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1fa2vnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_1fWlQnNXEfCZGI2eLVhxng" source="_1fdS-XNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1PhZg3NXEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_1fZomnNXEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="LoginMicroservice.uml#_1PiAkHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_1fZol3NXEfCZGI2eLVhxng" text=""/>
+    <sourceRole xmi:id="_1fZomHNXEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="LoginMicroservice.uml#_1PhZhHNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1fbdwXNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1fbdwHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_1fZomXNXEfCZGI2eLVhxng" aggregationKind="NONE" name="validVerifierObjectId" navigable="true">
+      <modelElement href="LoginMicroservice.uml#_1PGiwXNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1fbdw3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1fbdwnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_1fcr4HNXEfCZGI2eLVhxng" source="_1fdS-XNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1PchAXNXEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_1fcr4XNXEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="LoginMicroservice.uml#_1PchA3NXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_1fcr4nNXEfCZGI2eLVhxng" text=""/>
+    <sourceRole xmi:id="_1fcr43NXEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="LoginMicroservice.uml#_1PchAnNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1fcr5HNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1fcr5XNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_1fcr5nNXEfCZGI2eLVhxng" aggregationKind="NONE" name="webTestClient" navigable="true">
+      <modelElement href="LoginMicroservice.uml#_1PDfcHNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1fcr53NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1fcr6HNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_1fdS8HNXEfCZGI2eLVhxng" source="_1fdS-XNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_1Pe9QHNXEfCZGI2eLVhxng"/>
+    <stereotypes xmi:id="_1fdS8XNXEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="LoginMicroservice.uml#_1Pe9QnNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <nameVisual xmi:id="_1fdS8nNXEfCZGI2eLVhxng" text=""/>
+    <sourceRole xmi:id="_1fdS83NXEfCZGI2eLVhxng" aggregationKind="NONE" name="">
+      <modelElement href="LoginMicroservice.uml#_1Pe9QXNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1fdS9HNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1fdS9XNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_1fdS9nNXEfCZGI2eLVhxng" aggregationKind="NONE" name="objectMapper" navigable="true">
+      <modelElement href="LoginMicroservice.uml#_1PEtknNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1fdS93NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1fdS-HNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_1fo5IHNXEfCZGI2eLVhxng" name="Exception">
+    <modelElement href="LoginMicroservice.uml#_1OxyoXNXEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_1fo5IXNXEfCZGI2eLVhxng" position="77.0,702.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_1fo5InNXEfCZGI2eLVhxng" name="Reference">
+      <modelElement href="LoginMicroservice.uml#_1OyZsHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_1fo5I3NXEfCZGI2eLVhxng" label="+"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_1eYU6XNXEfCZGI2eLVhxng" name="VerifierEO" associationsOut="_1eYU4HNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_0-0EAHNXEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_1eYU6nNXEfCZGI2eLVhxng" position="-330.0,29.0" size="-1.0,-1.0" visible="false"/>
+    <stereotypes xmi:id="_1eYU63NXEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="LoginMicroservice.uml#_0-0rEHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_1eYU7HNXEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="LoginMicroservice.uml#_0-2gQHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_1eYU7XNXEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_1eYU7nNXEfCZGI2eLVhxng" name="_id">
+      <modelElement href="LoginMicroservice.uml#_1O5HYXNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1eYU73NXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_1O5HYnNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1eYU8HNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1eYU8XNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1eYU8nNXEfCZGI2eLVhxng" name="ObjectId">
+        <modelElement href="LoginMicroservice.uml#_1N0wYHNXEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1eYU83NXEfCZGI2eLVhxng" name="name">
+      <modelElement href="LoginMicroservice.uml#_1O5HZHNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1eYU9HNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1eYU9XNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1eYU9nNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1eYU93NXEfCZGI2eLVhxng" name="email">
+      <modelElement href="LoginMicroservice.uml#_1O5ucHNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1eYU-HNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1eYU-XNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1eYU-nNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1eYU-3NXEfCZGI2eLVhxng" name="password">
+      <modelElement href="LoginMicroservice.uml#_1O5ucXNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1eYU_HNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1eYU_XNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1eYU_nNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1eYU_3NXEfCZGI2eLVhxng" name="available">
+      <modelElement href="LoginMicroservice.uml#_1O6VgHNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1eYVAHNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1eYVAXNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1eYVAnNXEfCZGI2eLVhxng" name="boolean">
+        <modelElement href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1eYVA3NXEfCZGI2eLVhxng" name="claimTypesAuthorized">
+      <modelElement href="LoginMicroservice.uml#_1O6VgXNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1eYVBHNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1eYVBXNXEfCZGI2eLVhxng" label="1..*" max="-1" min="1"/>
+      <type xmi:id="_1eYVBnNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_1eYVB3NXEfCZGI2eLVhxng" name="get_id_asString">
+      <modelElement href="LoginMicroservice.uml#_0-1SIHNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1eYVCHNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_0-15MXNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1eYVCXNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1eYVCnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_1eYVC3NXEfCZGI2eLVhxng">
+        <modelElement href="LoginMicroservice.uml#_0-15MHNXEfCZGI2eLVhxng"/>
+        <type xmi:id="_1eYVDHNXEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </outParameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:InterfaceVisual" xmi:id="_1exWcHNXEfCZGI2eLVhxng" name="VerifierRepository">
+    <modelElement href="LoginMicroservice.uml#_0-9N8HNXEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_1exWcXNXEfCZGI2eLVhxng" position="-268.0,647.0" size="-1.0,-1.0" visible="false"/>
+    <visibility xmi:id="_1exWcnNXEfCZGI2eLVhxng" label="+"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_1fGGkHNXEfCZGI2eLVhxng" name="VerifierServiceImpl" associationsIn="_1eHPIHNXEfCZGI2eLVhxng _1fUJAnNXEfCZGI2eLVhxng" associationsOut="_1e7HcHNXEfCZGI2eLVhxng" generalizations="_1e6gYHNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_0_0JkHNXEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_1fGGkXNXEfCZGI2eLVhxng" position="1025.0,13.0" size="-1.0,-1.0" visible="false"/>
+    <stereotypes xmi:id="_1fGGknNXEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="LoginMicroservice.uml#_0_0woHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_1fGGk3NXEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="LoginMicroservice.uml#_0_1-wnNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_1fGGlHNXEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_1fGGlXNXEfCZGI2eLVhxng" name="reactiveMongoTemplate">
+      <modelElement href="LoginMicroservice.uml#_1PC4YnNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1fGGlnNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_1PC4Y3NXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fGGl3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1fGGmHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1fGGmXNXEfCZGI2eLVhxng" name="ReactiveMongoTemplate">
+        <modelElement href="LoginMicroservice.uml#_1OISYHNXEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_1fGGmnNXEfCZGI2eLVhxng" name="getVerifierByEmail">
+      <modelElement href="LoginMicroservice.uml#_0_0woXNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1fGGm3NXEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="LoginMicroservice.uml#_0_1XsHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_1fGGnHNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_0_1-wHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fGGnXNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1fGGnnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_1fGGn3NXEfCZGI2eLVhxng">
+        <modelElement href="LoginMicroservice.uml#_1OuvU3NXEfCZGI2eLVhxng"/>
+        <type xmi:id="_1fGGoHNXEfCZGI2eLVhxng" name="Mono">
+          <modelElement href="LoginMicroservice.uml#_1N1XcHNXEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_1fGGoXNXEfCZGI2eLVhxng" name="email">
+        <modelElement href="LoginMicroservice.uml#_0_0wonNXEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_1fGGonNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_1fGGo3NXEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_1fGGpHNXEfCZGI2eLVhxng" name="getVerifierById">
+      <modelElement href="LoginMicroservice.uml#_1OvWYHNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1fGGpXNXEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="LoginMicroservice.uml#_1OvWYnNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_1fGGpnNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_1OwkgHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fGGp3NXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1fGGqHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_1fGGqXNXEfCZGI2eLVhxng">
+        <modelElement href="LoginMicroservice.uml#_1Ov9cHNXEfCZGI2eLVhxng"/>
+        <type xmi:id="_1fGGqnNXEfCZGI2eLVhxng" name="Mono">
+          <modelElement href="LoginMicroservice.uml#_1N1XcHNXEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_1fGGq3NXEfCZGI2eLVhxng" name="id">
+        <modelElement href="LoginMicroservice.uml#_1OvWYXNXEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_1fGGrHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_1fGGrXNXEfCZGI2eLVhxng" name="ObjectId">
+          <modelElement href="LoginMicroservice.uml#_1N0wYHNXEfCZGI2eLVhxng"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:InterfaceVisual" xmi:id="_1e8Vl3NXEfCZGI2eLVhxng" name="VerifierService" subclassedBy="_1e6gYHNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_0-Z0UHNXEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_1e8VmHNXEfCZGI2eLVhxng" position="3047.0,-138.0" size="-1.0,-1.0" visible="false"/>
+    <visibility xmi:id="_1e8VmXNXEfCZGI2eLVhxng" label="+"/>
+    <operations xmi:id="_1e8VmnNXEfCZGI2eLVhxng" name="getVerifierByEmail">
+      <modelElement href="LoginMicroservice.uml#_0-abYHNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1e8Vm3NXEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="LoginMicroservice.uml#_0-abYnNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1e8VnHNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1e8VnXNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_1e8VnnNXEfCZGI2eLVhxng">
+        <modelElement href="LoginMicroservice.uml#_1OamQHNXEfCZGI2eLVhxng"/>
+        <type xmi:id="_1e8Vn3NXEfCZGI2eLVhxng" name="Mono">
+          <modelElement href="LoginMicroservice.uml#_1N1XcHNXEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_1e8VoHNXEfCZGI2eLVhxng" name="email">
+        <modelElement href="LoginMicroservice.uml#_0-abYXNXEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_1e8VoXNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_1e8VonNXEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_1e8Vo3NXEfCZGI2eLVhxng" name="getVerifierById">
+      <modelElement href="LoginMicroservice.uml#_1ObNUHNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1e8VpHNXEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="LoginMicroservice.uml#_1Ob0YHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1e8VpXNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1e8VpnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_1e8Vp3NXEfCZGI2eLVhxng">
+        <modelElement href="LoginMicroservice.uml#_1Ob0YXNXEfCZGI2eLVhxng"/>
+        <type xmi:id="_1e8VqHNXEfCZGI2eLVhxng" name="Mono">
+          <modelElement href="LoginMicroservice.uml#_1N1XcHNXEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_1e8VqXNXEfCZGI2eLVhxng" name="id">
+        <modelElement href="LoginMicroservice.uml#_1ObNUXNXEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_1e8VqnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_1e8Vq3NXEfCZGI2eLVhxng" name="ObjectId">
+          <modelElement href="LoginMicroservice.uml#_1N0wYHNXEfCZGI2eLVhxng"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:InterfaceVisual" xmi:id="_1ezysHNXEfCZGI2eLVhxng" name="InsurerService" subclassedBy="_1eykkHNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_0-es0HNXEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_1ezysXNXEfCZGI2eLVhxng" position="-2108.0,-334.0" size="-1.0,-1.0"/>
+    <visibility xmi:id="_1ezysnNXEfCZGI2eLVhxng" label="+"/>
+    <operations xmi:id="_1ezys3NXEfCZGI2eLVhxng" name="getInsurerByEmail">
+      <modelElement href="LoginMicroservice.uml#_0-fT4HNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1ezytHNXEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="LoginMicroservice.uml#_0-f68HNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1ezytXNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1ezytnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_1ezyt3NXEfCZGI2eLVhxng">
+        <modelElement href="LoginMicroservice.uml#_1Ob0YnNXEfCZGI2eLVhxng"/>
+        <type xmi:id="_1ezyuHNXEfCZGI2eLVhxng" name="Mono">
+          <modelElement href="LoginMicroservice.uml#_1N1XcHNXEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_1ezyuXNXEfCZGI2eLVhxng" name="email">
+        <modelElement href="LoginMicroservice.uml#_0-fT4XNXEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_1ezyunNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_1ezyu3NXEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_1ezyvHNXEfCZGI2eLVhxng" name="getInsurerById">
+      <modelElement href="LoginMicroservice.uml#_1OcbcHNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1ezyvXNXEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="LoginMicroservice.uml#_1OdCgHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1ezyvnNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1ezyv3NXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_1ezywHNXEfCZGI2eLVhxng">
+        <modelElement href="LoginMicroservice.uml#_1OdCgXNXEfCZGI2eLVhxng"/>
+        <type xmi:id="_1ezywXNXEfCZGI2eLVhxng" name="Mono">
+          <modelElement href="LoginMicroservice.uml#_1N1XcHNXEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_1ezywnNXEfCZGI2eLVhxng" name="id">
+        <modelElement href="LoginMicroservice.uml#_1OcbcXNXEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_1ezyw3NXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_1ezyxHNXEfCZGI2eLVhxng" name="ObjectId">
+          <modelElement href="LoginMicroservice.uml#_1N0wYHNXEfCZGI2eLVhxng"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_1eS1UHNXEfCZGI2eLVhxng" name="ContactInfoEO" associationsIn="_1eozkXNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_0-kzcHNXEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_1eS1UXNXEfCZGI2eLVhxng" position="-1776.0,-329.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_1eS1UnNXEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="LoginMicroservice.uml#_0-lagHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_1eS1U3NXEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="LoginMicroservice.uml#_0-mBkHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_1eS1VHNXEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_1eS1VXNXEfCZGI2eLVhxng" name="email">
+      <modelElement href="LoginMicroservice.uml#_1O3SMHNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1eS1VnNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1eS1V3NXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1eS1WHNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1eS1WXNXEfCZGI2eLVhxng" name="phone">
+      <modelElement href="LoginMicroservice.uml#_1O3SMXNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1eS1WnNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1eS1W3NXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1eS1XHNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_1eV4oHNXEfCZGI2eLVhxng" name="PolicyDetailEO" associationsIn="_1eis8XNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_0-yO0HNXEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_1eV4oXNXEfCZGI2eLVhxng" position="-2103.0,-222.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_1eV4onNXEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="LoginMicroservice.uml#_0-y14HNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_1eV4o3NXEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="LoginMicroservice.uml#_0-zc8HNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_1eV4pHNXEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_1eV4pXNXEfCZGI2eLVhxng" name="policyId">
+      <modelElement href="LoginMicroservice.uml#_1O4gUnNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1eV4pnNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1eV4p3NXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1eV4qHNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1eV4qXNXEfCZGI2eLVhxng" name="bought_date">
+      <modelElement href="LoginMicroservice.uml#_1O4gU3NXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1eV4qnNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1eV4q3NXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1eV4rHNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1eV4rXNXEfCZGI2eLVhxng" name="expiry_date">
+      <modelElement href="LoginMicroservice.uml#_1O5HYHNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1eV4rnNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1eV4r3NXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1eV4sHNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_1fP3kHNXEfCZGI2eLVhxng" name="InsurerServiceImpl" associationsIn="_1eGoGXNXEfCZGI2eLVhxng _1fUJAXNXEfCZGI2eLVhxng" associationsOut="_1fPQgHNXEfCZGI2eLVhxng" generalizations="_1eykkHNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_0_v4IHNXEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_1fP3kXNXEfCZGI2eLVhxng" position="-1920.0,-219.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_1fP3knNXEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="LoginMicroservice.uml#_0_xGQHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_1fP3k3NXEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="LoginMicroservice.uml#_0_yUYnNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_1fP3lHNXEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_1fP3lXNXEfCZGI2eLVhxng" name="reactiveMongoTemplate">
+      <modelElement href="LoginMicroservice.uml#_1PCRU3NXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1fP3lnNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_1PC4YHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fP3l3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1fP3mHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1fP3mXNXEfCZGI2eLVhxng" name="ReactiveMongoTemplate">
+        <modelElement href="LoginMicroservice.uml#_1OISYHNXEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_1fP3mnNXEfCZGI2eLVhxng" name="getInsurerByEmail">
+      <modelElement href="LoginMicroservice.uml#_0_xtUHNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1fP3m3NXEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="LoginMicroservice.uml#_0_xtUnNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_1fP3nHNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_0_yUYHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fP3nXNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1fP3nnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_1fP3n3NXEfCZGI2eLVhxng">
+        <modelElement href="LoginMicroservice.uml#_1OthMnNXEfCZGI2eLVhxng"/>
+        <type xmi:id="_1fP3oHNXEfCZGI2eLVhxng" name="Mono">
+          <modelElement href="LoginMicroservice.uml#_1N1XcHNXEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_1fP3oXNXEfCZGI2eLVhxng" name="email">
+        <modelElement href="LoginMicroservice.uml#_0_xtUXNXEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_1fP3onNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_1fP3o3NXEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_1fP3pHNXEfCZGI2eLVhxng" name="getInsurerById">
+      <modelElement href="LoginMicroservice.uml#_1OuIQHNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1fP3pXNXEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="LoginMicroservice.uml#_1OuIQnNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_1fP3pnNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_1OuvUXNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fP3p3NXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1fP3qHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_1fP3qXNXEfCZGI2eLVhxng">
+        <modelElement href="LoginMicroservice.uml#_1OuvUHNXEfCZGI2eLVhxng"/>
+        <type xmi:id="_1fP3qnNXEfCZGI2eLVhxng" name="Mono">
+          <modelElement href="LoginMicroservice.uml#_1N1XcHNXEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_1fP3q3NXEfCZGI2eLVhxng" name="id">
+        <modelElement href="LoginMicroservice.uml#_1OuIQXNXEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_1fP3rHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_1fP3rXNXEfCZGI2eLVhxng" name="ObjectId">
+          <modelElement href="LoginMicroservice.uml#_1N0wYHNXEfCZGI2eLVhxng"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_1eUDcHNXEfCZGI2eLVhxng" name="BankAccountDetailsEO" associationsIn="_1eis8HNXEfCZGI2eLVhxng _1eozknNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_0-hwIHNXEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_1eUDcXNXEfCZGI2eLVhxng" position="-2101.0,-64.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_1eUDcnNXEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="LoginMicroservice.uml#_0-iXMHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_1eUDc3NXEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="LoginMicroservice.uml#_0-i-QHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_1eUDdHNXEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_1eUDdXNXEfCZGI2eLVhxng" name="bankName">
+      <modelElement href="LoginMicroservice.uml#_1O2rIHNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1eUDdnNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1eUDd3NXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1eUDeHNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1eUDeXNXEfCZGI2eLVhxng" name="accountNumber">
+      <modelElement href="LoginMicroservice.uml#_1O2rIXNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1eUDenNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1eUDe3NXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1eUDfHNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1eUDfXNXEfCZGI2eLVhxng" name="ifscCode">
+      <modelElement href="LoginMicroservice.uml#_1O2rInNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1eUDfnNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1eUDf3NXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1eUDgHNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_1eOj4HNXEfCZGI2eLVhxng" name="AddressEO" associationsIn="_1eiF4HNXEfCZGI2eLVhxng _1eozkHNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_0-bpgHNXEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_1eOj4XNXEfCZGI2eLVhxng" position="-1907.0,-65.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_1eOj4nNXEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="LoginMicroservice.uml#_0-bpgXNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_1eOj43NXEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="LoginMicroservice.uml#_0-c3oHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_1eOj5HNXEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_1eOj5XNXEfCZGI2eLVhxng" name="street">
+      <modelElement href="LoginMicroservice.uml#_1O1dAHNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1eOj5nNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1ePK8HNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1ePK8XNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1ePK8nNXEfCZGI2eLVhxng" name="city">
+      <modelElement href="LoginMicroservice.uml#_1O2EEHNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1ePK83NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1ePK9HNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1ePK9XNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1ePK9nNXEfCZGI2eLVhxng" name="state">
+      <modelElement href="LoginMicroservice.uml#_1O2EEXNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1ePK93NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1ePK-HNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1ePK-XNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1ePK-nNXEfCZGI2eLVhxng" name="pincode">
+      <modelElement href="LoginMicroservice.uml#_1O2EEnNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1ePK-3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1ePK_HNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1ePK_XNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1ePK_nNXEfCZGI2eLVhxng" name="country">
+      <modelElement href="LoginMicroservice.uml#_1O2EE3NXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1ePK_3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1ePLAHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1ePLAXNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_1erP1nNXEfCZGI2eLVhxng" name="HospitalEO" associationsOut="_1eozkHNXEfCZGI2eLVhxng _1eozkXNXEfCZGI2eLVhxng _1eozknNXEfCZGI2eLVhxng _1epaoHNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_0-_qMHNXEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_1erP13NXEfCZGI2eLVhxng" position="-1554.0,-333.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_1erP2HNXEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="LoginMicroservice.uml#_0_ARQHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_1erP2XNXEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="LoginMicroservice.uml#_0_DUkHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_1erP2nNXEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_1erP23NXEfCZGI2eLVhxng" name="_id">
+      <modelElement href="LoginMicroservice.uml#_1O68kHNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1erP3HNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_1O68kXNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1erP3XNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1erP3nNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1erP33NXEfCZGI2eLVhxng" name="ObjectId">
+        <modelElement href="LoginMicroservice.uml#_1N0wYHNXEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1erP4HNXEfCZGI2eLVhxng" name="name">
+      <modelElement href="LoginMicroservice.uml#_1O68k3NXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1erP4XNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1erP4nNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1erP43NXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1erP5HNXEfCZGI2eLVhxng" name="email">
+      <modelElement href="LoginMicroservice.uml#_1O7joHNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1erP5XNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1erP5nNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1erP53NXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1erP6HNXEfCZGI2eLVhxng" name="password">
+      <modelElement href="LoginMicroservice.uml#_1O7joXNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1erP6XNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1erP6nNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1erP63NXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1erP7HNXEfCZGI2eLVhxng" name="address">
+      <modelElement href="LoginMicroservice.uml#_1O7jonNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1erP7XNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1erP7nNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1erP73NXEfCZGI2eLVhxng" name="AddressEO">
+        <modelElement href="LoginMicroservice.uml#_0-bpgHNXEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1erP8HNXEfCZGI2eLVhxng" name="contact_info">
+      <modelElement href="LoginMicroservice.uml#_1O8KsHNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1erP8XNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1erP8nNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1erP83NXEfCZGI2eLVhxng" name="ContactInfoEO">
+        <modelElement href="LoginMicroservice.uml#_0-kzcHNXEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1erP9HNXEfCZGI2eLVhxng" name="bankDetails">
+      <modelElement href="LoginMicroservice.uml#_1O8KsXNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1erP9XNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1erP9nNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1erP93NXEfCZGI2eLVhxng" name="BankAccountDetailsEO">
+        <modelElement href="LoginMicroservice.uml#_0-hwIHNXEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1erP-HNXEfCZGI2eLVhxng" name="profilepic">
+      <modelElement href="LoginMicroservice.uml#_1O8KsnNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1erP-XNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1erP-nNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1erP-3NXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_1erP_HNXEfCZGI2eLVhxng" name="get_id_asString">
+      <modelElement href="LoginMicroservice.uml#_0_BfYHNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1erP_XNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_0_CGcHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1erP_nNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1erP_3NXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_1erQAHNXEfCZGI2eLVhxng">
+        <modelElement href="LoginMicroservice.uml#_0_BfYXNXEfCZGI2eLVhxng"/>
+        <type xmi:id="_1erQAXNXEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </outParameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:InterfaceVisual" xmi:id="_1ewIUHNXEfCZGI2eLVhxng" name="InsurerRepository">
+    <modelElement href="LoginMicroservice.uml#_0-7YwHNXEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_1ewIUXNXEfCZGI2eLVhxng" position="-1318.0,-305.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_1ewIUnNXEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="LoginMicroservice.uml#_0-7_0HNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_1ewIU3NXEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="LoginMicroservice.uml#_0-8m4HNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_1ewIVHNXEfCZGI2eLVhxng" label="+"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:InterfaceVisual" xmi:id="_1evhQHNXEfCZGI2eLVhxng" name="HospitalRepository">
+    <modelElement href="LoginMicroservice.uml#_0-6xsHNXEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_1evhQXNXEfCZGI2eLVhxng" position="-1311.0,-207.0" size="-1.0,-1.0"/>
+    <visibility xmi:id="_1evhQnNXEfCZGI2eLVhxng" label="+"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:InterfaceVisual" xmi:id="_1ex9gHNXEfCZGI2eLVhxng" name="CustomerRepository">
+    <modelElement href="LoginMicroservice.uml#_0-5jknNXEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_1ex9gXNXEfCZGI2eLVhxng" position="-1311.0,-139.0" size="-1.0,-1.0"/>
+    <visibility xmi:id="_1ex9gnNXEfCZGI2eLVhxng" label="+"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:InterfaceVisual" xmi:id="_1ewvYHNXEfCZGI2eLVhxng" name="AdminRepository">
+    <modelElement href="LoginMicroservice.uml#_0-4VcHNXEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_1ewvYXNXEfCZGI2eLVhxng" position="-1641.0,23.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_1ewvYnNXEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="LoginMicroservice.uml#_0-48gHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_1ewvY3NXEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="LoginMicroservice.uml#_0-5jkHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_1ewvZHNXEfCZGI2eLVhxng" label="+"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_1fST0HNXEfCZGI2eLVhxng" name="LoginMicroserviceApplicationTests">
+    <modelElement href="LoginMicroservice.uml#_0_3M4HNXEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_1fST0XNXEfCZGI2eLVhxng" position="-1437.0,-80.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_1fST0nNXEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="LoginMicroservice.uml#_0_3z8XNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_1fST03NXEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="LoginMicroservice.uml#_0_5CEHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_1fST1HNXEfCZGI2eLVhxng" label="~"/>
+    <operations xmi:id="_1fST1XNXEfCZGI2eLVhxng" name="contextLoads">
+      <modelElement href="LoginMicroservice.uml#_0_3z8nNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1fST1nNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_0_4bAHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fST13NXEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_1fST2HNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_1euTIHNXEfCZGI2eLVhxng" name="LoginEO">
+    <modelElement href="LoginMicroservice.uml#_0-wZoHNXEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_1euTIXNXEfCZGI2eLVhxng" position="-1467.0,15.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_1euTInNXEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="LoginMicroservice.uml#_0-xAsHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_1euTI3NXEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="LoginMicroservice.uml#_0-xnwHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_1euTJHNXEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_1euTJXNXEfCZGI2eLVhxng" name="email">
+      <modelElement href="LoginMicroservice.uml#_1O4gUHNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1euTJnNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1euTJ3NXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1euTKHNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1euTKXNXEfCZGI2eLVhxng" name="password">
+      <modelElement href="LoginMicroservice.uml#_1O4gUXNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1euTKnNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1euTK3NXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1euTLHNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_1elJMHNXEfCZGI2eLVhxng" name="CustomerEO" associationsOut="_1eiF4HNXEfCZGI2eLVhxng _1eis8HNXEfCZGI2eLVhxng _1eis8XNXEfCZGI2eLVhxng _1ejUAHNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_0_G-8HNXEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_1elJMXNXEfCZGI2eLVhxng" position="-464.0,34.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_1elJMnNXEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="LoginMicroservice.uml#_0_INEHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_1elJM3NXEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="LoginMicroservice.uml#_0_LQYHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_1elJNHNXEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_1elJNXNXEfCZGI2eLVhxng" name="_id">
+      <modelElement href="LoginMicroservice.uml#_1O8xwHNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1elJNnNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_1O8xwXNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1elJN3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1elJOHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1elJOXNXEfCZGI2eLVhxng" name="ObjectId">
+        <modelElement href="LoginMicroservice.uml#_1N0wYHNXEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1elJOnNXEfCZGI2eLVhxng" name="name">
+      <modelElement href="LoginMicroservice.uml#_1O8xw3NXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1elJO3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1elJPHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1elJPXNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1elJPnNXEfCZGI2eLVhxng" name="email">
+      <modelElement href="LoginMicroservice.uml#_1O8xxHNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1elJP3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1elJQHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1elJQXNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1elJQnNXEfCZGI2eLVhxng" name="password">
+      <modelElement href="LoginMicroservice.uml#_1O9Y0HNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1elJQ3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1elJRHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1elJRXNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1elJRnNXEfCZGI2eLVhxng" name="aadharCardNumber">
+      <modelElement href="LoginMicroservice.uml#_1O9Y0XNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1elJR3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1elJSHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1elJSXNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1elJSnNXEfCZGI2eLVhxng" name="date_of_birth">
+      <modelElement href="LoginMicroservice.uml#_1O9Y0nNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1elJS3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1elJTHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1elJTXNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1elJTnNXEfCZGI2eLVhxng" name="gender">
+      <modelElement href="LoginMicroservice.uml#_1O9Y03NXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1elJT3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1elJUHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1elJUXNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1elJUnNXEfCZGI2eLVhxng" name="blood_group">
+      <modelElement href="LoginMicroservice.uml#_1O9Y1HNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1elJU3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1elJVHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1elJVXNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1elJVnNXEfCZGI2eLVhxng" name="mobile_number">
+      <modelElement href="LoginMicroservice.uml#_1O9Y1XNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1elJV3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1elJWHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1elJWXNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1elJWnNXEfCZGI2eLVhxng" name="address">
+      <modelElement href="LoginMicroservice.uml#_1O9Y1nNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1elJW3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1elJXHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1elJXXNXEfCZGI2eLVhxng" name="AddressEO">
+        <modelElement href="LoginMicroservice.uml#_0-bpgHNXEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1elJXnNXEfCZGI2eLVhxng" name="bank_account_details">
+      <modelElement href="LoginMicroservice.uml#_1O9_4HNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1elJX3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1elJYHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1elJYXNXEfCZGI2eLVhxng" name="BankAccountDetailsEO">
+        <modelElement href="LoginMicroservice.uml#_0-hwIHNXEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1elJYnNXEfCZGI2eLVhxng" name="policies">
+      <modelElement href="LoginMicroservice.uml#_1O9_4XNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1elJY3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1elJZHNXEfCZGI2eLVhxng" label="1..*" max="-1" min="1"/>
+      <type xmi:id="_1elJZXNXEfCZGI2eLVhxng" name="PolicyDetailEO">
+        <modelElement href="LoginMicroservice.uml#_0-yO0HNXEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_1elJZnNXEfCZGI2eLVhxng" name="get_id_asString">
+      <modelElement href="LoginMicroservice.uml#_0_KCQHNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1elJZ3NXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_0_KpUHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1elJaHNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1elJaXNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_1elJanNXEfCZGI2eLVhxng">
+        <modelElement href="LoginMicroservice.uml#_0_KCQXNXEfCZGI2eLVhxng"/>
+        <type xmi:id="_1elJa3NXEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </outParameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_1eg3wHNXEfCZGI2eLVhxng" name="AdminsEO" associationsOut="_1efpoHNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_0_Ph0HNXEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_1eg3wXNXEfCZGI2eLVhxng" position="-471.0,305.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_1eg3wnNXEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="LoginMicroservice.uml#_0_QI4HNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_1eg3w3NXEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="LoginMicroservice.uml#_0_TMMHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_1eg3xHNXEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_1eg3xXNXEfCZGI2eLVhxng" name="_id">
+      <modelElement href="LoginMicroservice.uml#_1O-m8HNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1eg3xnNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_1O-m8XNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1eg3x3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1eg3yHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1eg3yXNXEfCZGI2eLVhxng" name="ObjectId">
+        <modelElement href="LoginMicroservice.uml#_1N0wYHNXEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1eg3ynNXEfCZGI2eLVhxng" name="name">
+      <modelElement href="LoginMicroservice.uml#_1O-m83NXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1eg3y3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1eg3zHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1eg3zXNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1eg3znNXEfCZGI2eLVhxng" name="email">
+      <modelElement href="LoginMicroservice.uml#_1O_OAHNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1eg3z3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1eg30HNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1eg30XNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1eg30nNXEfCZGI2eLVhxng" name="password">
+      <modelElement href="LoginMicroservice.uml#_1O_OAXNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1eg303NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1eg31HNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1eg31XNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1eg31nNXEfCZGI2eLVhxng" name="phone">
+      <modelElement href="LoginMicroservice.uml#_1O_OAnNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1eg313NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1eg32HNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1eg32XNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1eg32nNXEfCZGI2eLVhxng" name="profilepic">
+      <modelElement href="LoginMicroservice.uml#_1O_OA3NXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1eg323NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1eg33HNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1eg33XNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_1eg33nNXEfCZGI2eLVhxng" name="get_id_asString">
+      <modelElement href="LoginMicroservice.uml#_0_R-EHNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1eg333NXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_0_SlIHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1eg34HNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1eg34XNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_1eg34nNXEfCZGI2eLVhxng">
+        <modelElement href="LoginMicroservice.uml#_0_R-EXNXEfCZGI2eLVhxng"/>
+        <type xmi:id="_1eg343NXEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </outParameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_1eHPKXNXEfCZGI2eLVhxng" name="LoginController" associationsOut="_1eFZ8HNXEfCZGI2eLVhxng _1eGBAHNXEfCZGI2eLVhxng _1eGoEHNXEfCZGI2eLVhxng _1eGoGXNXEfCZGI2eLVhxng _1eHPIHNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_0_VBYHNXEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_1eHPKnNXEfCZGI2eLVhxng" position="-241.0,285.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_1eHPK3NXEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="LoginMicroservice.uml#_0_VBYXNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_1eHPLHNXEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="LoginMicroservice.uml#_0_c9MHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_1eHPLXNXEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_1eH2MHNXEfCZGI2eLVhxng" name="adminServiceImplRef">
+      <modelElement href="LoginMicroservice.uml#_1O_OBHNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1eH2MXNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_1O_1EHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1eH2MnNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1eH2M3NXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1eH2NHNXEfCZGI2eLVhxng" name="AdminServiceImpl">
+        <modelElement href="LoginMicroservice.uml#_0_h1sHNXEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1eH2NXNXEfCZGI2eLVhxng" name="customerServicesImplRef">
+      <modelElement href="LoginMicroservice.uml#_1O_1EnNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1eH2NnNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_1O_1E3NXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1eH2N3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1eH2OHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1eH2OXNXEfCZGI2eLVhxng" name="CustomerServicesImpl">
+        <modelElement href="LoginMicroservice.uml#_0_lgEHNXEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1eH2OnNXEfCZGI2eLVhxng" name="hospitalServicesImplRef">
+      <modelElement href="LoginMicroservice.uml#_1PAcIHNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1eH2O3NXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_1PAcIXNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1eH2PHNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1eH2PXNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1eH2PnNXEfCZGI2eLVhxng" name="HospitalServicesImpl">
+        <modelElement href="LoginMicroservice.uml#_0_qYkHNXEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1eH2P3NXEfCZGI2eLVhxng" name="insurerServiceImplRef">
+      <modelElement href="LoginMicroservice.uml#_1PAcI3NXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1eH2QHNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_1PAcJHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1eH2QXNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1eH2QnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1eH2Q3NXEfCZGI2eLVhxng" name="InsurerServiceImpl">
+        <modelElement href="LoginMicroservice.uml#_0_v4IHNXEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1eH2RHNXEfCZGI2eLVhxng" name="verifierServiceImplRef">
+      <modelElement href="LoginMicroservice.uml#_1PBDMHNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1eH2RXNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_1PBDMXNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1eH2RnNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1eH2R3NXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1eH2SHNXEfCZGI2eLVhxng" name="VerifierServiceImpl">
+        <modelElement href="LoginMicroservice.uml#_0_0JkHNXEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_1eH2SXNXEfCZGI2eLVhxng" name="getAdminById">
+      <modelElement href="LoginMicroservice.uml#_0_WPgHNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1eH2SnNXEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="LoginMicroservice.uml#_0_WPgnNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_1eH2S3NXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_0_XdoHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1eH2THNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1eH2TXNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_1eH2TnNXEfCZGI2eLVhxng">
+        <modelElement href="LoginMicroservice.uml#_1OoosXNXEfCZGI2eLVhxng"/>
+        <type xmi:id="_1eH2T3NXEfCZGI2eLVhxng" name="Mono">
+          <modelElement href="LoginMicroservice.uml#_1N1XcHNXEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_1eH2UHNXEfCZGI2eLVhxng" name="id">
+        <modelElement href="LoginMicroservice.uml#_0_WPgXNXEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_1eH2UXNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_1eH2UnNXEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_1eH2U3NXEfCZGI2eLVhxng" name="getCustomerById">
+      <modelElement href="LoginMicroservice.uml#_0_Xdo3NXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1eH2VHNXEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="LoginMicroservice.uml#_0_YEsHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_1eH2VXNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_0_YrwHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1eH2VnNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1eH2V3NXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_1eH2WHNXEfCZGI2eLVhxng">
+        <modelElement href="LoginMicroservice.uml#_1OoosnNXEfCZGI2eLVhxng"/>
+        <type xmi:id="_1eH2WXNXEfCZGI2eLVhxng" name="Mono">
+          <modelElement href="LoginMicroservice.uml#_1N1XcHNXEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_1eH2WnNXEfCZGI2eLVhxng" name="id">
+        <modelElement href="LoginMicroservice.uml#_0_XdpHNXEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_1eH2W3NXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_1eH2XHNXEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_1eH2XXNXEfCZGI2eLVhxng" name="getHospitalById">
+      <modelElement href="LoginMicroservice.uml#_0_Yrw3NXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1eH2XnNXEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="LoginMicroservice.uml#_0_ZS0HNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_1eH2X3NXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_0_Z54HNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1eH2YHNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1eH2YXNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_1eH2YnNXEfCZGI2eLVhxng">
+        <modelElement href="LoginMicroservice.uml#_1OpPwHNXEfCZGI2eLVhxng"/>
+        <type xmi:id="_1eH2Y3NXEfCZGI2eLVhxng" name="Mono">
+          <modelElement href="LoginMicroservice.uml#_1N1XcHNXEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_1eH2ZHNXEfCZGI2eLVhxng" name="id">
+        <modelElement href="LoginMicroservice.uml#_0_YrxHNXEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_1eH2ZXNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_1eH2ZnNXEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_1eH2Z3NXEfCZGI2eLVhxng" name="getInsurerById">
+      <modelElement href="LoginMicroservice.uml#_0_Z543NXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1eH2aHNXEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="LoginMicroservice.uml#_0_ag8HNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_1eH2aXNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_0_bIAnNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1eH2anNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1eH2a3NXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_1eH2bHNXEfCZGI2eLVhxng">
+        <modelElement href="LoginMicroservice.uml#_1OpPwXNXEfCZGI2eLVhxng"/>
+        <type xmi:id="_1eH2bXNXEfCZGI2eLVhxng" name="Mono">
+          <modelElement href="LoginMicroservice.uml#_1N1XcHNXEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_1eH2bnNXEfCZGI2eLVhxng" name="id">
+        <modelElement href="LoginMicroservice.uml#_0_Z55HNXEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_1eH2b3NXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_1eH2cHNXEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_1eH2cXNXEfCZGI2eLVhxng" name="getVerifierById">
+      <modelElement href="LoginMicroservice.uml#_0_bIBXNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1eH2cnNXEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="LoginMicroservice.uml#_0_bvEXNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_1eH2c3NXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_0_cWInNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1eH2dHNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1eH2dXNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_1eH2dnNXEfCZGI2eLVhxng">
+        <modelElement href="LoginMicroservice.uml#_1OpPwnNXEfCZGI2eLVhxng"/>
+        <type xmi:id="_1eH2d3NXEfCZGI2eLVhxng" name="Mono">
+          <modelElement href="LoginMicroservice.uml#_1N1XcHNXEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_1eH2eHNXEfCZGI2eLVhxng" name="id">
+        <modelElement href="LoginMicroservice.uml#_0_bvEHNXEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_1eH2eXNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_1eH2enNXEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_1eH2e3NXEfCZGI2eLVhxng" name="login">
+      <modelElement href="LoginMicroservice.uml#_1OGdMHNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1eH2fHNXEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="LoginMicroservice.uml#_1OHEQHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_1eH2fXNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_1OHrUHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1eH2fnNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1eH2f3NXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_1eH2gHNXEfCZGI2eLVhxng">
+        <modelElement href="LoginMicroservice.uml#_1OoosHNXEfCZGI2eLVhxng"/>
+        <type xmi:id="_1eH2gXNXEfCZGI2eLVhxng" name="Mono">
+          <modelElement href="LoginMicroservice.uml#_1N1XcHNXEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_1eH2gnNXEfCZGI2eLVhxng" name="loginRequest">
+        <modelElement href="LoginMicroservice.uml#_1OGdMXNXEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_1eH2g3NXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_1eH2hHNXEfCZGI2eLVhxng" name="LoginEO">
+          <modelElement href="LoginMicroservice.uml#_0-wZoHNXEfCZGI2eLVhxng"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_1ed0dHNXEfCZGI2eLVhxng" name="InsurersEO" associationsOut="_1ecmUHNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_0-rhIHNXEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_1ed0dXNXEfCZGI2eLVhxng" position="-225.0,65.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_1ed0dnNXEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="LoginMicroservice.uml#_0-sIMHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_1ed0d3NXEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="LoginMicroservice.uml#_0-ukcHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_1ed0eHNXEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_1ed0eXNXEfCZGI2eLVhxng" name="_id">
+      <modelElement href="LoginMicroservice.uml#_1O3SMnNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1ed0enNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_1O3SM3NXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1ed0e3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1ed0fHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1ed0fXNXEfCZGI2eLVhxng" name="ObjectId">
+        <modelElement href="LoginMicroservice.uml#_1N0wYHNXEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1ed0fnNXEfCZGI2eLVhxng" name="email">
+      <modelElement href="LoginMicroservice.uml#_1O35QHNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1ed0f3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1ed0gHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1ed0gXNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1ed0gnNXEfCZGI2eLVhxng" name="password">
+      <modelElement href="LoginMicroservice.uml#_1O35QXNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1ed0g3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1ed0hHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1ed0hXNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1ed0hnNXEfCZGI2eLVhxng" name="name">
+      <modelElement href="LoginMicroservice.uml#_1O35QnNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1ed0h3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1ed0iHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1ed0iXNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1ed0inNXEfCZGI2eLVhxng" name="phone">
+      <modelElement href="LoginMicroservice.uml#_1O35Q3NXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1ed0i3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1ed0jHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1ed0jXNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1ed0jnNXEfCZGI2eLVhxng" name="profilepic">
+      <modelElement href="LoginMicroservice.uml#_1O35RHNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1ed0j3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1ed0kHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1ed0kXNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_1ed0knNXEfCZGI2eLVhxng" name="get_id_asString">
+      <modelElement href="LoginMicroservice.uml#_0-svQHNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1ed0k3NXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_0-t9YHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1ed0lHNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1ed0lXNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_1ed0lnNXEfCZGI2eLVhxng">
+        <modelElement href="LoginMicroservice.uml#_0-tWUHNXEfCZGI2eLVhxng"/>
+        <type xmi:id="_1ed0l3NXEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </outParameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_1fdS-XNXEfCZGI2eLVhxng" name="LoginControllerTest" associationsOut="_1fTh8HNXEfCZGI2eLVhxng _1fTh8XNXEfCZGI2eLVhxng _1fUJAHNXEfCZGI2eLVhxng _1fUJAXNXEfCZGI2eLVhxng _1fUJAnNXEfCZGI2eLVhxng _1fV-NnNXEfCZGI2eLVhxng _1fV-N3NXEfCZGI2eLVhxng _1fWlQHNXEfCZGI2eLVhxng _1fWlQXNXEfCZGI2eLVhxng _1fWlQnNXEfCZGI2eLVhxng _1fcr4HNXEfCZGI2eLVhxng _1fdS8HNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_0_5CEnNXEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_1fdS-nNXEfCZGI2eLVhxng" position="61.0,32.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_1fdS-3NXEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="LoginMicroservice.uml#_0_5pIHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_1fdS_HNXEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="LoginMicroservice.uml#_1AEBMHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_1fdS_XNXEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_1fdS_nNXEfCZGI2eLVhxng" name="webTestClient">
+      <modelElement href="LoginMicroservice.uml#_1PDfcHNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1fdS_3NXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_1PDfcXNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fdTAHNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1fdTAXNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1fdTAnNXEfCZGI2eLVhxng" name="WebTestClient">
+        <modelElement href="LoginMicroservice.uml#_1OTRgnNXEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1fdTA3NXEfCZGI2eLVhxng" name="adminServiceImplRef">
+      <modelElement href="LoginMicroservice.uml#_1PDfc3NXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1fdTBHNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_1PDfdHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fdTBXNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1fdTBnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1fdTB3NXEfCZGI2eLVhxng" name="AdminServiceImpl">
+        <modelElement href="LoginMicroservice.uml#_0_h1sHNXEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1fdTCHNXEfCZGI2eLVhxng" name="customerServicesImplRef">
+      <modelElement href="LoginMicroservice.uml#_1PEGgXNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1fdTCXNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_1PEGgnNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fdTCnNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1fdTC3NXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1fdTDHNXEfCZGI2eLVhxng" name="CustomerServicesImpl">
+        <modelElement href="LoginMicroservice.uml#_0_lgEHNXEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1fdTDXNXEfCZGI2eLVhxng" name="hospitalServicesImplRef">
+      <modelElement href="LoginMicroservice.uml#_1PEGhHNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1fdTDnNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_1PEGhXNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fdTD3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1fdTEHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1fdTEXNXEfCZGI2eLVhxng" name="HospitalServicesImpl">
+        <modelElement href="LoginMicroservice.uml#_0_qYkHNXEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1fdTEnNXEfCZGI2eLVhxng" name="insurerServiceImplRef">
+      <modelElement href="LoginMicroservice.uml#_1PEGh3NXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1fdTE3NXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_1PEGiHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fdTFHNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1fdTFXNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1fdTFnNXEfCZGI2eLVhxng" name="InsurerServiceImpl">
+        <modelElement href="LoginMicroservice.uml#_0_v4IHNXEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1fdTF3NXEfCZGI2eLVhxng" name="verifierServiceImplRef">
+      <modelElement href="LoginMicroservice.uml#_1PEGinNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1fdTGHNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_1PEtkHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fdTGXNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1fdTGnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1fdTG3NXEfCZGI2eLVhxng" name="VerifierServiceImpl">
+        <modelElement href="LoginMicroservice.uml#_0_0JkHNXEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1fdTHHNXEfCZGI2eLVhxng" name="objectMapper">
+      <modelElement href="LoginMicroservice.uml#_1PEtknNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1fdTHXNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1fdTHnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1fdTH3NXEfCZGI2eLVhxng" name="ObjectMapper">
+        <modelElement href="LoginMicroservice.uml#_1OUfoHNXEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1fdTIHNXEfCZGI2eLVhxng" defaultValue="&quot;687b5fc63e994f1ed3ce184d&quot;" name="validAdminId">
+      <modelElement href="LoginMicroservice.uml#_1PEtk3NXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1fdTIXNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1fdTInNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1fdTI3NXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1fdTJHNXEfCZGI2eLVhxng" defaultValue="new ObjectId(validAdminId)" name="validAdminObjectId">
+      <modelElement href="LoginMicroservice.uml#_1PEtlXNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1fdTJXNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1fdTJnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1fdTJ3NXEfCZGI2eLVhxng" name="ObjectId">
+        <modelElement href="LoginMicroservice.uml#_1N0wYHNXEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1fdTKHNXEfCZGI2eLVhxng" defaultValue="&quot;687b5fc63e994f1ed3ce184d&quot;" name="validCustomerId">
+      <modelElement href="LoginMicroservice.uml#_1PFUoXNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1fdTKXNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1fdTKnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1fdTK3NXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1fdTLHNXEfCZGI2eLVhxng" defaultValue="new ObjectId(validCustomerId)" name="validCustomerObjectId">
+      <modelElement href="LoginMicroservice.uml#_1PFUo3NXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1fd6AHNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1fd6AXNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1fd6AnNXEfCZGI2eLVhxng" name="ObjectId">
+        <modelElement href="LoginMicroservice.uml#_1N0wYHNXEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1fd6A3NXEfCZGI2eLVhxng" defaultValue="&quot;688708e7b3d48ebb31c28161&quot;" name="validHospitalId">
+      <modelElement href="LoginMicroservice.uml#_1PFUpXNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1fd6BHNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1fd6BXNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1fd6BnNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1fd6B3NXEfCZGI2eLVhxng" defaultValue="new ObjectId(validHospitalId)" name="validHospitalObjectId">
+      <modelElement href="LoginMicroservice.uml#_1PF7sXNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1fd6CHNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1fd6CXNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1fd6CnNXEfCZGI2eLVhxng" name="ObjectId">
+        <modelElement href="LoginMicroservice.uml#_1N0wYHNXEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1fd6C3NXEfCZGI2eLVhxng" defaultValue="&quot;687a017c3e994f1ed3ce17d3&quot;" name="validInsurerId">
+      <modelElement href="LoginMicroservice.uml#_1PF7s3NXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1fd6DHNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1fd6DXNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1fd6DnNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1fd6D3NXEfCZGI2eLVhxng" defaultValue="new ObjectId(validInsurerId)" name="validInsurerObjectId">
+      <modelElement href="LoginMicroservice.uml#_1PF7tXNXEfCZGI2eLVhxng"/>
+      <visibility xmi:id="_1fd6EHNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1fd6EXNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1fd6EnNXEfCZGI2eLVhxng" name="ObjectId">
+        <modelElement href="LoginMicroservice.uml#_1N0wYHNXEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1fd6E3NXEfCZGI2eLVhxng" defaultValue="&quot;687b5fc63e994f1ed3ce1850&quot;" name="validVerifierId">
+      <modelElement href="LoginMicroservice.uml#_1PF7t3NXEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="__Z4UsHNXEfCZGI2eLVhxng" visible="false"/>
+      <visibility xmi:id="_1fd6FHNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1fd6FXNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1fd6FnNXEfCZGI2eLVhxng" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_1fd6F3NXEfCZGI2eLVhxng" defaultValue="new ObjectId(validVerifierId)" name="validVerifierObjectId">
+      <modelElement href="LoginMicroservice.uml#_1PGiwXNXEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_AKOzkHNYEfCZGI2eLVhxng" visible="false"/>
+      <visibility xmi:id="_1fd6GHNXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1fd6GXNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1fd6GnNXEfCZGI2eLVhxng" name="ObjectId">
+        <modelElement href="LoginMicroservice.uml#_1N0wYHNXEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_1fd6G3NXEfCZGI2eLVhxng" name="setUp">
+      <modelElement href="LoginMicroservice.uml#_0_63QHNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1fd6HHNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_0_7eUHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fd6HXNXEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_1fd6HnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_1fd6H3NXEfCZGI2eLVhxng" name="loginAsAdmin_Success">
+      <modelElement href="LoginMicroservice.uml#_0_7eUnNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1fd6IHNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_0_8FYHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fd6IXNXEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_1fd6InNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_1fd6I3NXEfCZGI2eLVhxng" name="loginAsAdmin_Unauthorized">
+      <modelElement href="LoginMicroservice.uml#_0_8FYnNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1fd6JHNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_0_8scHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fd6JXNXEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_1fd6JnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_1fd6J3NXEfCZGI2eLVhxng" name="loginInvalidEmailFormat_BadRequest">
+      <modelElement href="LoginMicroservice.uml#_0_9TgHNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1fd6KHNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_0_9TgXNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fd6KXNXEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_1fd6KnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_1fd6K3NXEfCZGI2eLVhxng" name="getAdminById_Found">
+      <modelElement href="LoginMicroservice.uml#_0_96kXNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1fd6LHNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_0_-hoHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fd6LXNXEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_1fd6LnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_1fd6L3NXEfCZGI2eLVhxng" name="getAdminById_NotFound">
+      <modelElement href="LoginMicroservice.uml#_0_-honNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1fd6MHNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_0__IsHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fd6MXNXEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_1fd6MnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_1fd6M3NXEfCZGI2eLVhxng" name="getCustomerById_Found">
+      <modelElement href="LoginMicroservice.uml#_0__IsnNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1fd6NHNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_0__vwHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fd6NXNXEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_1fd6NnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_1fd6N3NXEfCZGI2eLVhxng" name="getCustomerById_NotFound">
+      <modelElement href="LoginMicroservice.uml#_0__vwnNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1fd6OHNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_1AAW0HNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fd6OXNXEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_1fd6OnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_1fd6O3NXEfCZGI2eLVhxng" name="getHospitalById_Found">
+      <modelElement href="LoginMicroservice.uml#_1AAW0nNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1fd6PHNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_1AAW03NXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fd6PXNXEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_1fd6PnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_1fd6P3NXEfCZGI2eLVhxng" name="getHospitalById_NotFound">
+      <modelElement href="LoginMicroservice.uml#_1AA94XNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1fd6QHNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_1AA94nNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fd6QXNXEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_1fd6QnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_1fd6Q3NXEfCZGI2eLVhxng" name="getInsurerById_Found">
+      <modelElement href="LoginMicroservice.uml#_1ABk8HNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1fd6RHNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_1ABk8XNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fd6RXNXEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_1fd6RnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_1fd6R3NXEfCZGI2eLVhxng" name="getInsurerById_NotFound">
+      <modelElement href="LoginMicroservice.uml#_1ACMAXNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1fd6SHNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_1ACMAnNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fd6SXNXEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_1fd6SnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_1fd6S3NXEfCZGI2eLVhxng" name="getVerifierById_Found">
+      <modelElement href="LoginMicroservice.uml#_1ACzEHNXEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_BG_90HNYEfCZGI2eLVhxng" visible="false"/>
+      <stereotypes xmi:id="_1fd6THNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_1ACzEXNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fd6TXNXEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_1fd6TnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_1fd6T3NXEfCZGI2eLVhxng" name="getVerifierById_NotFound">
+      <modelElement href="LoginMicroservice.uml#_1ADaIXNXEfCZGI2eLVhxng"/>
+      <visualProperties xmi:id="_B92tUHNYEfCZGI2eLVhxng" visible="false"/>
+      <stereotypes xmi:id="_1fd6UHNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_1ADaInNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fd6UXNXEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_1fd6UnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_1fDqUHNXEfCZGI2eLVhxng" name="CustomerServicesImpl" associationsIn="_1eGBAHNXEfCZGI2eLVhxng _1fTh8XNXEfCZGI2eLVhxng" associationsOut="_1e1n4HNXEfCZGI2eLVhxng" generalizations="_1e0ZwHNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_0_lgEHNXEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_1fDqUXNXEfCZGI2eLVhxng" position="538.0,-84.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_1fDqUnNXEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="LoginMicroservice.uml#_0_mHIHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_1fDqU3NXEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="LoginMicroservice.uml#_0_n8UHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_1fDqVHNXEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_1fDqVXNXEfCZGI2eLVhxng" name="reactiveMongoTemplate">
+      <modelElement href="LoginMicroservice.uml#_1PBqQ3NXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1fDqVnNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_1PBqRHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fDqV3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1fDqWHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1fDqWXNXEfCZGI2eLVhxng" name="ReactiveMongoTemplate">
+        <modelElement href="LoginMicroservice.uml#_1OISYHNXEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_1fDqWnNXEfCZGI2eLVhxng" name="getCustomerByEmail">
+      <modelElement href="LoginMicroservice.uml#_0_mHIXNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1fDqW3NXEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="LoginMicroservice.uml#_0_muMHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_1fDqXHNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_0_nVQHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fDqXXNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1fDqXnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_1fDqX3NXEfCZGI2eLVhxng">
+        <modelElement href="LoginMicroservice.uml#_1OrE8nNXEfCZGI2eLVhxng"/>
+        <type xmi:id="_1fDqYHNXEfCZGI2eLVhxng" name="Mono">
+          <modelElement href="LoginMicroservice.uml#_1N1XcHNXEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_1fDqYXNXEfCZGI2eLVhxng" name="email">
+        <modelElement href="LoginMicroservice.uml#_0_mHInNXEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_1fDqYnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_1fDqY3NXEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_1fDqZHNXEfCZGI2eLVhxng" name="getCustomerById">
+      <modelElement href="LoginMicroservice.uml#_1OrE83NXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1fDqZXNXEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="LoginMicroservice.uml#_1OrsAXNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_1fDqZnNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_1OsTEHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fDqZ3NXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1fDqaHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_1fDqaXNXEfCZGI2eLVhxng">
+        <modelElement href="LoginMicroservice.uml#_1OrsAnNXEfCZGI2eLVhxng"/>
+        <type xmi:id="_1fDqanNXEfCZGI2eLVhxng" name="Mono">
+          <modelElement href="LoginMicroservice.uml#_1N1XcHNXEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_1fDqa3NXEfCZGI2eLVhxng" name="id">
+        <modelElement href="LoginMicroservice.uml#_1OrsAHNXEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_1fDqbHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_1fDqbXNXEfCZGI2eLVhxng" name="ObjectId">
+          <modelElement href="LoginMicroservice.uml#_1N0wYHNXEfCZGI2eLVhxng"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_1fJJ4HNXEfCZGI2eLVhxng" name="HospitalServicesImpl" associationsIn="_1eGoEHNXEfCZGI2eLVhxng _1fUJAHNXEfCZGI2eLVhxng" associationsOut="_1e4rMHNXEfCZGI2eLVhxng" generalizations="_1e4EIHNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_0_qYkHNXEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_1fJJ4XNXEfCZGI2eLVhxng" position="897.0,-76.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_1fJJ4nNXEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="LoginMicroservice.uml#_0_q_oHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_1fJJ43NXEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="LoginMicroservice.uml#_0_uqAHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_1fJJ5HNXEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_1fJJ5XNXEfCZGI2eLVhxng" name="reactiveMongoTemplate">
+      <modelElement href="LoginMicroservice.uml#_1PCRUHNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1fJJ5nNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_1PCRUXNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fJJ53NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1fJJ6HNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1fJJ6XNXEfCZGI2eLVhxng" name="ReactiveMongoTemplate">
+        <modelElement href="LoginMicroservice.uml#_1OISYHNXEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_1fJJ6nNXEfCZGI2eLVhxng" name="getHospitalByEmail">
+      <modelElement href="LoginMicroservice.uml#_0_sNwHNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1fJJ63NXEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="LoginMicroservice.uml#_0_s00HNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_1fJJ7HNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_0_uC8HNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fJJ7XNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1fJJ7nNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_1fJJ73NXEfCZGI2eLVhxng">
+        <modelElement href="LoginMicroservice.uml#_1OsTEnNXEfCZGI2eLVhxng"/>
+        <type xmi:id="_1fJJ8HNXEfCZGI2eLVhxng" name="Mono">
+          <modelElement href="LoginMicroservice.uml#_1N1XcHNXEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_1fJJ8XNXEfCZGI2eLVhxng" name="email">
+        <modelElement href="LoginMicroservice.uml#_0_sNwXNXEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_1fJJ8nNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_1fJJ83NXEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_1fJJ9HNXEfCZGI2eLVhxng" name="getHospitalById">
+      <modelElement href="LoginMicroservice.uml#_1Os6IHNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1fJJ9XNXEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="LoginMicroservice.uml#_1Os6InNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_1fJJ9nNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_1OthMHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fJJ93NXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1fJJ-HNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_1fJJ-XNXEfCZGI2eLVhxng">
+        <modelElement href="LoginMicroservice.uml#_1Os6I3NXEfCZGI2eLVhxng"/>
+        <type xmi:id="_1fJJ-nNXEfCZGI2eLVhxng" name="Mono">
+          <modelElement href="LoginMicroservice.uml#_1N1XcHNXEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_1fJJ-3NXEfCZGI2eLVhxng" name="id">
+        <modelElement href="LoginMicroservice.uml#_1Os6IXNXEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_1fJJ_HNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_1fJJ_XNXEfCZGI2eLVhxng" name="ObjectId">
+          <modelElement href="LoginMicroservice.uml#_1N0wYHNXEfCZGI2eLVhxng"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_1d_6YHNXEfCZGI2eLVhxng" name="LoginMicroserviceApplication">
+    <modelElement href="LoginMicroservice.uml#_0-WxAHNXEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_1d_6YXNXEfCZGI2eLVhxng" position="540.0,69.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_1d_6YnNXEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="LoginMicroservice.uml#_0-X_IHNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_1d_6Y3NXEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="LoginMicroservice.uml#_0-ZNQXNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_1d_6ZHNXEfCZGI2eLVhxng" label="+"/>
+    <operations xmi:id="_1d_6ZXNXEfCZGI2eLVhxng" name="main" staticOperation="true">
+      <modelElement href="LoginMicroservice.uml#_0-YmMHNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1d_6ZnNXEfCZGI2eLVhxng" name="StyledElement">
+        <modelElement href="LoginMicroservice.uml#_0-YmMnNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1d_6Z3NXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1d_6aHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <parameters xmi:id="_1d_6aXNXEfCZGI2eLVhxng" name="args">
+        <modelElement href="LoginMicroservice.uml#_0-YmMXNXEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_1d_6anNXEfCZGI2eLVhxng" label="1..*" max="-1" min="1"/>
+        <type xmi:id="_1d_6a3NXEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_1fMNMHNXEfCZGI2eLVhxng" name="AdminServiceImpl" associationsIn="_1eFZ8HNXEfCZGI2eLVhxng _1fTh8HNXEfCZGI2eLVhxng" associationsOut="_1e__8HNXEfCZGI2eLVhxng" generalizations="_1e9jsHNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_0_h1sHNXEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_1fMNMXNXEfCZGI2eLVhxng" position="546.0,170.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_1fMNMnNXEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="LoginMicroservice.uml#_0_h1sXNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_1fMNM3NXEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="LoginMicroservice.uml#_0_kR8HNXEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_1fMNNHNXEfCZGI2eLVhxng" label="+"/>
+    <attributes xmi:id="_1fMNNXNXEfCZGI2eLVhxng" name="reactiveMongoTemplate">
+      <modelElement href="LoginMicroservice.uml#_1PBqQHNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1fMNNnNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_1PBqQXNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fMNN3NXEfCZGI2eLVhxng" label="-"/>
+      <cardinality xmi:id="_1fMNOHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <type xmi:id="_1fMNOXNXEfCZGI2eLVhxng" name="ReactiveMongoTemplate">
+        <modelElement href="LoginMicroservice.uml#_1OISYHNXEfCZGI2eLVhxng"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_1fMNOnNXEfCZGI2eLVhxng" name="getAdminByEmail">
+      <modelElement href="LoginMicroservice.uml#_0_icwHNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1fMNO3NXEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="LoginMicroservice.uml#_0_jD0HNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_1fMNPHNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_0_jq4HNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fMNPXNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1fMNPnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_1fMNP3NXEfCZGI2eLVhxng">
+        <modelElement href="LoginMicroservice.uml#_1Op20HNXEfCZGI2eLVhxng"/>
+        <type xmi:id="_1fMNQHNXEfCZGI2eLVhxng" name="Mono">
+          <modelElement href="LoginMicroservice.uml#_1N1XcHNXEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_1fMNQXNXEfCZGI2eLVhxng" name="email">
+        <modelElement href="LoginMicroservice.uml#_0_icwXNXEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_1fMNQnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_1fMNQ3NXEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_1fMNRHNXEfCZGI2eLVhxng" name="getAdminById">
+      <modelElement href="LoginMicroservice.uml#_1Op20XNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1fMNRXNXEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="LoginMicroservice.uml#_1Oqd4HNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <stereotypes xmi:id="_1fMNRnNXEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="LoginMicroservice.uml#_1OrE8HNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fMNR3NXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1fMNSHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_1fMNSXNXEfCZGI2eLVhxng">
+        <modelElement href="LoginMicroservice.uml#_1Oqd4XNXEfCZGI2eLVhxng"/>
+        <type xmi:id="_1fMNSnNXEfCZGI2eLVhxng" name="Mono">
+          <modelElement href="LoginMicroservice.uml#_1N1XcHNXEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_1fMNS3NXEfCZGI2eLVhxng" name="id">
+        <modelElement href="LoginMicroservice.uml#_1Op20nNXEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_1fMNTHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_1fMNTXNXEfCZGI2eLVhxng" name="ObjectId">
+          <modelElement href="LoginMicroservice.uml#_1N0wYHNXEfCZGI2eLVhxng"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:InterfaceVisual" xmi:id="_1e5SSXNXEfCZGI2eLVhxng" name="HospitalServices" subclassedBy="_1e4EIHNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_0-mooHNXEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_1e55UHNXEfCZGI2eLVhxng" position="887.0,68.0" size="-1.0,-1.0"/>
+    <visibility xmi:id="_1e55UXNXEfCZGI2eLVhxng" label="+"/>
+    <operations xmi:id="_1e55UnNXEfCZGI2eLVhxng" name="getHospitalByEmail">
+      <modelElement href="LoginMicroservice.uml#_0-nPsHNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1e55U3NXEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="LoginMicroservice.uml#_0-n2wHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1e55VHNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1e55VXNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_1e55VnNXEfCZGI2eLVhxng">
+        <modelElement href="LoginMicroservice.uml#_1OdpkHNXEfCZGI2eLVhxng"/>
+        <type xmi:id="_1e55V3NXEfCZGI2eLVhxng" name="Mono">
+          <modelElement href="LoginMicroservice.uml#_1N1XcHNXEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_1e55WHNXEfCZGI2eLVhxng" name="email">
+        <modelElement href="LoginMicroservice.uml#_0-nPsXNXEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_1e55WXNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_1e55WnNXEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_1e55W3NXEfCZGI2eLVhxng" name="getHospitalById">
+      <modelElement href="LoginMicroservice.uml#_1OeQoHNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1e55XHNXEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="LoginMicroservice.uml#_1Oe3sHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1e55XXNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1e55XnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_1e55X3NXEfCZGI2eLVhxng">
+        <modelElement href="LoginMicroservice.uml#_1Oe3sXNXEfCZGI2eLVhxng"/>
+        <type xmi:id="_1e55YHNXEfCZGI2eLVhxng" name="Mono">
+          <modelElement href="LoginMicroservice.uml#_1N1XcHNXEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_1e55YXNXEfCZGI2eLVhxng" name="id">
+        <modelElement href="LoginMicroservice.uml#_1OeQoXNXEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_1e55YnNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_1e55Y3NXEfCZGI2eLVhxng" name="ObjectId">
+          <modelElement href="LoginMicroservice.uml#_1N0wYHNXEfCZGI2eLVhxng"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:InterfaceVisual" xmi:id="_1fB1JXNXEfCZGI2eLVhxng" name="AdminService" subclassedBy="_1e9jsHNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_0-91AHNXEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_1fB1JnNXEfCZGI2eLVhxng" position="908.0,179.0" size="-1.0,-1.0"/>
+    <visibility xmi:id="_1fB1J3NXEfCZGI2eLVhxng" label="+"/>
+    <operations xmi:id="_1fB1KHNXEfCZGI2eLVhxng" name="getAdminByEmail">
+      <modelElement href="LoginMicroservice.uml#_0--cEHNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1fB1KXNXEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="LoginMicroservice.uml#_0-_DIHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fB1KnNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1fCcMHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_1fCcMXNXEfCZGI2eLVhxng">
+        <modelElement href="LoginMicroservice.uml#_1Ok-UHNXEfCZGI2eLVhxng"/>
+        <type xmi:id="_1fCcMnNXEfCZGI2eLVhxng" name="Mono">
+          <modelElement href="LoginMicroservice.uml#_1N1XcHNXEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_1fCcM3NXEfCZGI2eLVhxng" name="email">
+        <modelElement href="LoginMicroservice.uml#_0--cEXNXEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_1fCcNHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_1fCcNXNXEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_1fCcNnNXEfCZGI2eLVhxng" name="getAdminById">
+      <modelElement href="LoginMicroservice.uml#_1Ok-UXNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1fCcN3NXEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="LoginMicroservice.uml#_1OllYHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1fCcOHNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1fCcOXNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_1fCcOnNXEfCZGI2eLVhxng">
+        <modelElement href="LoginMicroservice.uml#_1OllYXNXEfCZGI2eLVhxng"/>
+        <type xmi:id="_1fCcO3NXEfCZGI2eLVhxng" name="Mono">
+          <modelElement href="LoginMicroservice.uml#_1N1XcHNXEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_1fCcPHNXEfCZGI2eLVhxng" name="id">
+        <modelElement href="LoginMicroservice.uml#_1Ok-UnNXEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_1fCcPXNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_1fCcPnNXEfCZGI2eLVhxng" name="ObjectId">
+          <modelElement href="LoginMicroservice.uml#_1N0wYHNXEfCZGI2eLVhxng"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:InterfaceVisual" xmi:id="_1e22AnNXEfCZGI2eLVhxng" name="CustomerServices" subclassedBy="_1e0ZwHNXEfCZGI2eLVhxng">
+    <modelElement href="LoginMicroservice.uml#_0-pE4HNXEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_1e22A3NXEfCZGI2eLVhxng" position="1219.0,70.0" size="-1.0,-1.0"/>
+    <visibility xmi:id="_1e22BHNXEfCZGI2eLVhxng" label="+"/>
+    <operations xmi:id="_1e22BXNXEfCZGI2eLVhxng" name="getCustomerByEmail">
+      <modelElement href="LoginMicroservice.uml#_0-pr8HNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1e22BnNXEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="LoginMicroservice.uml#_0-qTAHNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1e22B3NXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1e22CHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_1e22CXNXEfCZGI2eLVhxng">
+        <modelElement href="LoginMicroservice.uml#_1Oe3snNXEfCZGI2eLVhxng"/>
+        <type xmi:id="_1e22CnNXEfCZGI2eLVhxng" name="Mono">
+          <modelElement href="LoginMicroservice.uml#_1N1XcHNXEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_1e22C3NXEfCZGI2eLVhxng" name="email">
+        <modelElement href="LoginMicroservice.uml#_0-pr8XNXEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_1e22DHNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_1e22DXNXEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_1e22DnNXEfCZGI2eLVhxng" name="getCustomerById">
+      <modelElement href="LoginMicroservice.uml#_1OfewHNXEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_1e22D3NXEfCZGI2eLVhxng" name="Generics">
+        <modelElement href="LoginMicroservice.uml#_1OfewnNXEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_1e22EHNXEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_1e22EXNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_1e22EnNXEfCZGI2eLVhxng">
+        <modelElement href="LoginMicroservice.uml#_1OgF0HNXEfCZGI2eLVhxng"/>
+        <type xmi:id="_1e22E3NXEfCZGI2eLVhxng" name="Mono">
+          <modelElement href="LoginMicroservice.uml#_1N1XcHNXEfCZGI2eLVhxng"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_1e22FHNXEfCZGI2eLVhxng" name="id">
+        <modelElement href="LoginMicroservice.uml#_1OfewXNXEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_1e22FXNXEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+        <type xmi:id="_1e22FnNXEfCZGI2eLVhxng" name="ObjectId">
+          <modelElement href="LoginMicroservice.uml#_1N0wYHNXEfCZGI2eLVhxng"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+</com.yattasolutions.uml.diagrams.classifier:ClassDiagram>

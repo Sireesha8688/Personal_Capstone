@@ -1,0 +1,2148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:UMLLabProfile="http:///schemas/UMLLabProfile/NS/0" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xsi:schemaLocation="http:///schemas/UMLLabProfile/NS/0 pathmap://UMLLAB_PROFILES/UMLLab.profile.uml#UMLLabProfile-Annotation_2-UMLLabProfile">
+  <uml:Model xmi:id="_XtfJ4HNVEfCZGI2eLVhxng" name="InusrerManageUsersMicroservice">
+    <eAnnotations xmi:id="_YBaLcHNVEfCZGI2eLVhxng" source="http://ns.yatta.de/umllab">
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_YBaygHNVEfCZGI2eLVhxng" source="codegen">
+        <details xmi:id="_YBaygXNVEfCZGI2eLVhxng" key="codegenDirectory" value="/InusrerManageUsersMicroservice/src/main/java"/>
+        <details xmi:id="_ZGarsHNVEfCZGI2eLVhxng" key="AssociatedSourceCode" value="/InusrerManageUsersMicroservice/src/main/java/training/iqgateway/InusrermanageusersApplication.java;2644431107/1;/InusrerManageUsersMicroservice/src/test/java/cps/InusrermanageusersApplicationTests.java;3285232080/1;/InusrerManageUsersMicroservice/src/main/java/training/iqgateway/repositories/HospitalRepository.java;879917668/1;/InusrerManageUsersMicroservice/src/main/java/training/iqgateway/repositories/CustomerRepository.java;4161441186/1;/InusrerManageUsersMicroservice/src/main/java/training/iqgateway/entities/BankAccountDetailsEO.java;3011159957/1;/InusrerManageUsersMicroservice/src/main/java/training/iqgateway/entities/ContactInfoEO.java;1732489402/1;/InusrerManageUsersMicroservice/src/main/java/training/iqgateway/entities/CustomerEO.java;3407732965/1;/InusrerManageUsersMicroservice/src/main/java/training/iqgateway/entities/HospitalEO.java;2539124674/1;/InusrerManageUsersMicroservice/src/main/java/training/iqgateway/entities/PolicyDetailEO.java;2416214916/1;/InusrerManageUsersMicroservice/src/main/java/training/iqgateway/entities/AddressEO.java;1894637317/1;/InusrerManageUsersMicroservice/src/main/java/training/iqgateway/controller/InsurerManageUsersController.java;4130003285/1;/InusrerManageUsersMicroservice/src/main/java/training/iqgateway/services/CustomerServices.java;4172596108/1;/InusrerManageUsersMicroservice/src/main/java/training/iqgateway/services/HospitalServices.java;143968433/1;/InusrerManageUsersMicroservice/src/main/java/training/iqgateway/services/impl/CustomerServicesImpl.java;1083522997/1;/InusrerManageUsersMicroservice/src/main/java/training/iqgateway/services/impl/HospitalServicesImpl.java;2797162892/1;/InusrerManageUsersMicroservice/src/main/java/training/iqgateway/config/MongoConfig.java;1045203332/1;/InusrerManageUsersMicroservice/src/test/java/training/iqgateway/tests/InsurerManageUsersControllerTest.java;333860551/1;"/>
+      </contents>
+    </eAnnotations>
+    <elementImport xmi:id="_YoQJAHNVEfCZGI2eLVhxng">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+    </elementImport>
+    <elementImport xmi:id="_YoQJAXNVEfCZGI2eLVhxng">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#byte"/>
+    </elementImport>
+    <elementImport xmi:id="_YoQJAnNVEfCZGI2eLVhxng">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#char"/>
+    </elementImport>
+    <elementImport xmi:id="_YoQwEHNVEfCZGI2eLVhxng">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#double"/>
+    </elementImport>
+    <elementImport xmi:id="_YoQwEXNVEfCZGI2eLVhxng">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+    </elementImport>
+    <elementImport xmi:id="_YoQwEnNVEfCZGI2eLVhxng">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+    </elementImport>
+    <elementImport xmi:id="_YoQwE3NVEfCZGI2eLVhxng">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#long"/>
+    </elementImport>
+    <elementImport xmi:id="_YoQwFHNVEfCZGI2eLVhxng">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#short"/>
+    </elementImport>
+    <elementImport xmi:id="_YoQwFXNVEfCZGI2eLVhxng">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </elementImport>
+    <packagedElement xmi:type="uml:Package" xmi:id="_YoNFsHNVEfCZGI2eLVhxng" name="training">
+      <packagedElement xmi:type="uml:Package" xmi:id="_YoO64HNVEfCZGI2eLVhxng" name="iqgateway">
+        <packagedElement xmi:type="uml:Package" xmi:id="_YoVBhHNVEfCZGI2eLVhxng" name="entities">
+          <packagedElement xmi:type="uml:Class" xmi:id="_Yp688nNVEfCZGI2eLVhxng" name="BankAccountDetailsEO">
+            <ownedAttribute xmi:id="_Y5XuMHNVEfCZGI2eLVhxng" name="bankName" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_Y5XuMXNVEfCZGI2eLVhxng" name="accountNumber" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_Y5YVQHNVEfCZGI2eLVhxng" name="ifscCode" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Class" xmi:id="_Yp8LFnNVEfCZGI2eLVhxng" name="ContactInfoEO">
+            <ownedAttribute xmi:id="_Y5YVQXNVEfCZGI2eLVhxng" name="email" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_Y5YVQnNVEfCZGI2eLVhxng" name="phone" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Class" xmi:id="_Yp-AQHNVEfCZGI2eLVhxng" name="CustomerEO">
+            <ownedAttribute xmi:id="_Y5YVQ3NVEfCZGI2eLVhxng" name="_id" visibility="private" type="_Y3rsIHNVEfCZGI2eLVhxng" association="_Y51oQXNVEfCZGI2eLVhxng"/>
+            <ownedAttribute xmi:id="_Y5Y8UnNVEfCZGI2eLVhxng" name="name" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_Y5Y8U3NVEfCZGI2eLVhxng" name="email" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_Y5ZjYHNVEfCZGI2eLVhxng" name="password" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_Y5ZjYXNVEfCZGI2eLVhxng" name="aadharCardNumber" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_Y5aKcHNVEfCZGI2eLVhxng" name="date_of_birth" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_Y5aKcXNVEfCZGI2eLVhxng" name="gender" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_Y5aKcnNVEfCZGI2eLVhxng" name="blood_group" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_Y5axgHNVEfCZGI2eLVhxng" name="mobile_number" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_Y5axgXNVEfCZGI2eLVhxng" name="address" visibility="private" type="_YqHxQHNVEfCZGI2eLVhxng" association="_Y51oRHNVEfCZGI2eLVhxng"/>
+            <ownedAttribute xmi:id="_Y5axgnNVEfCZGI2eLVhxng" name="bank_account_details" visibility="private" type="_Yp688nNVEfCZGI2eLVhxng" association="_Y52PUXNVEfCZGI2eLVhxng"/>
+            <ownedAttribute xmi:id="_Y5bYkHNVEfCZGI2eLVhxng" name="policies" visibility="private" type="_YqGjIHNVEfCZGI2eLVhxng" isOrdered="true" association="_Y52PVHNVEfCZGI2eLVhxng">
+              <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_Y5bYkXNVEfCZGI2eLVhxng" value="*"/>
+            </ownedAttribute>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5j7cHNVEfCZGI2eLVhxng" name="get_id_asString" specification="_Yp-nUHNVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_Y5j7cXNVEfCZGI2eLVhxng" direction="return">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <language>java</language>
+              <body>return _id != null ? _id.toHexString() : null;&#xD;
+	</body>
+            </ownedBehavior>
+            <ownedOperation xmi:id="_Yp-nUHNVEfCZGI2eLVhxng" name="get_id_asString" method="_Y5j7cHNVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_Yp_OYHNVEfCZGI2eLVhxng" direction="return">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+            </ownedOperation>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Class" xmi:id="_YqBqoHNVEfCZGI2eLVhxng" name="HospitalEO">
+            <ownedAttribute xmi:id="_Y5b_oHNVEfCZGI2eLVhxng" name="_id" visibility="private" type="_Y3rsIHNVEfCZGI2eLVhxng" association="_Y522YXNVEfCZGI2eLVhxng"/>
+            <ownedAttribute xmi:id="_Y5cmsXNVEfCZGI2eLVhxng" name="name" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_Y5cmsnNVEfCZGI2eLVhxng" name="email" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_Y5cms3NVEfCZGI2eLVhxng" name="password" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_Y5dNwHNVEfCZGI2eLVhxng" name="address" visibility="private" type="_YqHxQHNVEfCZGI2eLVhxng" association="_Y53dcHNVEfCZGI2eLVhxng"/>
+            <ownedAttribute xmi:id="_Y5dNwXNVEfCZGI2eLVhxng" name="contact_info" visibility="private" type="_Yp8LFnNVEfCZGI2eLVhxng" association="_Y53dc3NVEfCZGI2eLVhxng"/>
+            <ownedAttribute xmi:id="_Y5dNwnNVEfCZGI2eLVhxng" name="bankDetails" visibility="private" type="_Yp688nNVEfCZGI2eLVhxng" association="_Y54EgXNVEfCZGI2eLVhxng"/>
+            <ownedAttribute xmi:id="_Y5d00HNVEfCZGI2eLVhxng" name="profilepic" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5j7cnNVEfCZGI2eLVhxng" name="get_id_asString" specification="_YqDf0HNVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_Y5j7c3NVEfCZGI2eLVhxng" direction="return">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <language>java</language>
+              <body>return _id != null ? _id.toHexString() : null;&#xD;
+	</body>
+            </ownedBehavior>
+            <ownedOperation xmi:id="_YqDf0HNVEfCZGI2eLVhxng" name="get_id_asString" method="_Y5j7cnNVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_YqEG4HNVEfCZGI2eLVhxng" direction="return">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+            </ownedOperation>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Class" xmi:id="_YqGjIHNVEfCZGI2eLVhxng" name="PolicyDetailEO">
+            <ownedAttribute xmi:id="_Y5d00XNVEfCZGI2eLVhxng" name="policyId" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_Y5d00nNVEfCZGI2eLVhxng" name="bought_date" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_Y5d003NVEfCZGI2eLVhxng" name="expiry_date" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Class" xmi:id="_YqHxQHNVEfCZGI2eLVhxng" name="AddressEO">
+            <ownedAttribute xmi:id="_Y5eb4HNVEfCZGI2eLVhxng" name="street" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_Y5eb4XNVEfCZGI2eLVhxng" name="city" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_Y5eb4nNVEfCZGI2eLVhxng" name="state" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_Y5eb43NVEfCZGI2eLVhxng" name="pincode" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_Y5eb5HNVEfCZGI2eLVhxng" name="country" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_Y51oQXNVEfCZGI2eLVhxng" name="" memberEnd="_Y51oQnNVEfCZGI2eLVhxng _Y5YVQ3NVEfCZGI2eLVhxng">
+            <ownedEnd xmi:id="_Y51oQnNVEfCZGI2eLVhxng" name="" type="_Yp-AQHNVEfCZGI2eLVhxng" association="_Y51oQXNVEfCZGI2eLVhxng"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_Y51oRHNVEfCZGI2eLVhxng" name="" memberEnd="_Y51oRXNVEfCZGI2eLVhxng _Y5axgXNVEfCZGI2eLVhxng">
+            <ownedEnd xmi:id="_Y51oRXNVEfCZGI2eLVhxng" name="" type="_Yp-AQHNVEfCZGI2eLVhxng" association="_Y51oRHNVEfCZGI2eLVhxng"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_Y52PUXNVEfCZGI2eLVhxng" name="" memberEnd="_Y52PUnNVEfCZGI2eLVhxng _Y5axgnNVEfCZGI2eLVhxng">
+            <ownedEnd xmi:id="_Y52PUnNVEfCZGI2eLVhxng" name="" type="_Yp-AQHNVEfCZGI2eLVhxng" association="_Y52PUXNVEfCZGI2eLVhxng"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_Y52PVHNVEfCZGI2eLVhxng" name="" memberEnd="_Y52PVXNVEfCZGI2eLVhxng _Y5bYkHNVEfCZGI2eLVhxng">
+            <ownedEnd xmi:id="_Y52PVXNVEfCZGI2eLVhxng" name="" type="_Yp-AQHNVEfCZGI2eLVhxng" association="_Y52PVHNVEfCZGI2eLVhxng"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_Y522YXNVEfCZGI2eLVhxng" name="" memberEnd="_Y522YnNVEfCZGI2eLVhxng _Y5b_oHNVEfCZGI2eLVhxng">
+            <ownedEnd xmi:id="_Y522YnNVEfCZGI2eLVhxng" name="" type="_YqBqoHNVEfCZGI2eLVhxng" association="_Y522YXNVEfCZGI2eLVhxng"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_Y53dcHNVEfCZGI2eLVhxng" name="" memberEnd="_Y53dcXNVEfCZGI2eLVhxng _Y5dNwHNVEfCZGI2eLVhxng">
+            <ownedEnd xmi:id="_Y53dcXNVEfCZGI2eLVhxng" name="" type="_YqBqoHNVEfCZGI2eLVhxng" association="_Y53dcHNVEfCZGI2eLVhxng"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_Y53dc3NVEfCZGI2eLVhxng" name="" memberEnd="_Y53ddHNVEfCZGI2eLVhxng _Y5dNwXNVEfCZGI2eLVhxng">
+            <ownedEnd xmi:id="_Y53ddHNVEfCZGI2eLVhxng" name="" type="_YqBqoHNVEfCZGI2eLVhxng" association="_Y53dc3NVEfCZGI2eLVhxng"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_Y54EgXNVEfCZGI2eLVhxng" name="" memberEnd="_Y54EgnNVEfCZGI2eLVhxng _Y5dNwnNVEfCZGI2eLVhxng">
+            <ownedEnd xmi:id="_Y54EgnNVEfCZGI2eLVhxng" name="" type="_YqBqoHNVEfCZGI2eLVhxng" association="_Y54EgXNVEfCZGI2eLVhxng"/>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_YoVokHNVEfCZGI2eLVhxng" name="repositories">
+          <packagedElement xmi:type="uml:Interface" xmi:id="_Yp5HwnNVEfCZGI2eLVhxng" name="HospitalRepository">
+            <generalization xmi:id="_Y48QYHNVEfCZGI2eLVhxng" general="_Y3sTMXNVEfCZGI2eLVhxng"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Interface" xmi:id="_Yp6V4HNVEfCZGI2eLVhxng" name="CustomerRepository">
+            <generalization xmi:id="_Y483cXNVEfCZGI2eLVhxng" general="_Y3sTMXNVEfCZGI2eLVhxng"/>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_Yo4bIHNVEfCZGI2eLVhxng" name="services">
+          <packagedElement xmi:type="uml:Package" xmi:id="_Yo4bIXNVEfCZGI2eLVhxng" name="impl">
+            <packagedElement xmi:type="uml:Class" xmi:id="_YqztwHNVEfCZGI2eLVhxng" name="CustomerServicesImpl">
+              <ownedAttribute xmi:id="_Y5gREHNVEfCZGI2eLVhxng" name="reactiveMongoTemplate" visibility="private" type="_Y4lrEHNVEfCZGI2eLVhxng" association="_Y54rlHNVEfCZGI2eLVhxng"/>
+              <interfaceRealization xmi:id="_Y4rxsHNVEfCZGI2eLVhxng" client="_YqztwHNVEfCZGI2eLVhxng" supplier="_YqmSYHNVEfCZGI2eLVhxng" contract="_YqmSYHNVEfCZGI2eLVhxng"/>
+              <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5nl0HNVEfCZGI2eLVhxng" name="addNewCustomer" specification="_Y4s_0HNVEfCZGI2eLVhxng">
+                <ownedParameter xmi:id="_Y5nl0XNVEfCZGI2eLVhxng" name="customerEO" type="_Yp-AQHNVEfCZGI2eLVhxng"/>
+                <ownedParameter xmi:id="_Y5nl0nNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+                <language>java</language>
+                <body>return reactiveMongoTemplate.save(customerEO);&#xD;
+	</body>
+              </ownedBehavior>
+              <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5nl03NVEfCZGI2eLVhxng" name="getAllCustomers" specification="_Yq0U0XNVEfCZGI2eLVhxng">
+                <ownedParameter xmi:id="_Y5nl1HNVEfCZGI2eLVhxng" type="_Y4IYEXNVEfCZGI2eLVhxng" direction="return"/>
+                <language>java</language>
+                <body>return reactiveMongoTemplate.findAll(CustomerEO.class);&#xD;
+	</body>
+              </ownedBehavior>
+              <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5nl1XNVEfCZGI2eLVhxng" name="getCustomerById" specification="_Y5N9MnNVEfCZGI2eLVhxng">
+                <ownedParameter xmi:id="_Y5nl1nNVEfCZGI2eLVhxng" name="id" type="_Y3rsIHNVEfCZGI2eLVhxng"/>
+                <ownedParameter xmi:id="_Y5nl13NVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+                <language>java</language>
+                <body>Query query = new Query(Criteria.where(&quot;_id&quot;).is(id));&#xD;
+	    return reactiveMongoTemplate.findOne(query,CustomerEO.class);&#xD;
+	</body>
+              </ownedBehavior>
+              <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5oM4HNVEfCZGI2eLVhxng" name="getCustomerByAadharNumber" specification="_Yq1i8HNVEfCZGI2eLVhxng">
+                <ownedParameter xmi:id="_Y5oM4XNVEfCZGI2eLVhxng" name="aadharCardNumber">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                </ownedParameter>
+                <ownedParameter xmi:id="_Y5oM4nNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+                <language>java</language>
+                <body>Query query = new Query(Criteria.where(&quot;aadharCardNumber&quot;).is(aadharCardNumber));&#xD;
+	    return reactiveMongoTemplate.findOne(query,CustomerEO.class);&#xD;
+	</body>
+              </ownedBehavior>
+              <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5oM43NVEfCZGI2eLVhxng" name="updateCustomer" specification="_Y5OkRXNVEfCZGI2eLVhxng">
+                <ownedParameter xmi:id="_Y5oM5HNVEfCZGI2eLVhxng" name="id" type="_Y3rsIHNVEfCZGI2eLVhxng"/>
+                <ownedParameter xmi:id="_Y5oM5XNVEfCZGI2eLVhxng" name="customerEO" type="_Yp-AQHNVEfCZGI2eLVhxng"/>
+                <ownedParameter xmi:id="_Y5oM5nNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+                <language>java</language>
+                <body>Query query = new Query(Criteria.where(&quot;_id&quot;).is(id));&#xD;
+		Update update = new Update();&#xD;
+&#xD;
+		@SuppressWarnings(&quot;unchecked&quot;)&#xD;
+		Map&lt;String, Object> map = new ObjectMapper().convertValue(customerEO, Map.class);&#xD;
+		map.forEach((key, value) -> {&#xD;
+			if (value != null &amp;&amp; !key.equals(&quot;_id&quot;)) {&#xD;
+				update.set(key, value);&#xD;
+			}&#xD;
+		});&#xD;
+&#xD;
+		Mono&lt;UpdateResult> result = reactiveMongoTemplate.update(CustomerEO.class).matching(query).apply(update)&#xD;
+				.upsert();&#xD;
+&#xD;
+		return result;&#xD;
+	</body>
+              </ownedBehavior>
+              <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5oM53NVEfCZGI2eLVhxng" name="deleteCustomer" specification="_Y5PyYXNVEfCZGI2eLVhxng">
+                <ownedParameter xmi:id="_Y5oM6HNVEfCZGI2eLVhxng" name="id" type="_Y3rsIHNVEfCZGI2eLVhxng"/>
+                <ownedParameter xmi:id="_Y5oM6XNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+                <language>java</language>
+                <body>Query query = new Query(Criteria.where(&quot;_id&quot;).is(id));&#xD;
+	    return reactiveMongoTemplate.findAndRemove(query, CustomerEO.class);&#xD;
+	</body>
+              </ownedBehavior>
+              <ownedOperation xmi:id="_Yq0U0XNVEfCZGI2eLVhxng" name="getAllCustomers" method="_Y5nl03NVEfCZGI2eLVhxng">
+                <ownedParameter xmi:id="_Y5N9MXNVEfCZGI2eLVhxng" type="_Y4IYEXNVEfCZGI2eLVhxng" direction="return"/>
+              </ownedOperation>
+              <ownedOperation xmi:id="_Yq1i8HNVEfCZGI2eLVhxng" name="getCustomerByAadharNumber" method="_Y5oM4HNVEfCZGI2eLVhxng">
+                <ownedParameter xmi:id="_Yq1i8XNVEfCZGI2eLVhxng" name="aadharCardNumber">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                </ownedParameter>
+                <ownedParameter xmi:id="_Y5OkRHNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+              </ownedOperation>
+              <ownedOperation xmi:id="_Y4s_0HNVEfCZGI2eLVhxng" name="addNewCustomer" method="_Y5nl0HNVEfCZGI2eLVhxng">
+                <ownedParameter xmi:id="_Y4s_0XNVEfCZGI2eLVhxng" name="customerEO" type="_Yp-AQHNVEfCZGI2eLVhxng"/>
+                <ownedParameter xmi:id="_Y5N9MHNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+              </ownedOperation>
+              <ownedOperation xmi:id="_Y5N9MnNVEfCZGI2eLVhxng" name="getCustomerById" method="_Y5nl1XNVEfCZGI2eLVhxng">
+                <ownedParameter xmi:id="_Y5N9M3NVEfCZGI2eLVhxng" name="id" type="_Y3rsIHNVEfCZGI2eLVhxng"/>
+                <ownedParameter xmi:id="_Y5OkQXNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+              </ownedOperation>
+              <ownedOperation xmi:id="_Y5OkRXNVEfCZGI2eLVhxng" name="updateCustomer" method="_Y5oM43NVEfCZGI2eLVhxng">
+                <ownedParameter xmi:id="_Y5PLUHNVEfCZGI2eLVhxng" name="id" type="_Y3rsIHNVEfCZGI2eLVhxng"/>
+                <ownedParameter xmi:id="_Y5PLUXNVEfCZGI2eLVhxng" name="customerEO" type="_Yp-AQHNVEfCZGI2eLVhxng"/>
+                <ownedParameter xmi:id="_Y5PLU3NVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+              </ownedOperation>
+              <ownedOperation xmi:id="_Y5PyYXNVEfCZGI2eLVhxng" name="deleteCustomer" method="_Y5oM53NVEfCZGI2eLVhxng">
+                <ownedParameter xmi:id="_Y5PyYnNVEfCZGI2eLVhxng" name="id" type="_Y3rsIHNVEfCZGI2eLVhxng"/>
+                <ownedParameter xmi:id="_Y5PyZHNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+              </ownedOperation>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Class" xmi:id="_Yq50YHNVEfCZGI2eLVhxng" name="HospitalServicesImpl">
+              <ownedAttribute xmi:id="_Y5g4IHNVEfCZGI2eLVhxng" name="reactiveMongoTemplate" visibility="private" type="_Y4lrEHNVEfCZGI2eLVhxng" association="_Y55SoXNVEfCZGI2eLVhxng"/>
+              <interfaceRealization xmi:id="_Y4vcEnNVEfCZGI2eLVhxng" client="_Yq50YHNVEfCZGI2eLVhxng" supplier="_YqrK4HNVEfCZGI2eLVhxng" contract="_YqrK4HNVEfCZGI2eLVhxng"/>
+              <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5oM6nNVEfCZGI2eLVhxng" name="addNewHospital" specification="_Y4wDIHNVEfCZGI2eLVhxng">
+                <ownedParameter xmi:id="_Y5oM63NVEfCZGI2eLVhxng" name="hospitalEO" type="_YqBqoHNVEfCZGI2eLVhxng"/>
+                <ownedParameter xmi:id="_Y5oM7HNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+                <language>java</language>
+                <body>return reactiveMongoTemplate.save(hospitalEO);&#xD;
+	</body>
+              </ownedBehavior>
+              <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5oM7XNVEfCZGI2eLVhxng" name="getAllHospitals" specification="_Yq7CgHNVEfCZGI2eLVhxng">
+                <ownedParameter xmi:id="_Y5oM7nNVEfCZGI2eLVhxng" type="_Y4IYEXNVEfCZGI2eLVhxng" direction="return"/>
+                <language>java</language>
+                <body>return reactiveMongoTemplate.findAll(HospitalEO.class);&#xD;
+	</body>
+              </ownedBehavior>
+              <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5oM73NVEfCZGI2eLVhxng" name="getHospitalById" specification="_Y5RAgHNVEfCZGI2eLVhxng">
+                <ownedParameter xmi:id="_Y5oM8HNVEfCZGI2eLVhxng" name="id" type="_Y3rsIHNVEfCZGI2eLVhxng"/>
+                <ownedParameter xmi:id="_Y5oM8XNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+                <language>java</language>
+                <body>Query query = new Query(Criteria.where(&quot;_id&quot;).is(id));&#xD;
+	    return reactiveMongoTemplate.findOne(query, HospitalEO.class);&#xD;
+	</body>
+              </ownedBehavior>
+              <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5oz8HNVEfCZGI2eLVhxng" name="updateHospital" specification="_Y5RnkHNVEfCZGI2eLVhxng">
+                <ownedParameter xmi:id="_Y5oz8XNVEfCZGI2eLVhxng" name="id" type="_Y3rsIHNVEfCZGI2eLVhxng"/>
+                <ownedParameter xmi:id="_Y5oz8nNVEfCZGI2eLVhxng" name="hospitalEO" type="_YqBqoHNVEfCZGI2eLVhxng"/>
+                <ownedParameter xmi:id="_Y5oz83NVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+                <language>java</language>
+                <body>Query query = new Query(Criteria.where(&quot;_id&quot;).is(id));&#xD;
+		Update update = new Update();&#xD;
+&#xD;
+		@SuppressWarnings(&quot;unchecked&quot;)&#xD;
+		Map&lt;String, Object> map = new ObjectMapper().convertValue(hospitalEO, Map.class);&#xD;
+		map.forEach((key, value) -> {&#xD;
+			if (value != null &amp;&amp; !key.equals(&quot;_id&quot;)) {&#xD;
+				update.set(key, value);&#xD;
+			}&#xD;
+		});&#xD;
+&#xD;
+		Mono&lt;UpdateResult> result = reactiveMongoTemplate.update(HospitalEO.class).matching(query).apply(update)&#xD;
+				.upsert();&#xD;
+&#xD;
+		return result;&#xD;
+	</body>
+              </ownedBehavior>
+              <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5oz9HNVEfCZGI2eLVhxng" name="deletehospital" specification="_Y5S1sHNVEfCZGI2eLVhxng">
+                <ownedParameter xmi:id="_Y5oz9XNVEfCZGI2eLVhxng" name="id" type="_Y3rsIHNVEfCZGI2eLVhxng"/>
+                <ownedParameter xmi:id="_Y5oz9nNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+                <language>java</language>
+                <body>Query query = new Query(Criteria.where(&quot;_id&quot;).is(id));&#xD;
+	    return reactiveMongoTemplate.findAndRemove(query, HospitalEO.class);&#xD;
+	</body>
+              </ownedBehavior>
+              <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5oz93NVEfCZGI2eLVhxng" name="getHospitalNameById" specification="_Yq83sHNVEfCZGI2eLVhxng">
+                <ownedParameter xmi:id="_Y5oz-HNVEfCZGI2eLVhxng" name="hospitalId">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                </ownedParameter>
+                <ownedParameter xmi:id="_Y5oz-XNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+                <language>java</language>
+                <body>if (hospitalId == null) {&#xD;
+	        return Mono.empty();&#xD;
+	    }&#xD;
+	    ObjectId objId;&#xD;
+	    try {&#xD;
+	        objId = new ObjectId(hospitalId);&#xD;
+	    } catch (IllegalArgumentException e) {&#xD;
+	        // Invalid ObjectId format&#xD;
+	        return Mono.empty();&#xD;
+	    }&#xD;
+	    Query query = new Query(Criteria.where(&quot;_id&quot;).is(objId));&#xD;
+	    return reactiveMongoTemplate.findOne(query, HospitalEO.class)&#xD;
+	            .map(HospitalEO::getName)&#xD;
+	            .defaultIfEmpty(&quot;Unknown Hospital&quot;);&#xD;
+	</body>
+              </ownedBehavior>
+              <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5oz-nNVEfCZGI2eLVhxng" name="updatePasswordById" specification="_Y5TcxHNVEfCZGI2eLVhxng">
+                <ownedParameter xmi:id="_Y5oz-3NVEfCZGI2eLVhxng" name="id" type="_Y3rsIHNVEfCZGI2eLVhxng"/>
+                <ownedParameter xmi:id="_Y5oz_HNVEfCZGI2eLVhxng" name="newPassword">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                </ownedParameter>
+                <ownedParameter xmi:id="_Y5oz_XNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+                <language>java</language>
+                <body>if (id == null || newPassword == null || newPassword.isBlank()) {&#xD;
+         return Mono.just(false);&#xD;
+     }&#xD;
+&#xD;
+     Query query = new Query(Criteria.where(&quot;_id&quot;).is(id));&#xD;
+     Update update = new Update().set(&quot;password&quot;, newPassword);&#xD;
+&#xD;
+     return reactiveMongoTemplate.updateFirst(query, update, HospitalEO.class)&#xD;
+             .map(updateResult -> updateResult.getModifiedCount() > 0);&#xD;
+ </body>
+              </ownedBehavior>
+              <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5oz_nNVEfCZGI2eLVhxng" name="updateProfilePic" specification="_Y5Uq4HNVEfCZGI2eLVhxng">
+                <ownedParameter xmi:id="_Y5oz_3NVEfCZGI2eLVhxng" name="id" type="_Y3rsIHNVEfCZGI2eLVhxng"/>
+                <ownedParameter xmi:id="_Y5o0AHNVEfCZGI2eLVhxng" name="profilePic">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                </ownedParameter>
+                <ownedParameter xmi:id="_Y5o0AXNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+                <language>java</language>
+                <body>if (id == null || profilePic == null || profilePic.isBlank()) {&#xD;
+	        return Mono.empty();&#xD;
+	    }&#xD;
+&#xD;
+	    Query query = new Query(Criteria.where(&quot;_id&quot;).is(id));&#xD;
+	    Update update = new Update().set(&quot;profilepic&quot;, profilePic);&#xD;
+&#xD;
+	    // Update hospital and then return updated document&#xD;
+	    return reactiveMongoTemplate.updateFirst(query, update, HospitalEO.class)&#xD;
+	        .flatMap(updateResult -> {&#xD;
+	            if (updateResult.getModifiedCount() > 0) {&#xD;
+	                // Return updated hospital&#xD;
+	                return reactiveMongoTemplate.findOne(query, HospitalEO.class);&#xD;
+	            } else {&#xD;
+	                return Mono.empty(); // No matching hospital found&#xD;
+	            }&#xD;
+	        });&#xD;
+	</body>
+              </ownedBehavior>
+              <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5o0AnNVEfCZGI2eLVhxng" name="findByEmail" specification="_Yq_T8HNVEfCZGI2eLVhxng">
+                <ownedParameter xmi:id="_Y5o0A3NVEfCZGI2eLVhxng" name="email">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                </ownedParameter>
+                <ownedParameter xmi:id="_Y5o0BHNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+                <language>java</language>
+                <body>if (email == null || email.isBlank()) {&#xD;
+	        return Mono.empty();&#xD;
+	    }&#xD;
+	    // Case-insensitive exact match regex for email&#xD;
+	    Pattern regex = Pattern.compile(&quot;^&quot; + Pattern.quote(email) + &quot;$&quot;, Pattern.CASE_INSENSITIVE);&#xD;
+	    Query query = new Query(Criteria.where(&quot;email&quot;).regex(regex));&#xD;
+	    return reactiveMongoTemplate.findOne(query, HospitalEO.class);&#xD;
+	</body>
+              </ownedBehavior>
+              <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5o0BXNVEfCZGI2eLVhxng" name="findByContactPhone" specification="_YrBJInNVEfCZGI2eLVhxng">
+                <ownedParameter xmi:id="_Y5o0BnNVEfCZGI2eLVhxng" name="phone">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                </ownedParameter>
+                <ownedParameter xmi:id="_Y5o0B3NVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+                <language>java</language>
+                <body>if (phone == null || phone.isBlank()) return Mono.empty();&#xD;
+	        Query query = new Query(Criteria.where(&quot;contact_info.phone&quot;).is(phone));&#xD;
+	        return reactiveMongoTemplate.findOne(query, HospitalEO.class);&#xD;
+	    </body>
+              </ownedBehavior>
+              <ownedOperation xmi:id="_Yq7CgHNVEfCZGI2eLVhxng" name="getAllHospitals" method="_Y5oM7XNVEfCZGI2eLVhxng">
+                <ownedParameter xmi:id="_Y5QZc3NVEfCZGI2eLVhxng" type="_Y4IYEXNVEfCZGI2eLVhxng" direction="return"/>
+              </ownedOperation>
+              <ownedOperation xmi:id="_Yq83sHNVEfCZGI2eLVhxng" name="getHospitalNameById" method="_Y5oz93NVEfCZGI2eLVhxng">
+                <ownedParameter xmi:id="_Yq9ewHNVEfCZGI2eLVhxng" name="hospitalId">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                </ownedParameter>
+                <ownedParameter xmi:id="_Y5Tcw3NVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+              </ownedOperation>
+              <ownedOperation xmi:id="_Yq_T8HNVEfCZGI2eLVhxng" name="findByEmail" method="_Y5o0AnNVEfCZGI2eLVhxng">
+                <ownedParameter xmi:id="_Yq_T8XNVEfCZGI2eLVhxng" name="email">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                </ownedParameter>
+                <ownedParameter xmi:id="_Y5VR8nNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+              </ownedOperation>
+              <ownedOperation xmi:id="_YrBJInNVEfCZGI2eLVhxng" name="findByContactPhone" method="_Y5o0BXNVEfCZGI2eLVhxng">
+                <ownedParameter xmi:id="_YrBJI3NVEfCZGI2eLVhxng" name="phone">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                </ownedParameter>
+                <ownedParameter xmi:id="_Y5VR83NVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+              </ownedOperation>
+              <ownedOperation xmi:id="_Y4wDIHNVEfCZGI2eLVhxng" name="addNewHospital" method="_Y5oM6nNVEfCZGI2eLVhxng">
+                <ownedParameter xmi:id="_Y4wDIXNVEfCZGI2eLVhxng" name="hospitalEO" type="_YqBqoHNVEfCZGI2eLVhxng"/>
+                <ownedParameter xmi:id="_Y5QZcnNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+              </ownedOperation>
+              <ownedOperation xmi:id="_Y5RAgHNVEfCZGI2eLVhxng" name="getHospitalById" method="_Y5oM73NVEfCZGI2eLVhxng">
+                <ownedParameter xmi:id="_Y5RAgXNVEfCZGI2eLVhxng" name="id" type="_Y3rsIHNVEfCZGI2eLVhxng"/>
+                <ownedParameter xmi:id="_Y5RAg3NVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+              </ownedOperation>
+              <ownedOperation xmi:id="_Y5RnkHNVEfCZGI2eLVhxng" name="updateHospital" method="_Y5oz8HNVEfCZGI2eLVhxng">
+                <ownedParameter xmi:id="_Y5RnkXNVEfCZGI2eLVhxng" name="id" type="_Y3rsIHNVEfCZGI2eLVhxng"/>
+                <ownedParameter xmi:id="_Y5RnknNVEfCZGI2eLVhxng" name="hospitalEO" type="_YqBqoHNVEfCZGI2eLVhxng"/>
+                <ownedParameter xmi:id="_Y5SOoHNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+              </ownedOperation>
+              <ownedOperation xmi:id="_Y5S1sHNVEfCZGI2eLVhxng" name="deletehospital" method="_Y5oz9HNVEfCZGI2eLVhxng">
+                <ownedParameter xmi:id="_Y5S1sXNVEfCZGI2eLVhxng" name="id" type="_Y3rsIHNVEfCZGI2eLVhxng"/>
+                <ownedParameter xmi:id="_Y5TcwHNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+              </ownedOperation>
+              <ownedOperation xmi:id="_Y5TcxHNVEfCZGI2eLVhxng" name="updatePasswordById" method="_Y5oz-nNVEfCZGI2eLVhxng">
+                <ownedParameter xmi:id="_Y5TcxXNVEfCZGI2eLVhxng" name="id" type="_Y3rsIHNVEfCZGI2eLVhxng"/>
+                <ownedParameter xmi:id="_Y5TcxnNVEfCZGI2eLVhxng" name="newPassword">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                </ownedParameter>
+                <ownedParameter xmi:id="_Y5UD0XNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+              </ownedOperation>
+              <ownedOperation xmi:id="_Y5Uq4HNVEfCZGI2eLVhxng" name="updateProfilePic" method="_Y5oz_nNVEfCZGI2eLVhxng">
+                <ownedParameter xmi:id="_Y5Uq4XNVEfCZGI2eLVhxng" name="id" type="_Y3rsIHNVEfCZGI2eLVhxng"/>
+                <ownedParameter xmi:id="_Y5Uq4nNVEfCZGI2eLVhxng" name="profilePic">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                </ownedParameter>
+                <ownedParameter xmi:id="_Y5Uq5HNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+              </ownedOperation>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Association" xmi:id="_Y54rlHNVEfCZGI2eLVhxng" name="" memberEnd="_Y54rlXNVEfCZGI2eLVhxng _Y5gREHNVEfCZGI2eLVhxng">
+              <ownedEnd xmi:id="_Y54rlXNVEfCZGI2eLVhxng" name="" type="_YqztwHNVEfCZGI2eLVhxng" association="_Y54rlHNVEfCZGI2eLVhxng"/>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Association" xmi:id="_Y55SoXNVEfCZGI2eLVhxng" name="" memberEnd="_Y55SonNVEfCZGI2eLVhxng _Y5g4IHNVEfCZGI2eLVhxng">
+              <ownedEnd xmi:id="_Y55SonNVEfCZGI2eLVhxng" name="" type="_Yq50YHNVEfCZGI2eLVhxng" association="_Y55SoXNVEfCZGI2eLVhxng"/>
+            </packagedElement>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Interface" xmi:id="_YqmSYHNVEfCZGI2eLVhxng" name="CustomerServices">
+            <ownedAttribute xmi:id="_YqnggHNVEfCZGI2eLVhxng" name="allCustomers" type="_Y4IYEXNVEfCZGI2eLVhxng" isReadOnly="true" association="_Y50aIHNVEfCZGI2eLVhxng"/>
+            <ownedOperation xmi:id="_YqoHkHNVEfCZGI2eLVhxng" name="getCustomerByAadharNumber">
+              <ownedParameter xmi:id="_YqoHkXNVEfCZGI2eLVhxng" name="aadharCardNumber">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_Y5JEsnNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_Y4e9YHNVEfCZGI2eLVhxng" name="addNewCustomer">
+              <ownedParameter xmi:id="_Y4e9YXNVEfCZGI2eLVhxng" name="customerEO" type="_Yp-AQHNVEfCZGI2eLVhxng"/>
+              <ownedParameter xmi:id="_Y5IdoHNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_Y5IdoXNVEfCZGI2eLVhxng" name="getCustomerById">
+              <ownedParameter xmi:id="_Y5IdonNVEfCZGI2eLVhxng" name="id" type="_Y3rsIHNVEfCZGI2eLVhxng"/>
+              <ownedParameter xmi:id="_Y5JEsXNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_Y5JEs3NVEfCZGI2eLVhxng" name="updateCustomer">
+              <ownedParameter xmi:id="_Y5JEtHNVEfCZGI2eLVhxng" name="id" type="_Y3rsIHNVEfCZGI2eLVhxng"/>
+              <ownedParameter xmi:id="_Y5JEtXNVEfCZGI2eLVhxng" name="customerEO" type="_Yp-AQHNVEfCZGI2eLVhxng"/>
+              <ownedParameter xmi:id="_Y5JrwXNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_Y5JrwnNVEfCZGI2eLVhxng" name="deleteCustomer">
+              <ownedParameter xmi:id="_Y5Jrw3NVEfCZGI2eLVhxng" name="id" type="_Y3rsIHNVEfCZGI2eLVhxng"/>
+              <ownedParameter xmi:id="_Y5KS0XNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+            </ownedOperation>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Interface" xmi:id="_YqrK4HNVEfCZGI2eLVhxng" name="HospitalServices">
+            <ownedAttribute xmi:id="_YqsZAHNVEfCZGI2eLVhxng" name="allHospitals" type="_Y4IYEXNVEfCZGI2eLVhxng" isReadOnly="true" association="_Y51BMXNVEfCZGI2eLVhxng"/>
+            <ownedOperation xmi:id="_YquOMHNVEfCZGI2eLVhxng" name="getHospitalNameById">
+              <ownedParameter xmi:id="_YquOMXNVEfCZGI2eLVhxng" name="hospitalId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_Y5MIAnNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_YqwDYHNVEfCZGI2eLVhxng" name="findByEmail">
+              <ownedParameter xmi:id="_YqwDYXNVEfCZGI2eLVhxng" name="email">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_Y5NWInNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_YqwqcXNVEfCZGI2eLVhxng" name="findByContactPhone">
+              <ownedParameter xmi:id="_YqxRgHNVEfCZGI2eLVhxng" name="phone">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_Y5NWI3NVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_Y4iAsHNVEfCZGI2eLVhxng" name="addNewHospital">
+              <ownedParameter xmi:id="_Y5KS0nNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_Y5KS03NVEfCZGI2eLVhxng" name="getHospitalById">
+              <ownedParameter xmi:id="_Y5KS1HNVEfCZGI2eLVhxng" name="id" type="_Y3rsIHNVEfCZGI2eLVhxng"/>
+              <ownedParameter xmi:id="_Y5K54XNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_Y5K54nNVEfCZGI2eLVhxng" name="updateHospital">
+              <ownedParameter xmi:id="_Y5K543NVEfCZGI2eLVhxng" name="id" type="_Y3rsIHNVEfCZGI2eLVhxng"/>
+              <ownedParameter xmi:id="_Y5K55HNVEfCZGI2eLVhxng" name="hospitalEO" type="_YqBqoHNVEfCZGI2eLVhxng"/>
+              <ownedParameter xmi:id="_Y5Lg8XNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_Y5Lg8nNVEfCZGI2eLVhxng" name="deletehospital">
+              <ownedParameter xmi:id="_Y5Lg83NVEfCZGI2eLVhxng" name="id" type="_Y3rsIHNVEfCZGI2eLVhxng"/>
+              <ownedParameter xmi:id="_Y5MIAXNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_Y5MIA3NVEfCZGI2eLVhxng" name="updatePasswordById">
+              <ownedParameter xmi:id="_Y5MIBHNVEfCZGI2eLVhxng" name="id" type="_Y3rsIHNVEfCZGI2eLVhxng"/>
+              <ownedParameter xmi:id="_Y5MIBXNVEfCZGI2eLVhxng" name="newPassword">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_Y5MvEXNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_Y5MvEnNVEfCZGI2eLVhxng" name="updateProfilePic">
+              <ownedParameter xmi:id="_Y5MvE3NVEfCZGI2eLVhxng" name="id" type="_Y3rsIHNVEfCZGI2eLVhxng"/>
+              <ownedParameter xmi:id="_Y5MvFHNVEfCZGI2eLVhxng" name="profilePic">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_Y5NWIXNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+            </ownedOperation>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_Y50aIHNVEfCZGI2eLVhxng" name="" memberEnd="_Y50aIXNVEfCZGI2eLVhxng _YqnggHNVEfCZGI2eLVhxng">
+            <ownedEnd xmi:id="_Y50aIXNVEfCZGI2eLVhxng" name="" type="_YqmSYHNVEfCZGI2eLVhxng" association="_Y50aIHNVEfCZGI2eLVhxng"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_Y51BMXNVEfCZGI2eLVhxng" name="" memberEnd="_Y51BMnNVEfCZGI2eLVhxng _YqsZAHNVEfCZGI2eLVhxng">
+            <ownedEnd xmi:id="_Y51BMnNVEfCZGI2eLVhxng" name="" type="_YqrK4HNVEfCZGI2eLVhxng" association="_Y51BMXNVEfCZGI2eLVhxng"/>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_YpBlEHNVEfCZGI2eLVhxng" name="controller">
+          <packagedElement xmi:type="uml:Class" xmi:id="_YqI_Y3NVEfCZGI2eLVhxng" name="InsurerManageUsersController">
+            <ownedAttribute xmi:id="_Y5eb5XNVEfCZGI2eLVhxng" name="hospitalServices" visibility="private" type="_YqrK4HNVEfCZGI2eLVhxng" association="_Y54EhHNVEfCZGI2eLVhxng"/>
+            <ownedAttribute xmi:id="_Y5fC8nNVEfCZGI2eLVhxng" name="customerServicesImplRef" visibility="private" type="_YqztwHNVEfCZGI2eLVhxng" association="_Y54rkXNVEfCZGI2eLVhxng"/>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5kigHNVEfCZGI2eLVhxng" name="getCustomerById" specification="_YqKNgXNVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_Y5kigXNVEfCZGI2eLVhxng" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_Y5kignNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+              <language>java</language>
+              <body>ObjectId objectId = new ObjectId(id);&#xD;
+		return customerServicesImplRef.getCustomerById(objectId);&#xD;
+	</body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5kig3NVEfCZGI2eLVhxng" name="getCustomerByAadharNumber" specification="_YqLbpXNVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_Y5kihHNVEfCZGI2eLVhxng" name="aadharCardNumber">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_Y5kihXNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+              <language>java</language>
+              <body>return customerServicesImplRef.getCustomerByAadharNumber(aadharCardNumber)&#xD;
+				.map(ResponseEntity::ok)&#xD;
+		        .defaultIfEmpty(ResponseEntity.notFound().build());&#xD;
+	</body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5lJkHNVEfCZGI2eLVhxng" name="getAllCustomers" specification="_YqMpxXNVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_Y5lJkXNVEfCZGI2eLVhxng" type="_Y4IYEXNVEfCZGI2eLVhxng" direction="return"/>
+              <language>java</language>
+              <body>return customerServicesImplRef.getAllCustomers();   &#xD;
+	</body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5lJknNVEfCZGI2eLVhxng" name="getHospitalById" specification="_YqN34HNVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_Y5lJk3NVEfCZGI2eLVhxng" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_Y5lJlHNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+              <language>java</language>
+              <body>ObjectId objectId = new ObjectId(id);&#xD;
+		return hospitalServices.getHospitalById(objectId)&#xD;
+				.map(ResponseEntity::ok)&#xD;
+		        .defaultIfEmpty(ResponseEntity.notFound().build());&#xD;
+	</body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5lJlXNVEfCZGI2eLVhxng" name="getAllHospitals" specification="_YqSJUHNVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_Y5lJlnNVEfCZGI2eLVhxng" type="_Y4IYEXNVEfCZGI2eLVhxng" direction="return"/>
+              <language>java</language>
+              <body>return hospitalServices.getAllHospitals();&#xD;
+	</body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5lJl3NVEfCZGI2eLVhxng" name="addNewCustomer" specification="_Y4LbYHNVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_Y5lJmHNVEfCZGI2eLVhxng" name="customerEO" type="_Yp-AQHNVEfCZGI2eLVhxng"/>
+              <ownedParameter xmi:id="_Y5lJmXNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+              <language>java</language>
+              <body>return customerServicesImplRef.addNewCustomer(customerEO)&#xD;
+             .map(savedQuery -> ResponseEntity.ok(savedQuery))&#xD;
+             .defaultIfEmpty(ResponseEntity.badRequest().build());&#xD;
+	</body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5lwoHNVEfCZGI2eLVhxng" name="addNewHospital" specification="_Y4PFwHNVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_Y5lwoXNVEfCZGI2eLVhxng" name="hospitalEO" type="_YqBqoHNVEfCZGI2eLVhxng"/>
+              <ownedParameter xmi:id="_Y5lwonNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+              <language>java</language>
+              <body>return hospitalServices.addNewHospital(hospitalEO)&#xD;
+             .map(savedQuery -> ResponseEntity.ok(savedQuery))&#xD;
+             .defaultIfEmpty(ResponseEntity.badRequest().build());&#xD;
+	</body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5lwo3NVEfCZGI2eLVhxng" name="updateCustomer" specification="_Y4RiAHNVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_Y5lwpHNVEfCZGI2eLVhxng" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_Y5lwpXNVEfCZGI2eLVhxng" name="customerEO" type="_Yp-AQHNVEfCZGI2eLVhxng"/>
+              <ownedParameter xmi:id="_Y5lwpnNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+              <language>java</language>
+              <body>ObjectId objectId = new ObjectId(id);&#xD;
+		return customerServicesImplRef.updateCustomer(objectId, customerEO)&#xD;
+		        .map(ResponseEntity::ok)&#xD;
+		        .defaultIfEmpty(ResponseEntity.notFound().build());&#xD;
+	</body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5lwp3NVEfCZGI2eLVhxng" name="updateHospital" specification="_Y4UlUHNVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_Y5lwqHNVEfCZGI2eLVhxng" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_Y5lwqXNVEfCZGI2eLVhxng" name="hospitalEO" type="_YqBqoHNVEfCZGI2eLVhxng"/>
+              <ownedParameter xmi:id="_Y5lwqnNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+              <language>java</language>
+              <body>ObjectId objectId = new ObjectId(id);&#xD;
+		return hospitalServices.updateHospital(objectId, hospitalEO)&#xD;
+		        .map(ResponseEntity::ok)&#xD;
+		        .defaultIfEmpty(ResponseEntity.notFound().build());&#xD;
+	</body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5mXsHNVEfCZGI2eLVhxng" name="deleteCustomer" specification="_YqVzsHNVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_Y5mXsXNVEfCZGI2eLVhxng" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_Y5mXsnNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+              <language>java</language>
+              <body>ObjectId objectId = new ObjectId(id);&#xD;
+     return customerServicesImplRef.deleteCustomer(objectId);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5mXs3NVEfCZGI2eLVhxng" name="deleteHospital" specification="_YqY3AHNVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_Y5mXtHNVEfCZGI2eLVhxng" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_Y5mXtXNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+              <language>java</language>
+              <body>ObjectId objectId = new ObjectId(id);&#xD;
+     return hospitalServices.deletehospital(objectId);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5m-wHNVEfCZGI2eLVhxng" name="patientLogin" specification="_Y4XooHNVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_Y5m-wXNVEfCZGI2eLVhxng" name="loginRequest" type="_Yqb6UHNVEfCZGI2eLVhxng"/>
+              <ownedParameter xmi:id="_Y5m-wnNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+              <language>java</language>
+              <body>String id = loginRequest.getId();&#xD;
+	    String name = loginRequest.getName();&#xD;
+&#xD;
+	    ObjectId objectId;&#xD;
+	    try {&#xD;
+	        objectId = new ObjectId(id);&#xD;
+	    } catch (IllegalArgumentException e) {&#xD;
+	        return Mono.just(ResponseEntity.badRequest().build());&#xD;
+	    }&#xD;
+&#xD;
+	    return customerServicesImplRef.getCustomerById(objectId)&#xD;
+	        .filter(customer -> customer.getName() != null &amp;&amp; customer.getName().equalsIgnoreCase(name))&#xD;
+	        .map(ResponseEntity::ok)&#xD;
+	        .defaultIfEmpty(ResponseEntity.status(401).build()); // Unauthorized if no match&#xD;
+	</body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5m-w3NVEfCZGI2eLVhxng" name="updateHospitalPassword" specification="_Y4_6w3NVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_Y5m-xHNVEfCZGI2eLVhxng" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_Y5m-xXNVEfCZGI2eLVhxng" name="payload" type="_Y39Y8HNVEfCZGI2eLVhxng"/>
+              <ownedParameter xmi:id="_Y5m-xnNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+              <language>java</language>
+              <body>String newPassword = payload.get(&quot;password&quot;);&#xD;
+	        if (newPassword == null || newPassword.isBlank()) {&#xD;
+	            return Mono.just(ResponseEntity.badRequest().body(&quot;Password must not be empty&quot;));&#xD;
+	        }&#xD;
+	        ObjectId objectId;&#xD;
+	        try {&#xD;
+	            objectId = new ObjectId(id);&#xD;
+	        } catch (IllegalArgumentException ex) {&#xD;
+	            return Mono.just(ResponseEntity.badRequest().body(&quot;Invalid hospital id&quot;));&#xD;
+	        }&#xD;
+&#xD;
+	        return hospitalServices.updatePasswordById(objectId, newPassword)&#xD;
+	                .map(success -> {&#xD;
+	                    if (success) {&#xD;
+	                        return ResponseEntity.ok(&quot;Password updated successfully&quot;);&#xD;
+	                    } else {&#xD;
+	                        return ResponseEntity.status(404).body(&quot;Hospital not found&quot;);&#xD;
+	                    }&#xD;
+	                });&#xD;
+	    </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5m-x3NVEfCZGI2eLVhxng" name="updateHospitalProfilePic" specification="_Y5Bv8HNVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_Y5m-yHNVEfCZGI2eLVhxng" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_Y5m-yXNVEfCZGI2eLVhxng" name="payload" type="_Y39Y8HNVEfCZGI2eLVhxng"/>
+              <ownedParameter xmi:id="_Y5m-ynNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+              <language>java</language>
+              <body>String profilePic = payload.get(&quot;profilepic&quot;);&#xD;
+	     if (profilePic == null || profilePic.isBlank()) {&#xD;
+	         return Mono.just(ResponseEntity.badRequest().body(&quot;Profile picture is required&quot;));&#xD;
+	     }&#xD;
+&#xD;
+	     ObjectId objectId;&#xD;
+	     try {&#xD;
+	         objectId = new ObjectId(id);&#xD;
+	     } catch (IllegalArgumentException e) {&#xD;
+	         return Mono.just(ResponseEntity.badRequest().body(&quot;Invalid hospital id&quot;));&#xD;
+	     }&#xD;
+&#xD;
+	     return hospitalServices.updateProfilePic(objectId, profilePic)&#xD;
+	         .map(updatedHospital -> {&#xD;
+	             if (updatedHospital == null) {&#xD;
+	                 return ResponseEntity.status(404).body(&quot;Hospital not found&quot;);&#xD;
+	             }&#xD;
+	             return ResponseEntity.ok(updatedHospital);&#xD;
+	         })&#xD;
+	         .defaultIfEmpty(ResponseEntity.status(404).body(&quot;Hospital not found&quot;))&#xD;
+	         .onErrorResume(e ->&#xD;
+	             Mono.just(ResponseEntity.status(500).body(&quot;Error updating profile picture&quot;))&#xD;
+	         );&#xD;
+	 </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5m-y3NVEfCZGI2eLVhxng" name="checkEmail" specification="_Y5C-FXNVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_Y5m-zHNVEfCZGI2eLVhxng" name="payload" type="_Y39Y8HNVEfCZGI2eLVhxng"/>
+              <ownedParameter xmi:id="_Y5m-zXNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+              <language>java</language>
+              <body>String email = payload.get(&quot;email&quot;);&#xD;
+	     if (email == null || email.isBlank()) {&#xD;
+	         return Mono.just(ResponseEntity.badRequest().body(Map.of(&quot;error&quot;, &quot;Email is required&quot;)));&#xD;
+	     }&#xD;
+	     return hospitalServices.findByEmail(email.toLowerCase())&#xD;
+	         .map(hospital -> ResponseEntity.ok(Map.of(&#xD;
+	             &quot;userId&quot;, hospital.get_id_asString(),&#xD;
+	             &quot;phone&quot;, hospital.getContact_info() != null ? hospital.getContact_info().getPhone() : &quot;&quot;&#xD;
+	         )))&#xD;
+	         .defaultIfEmpty(ResponseEntity.status(HttpStatus.NOT_FOUND).body(Map.of(&quot;error&quot;, &quot;Email not found&quot;)));&#xD;
+	 </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5m-znNVEfCZGI2eLVhxng" name="verifyPhone" specification="_Y5FaUHNVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_Y5m-z3NVEfCZGI2eLVhxng" name="payload" type="_Y39Y8HNVEfCZGI2eLVhxng"/>
+              <ownedParameter xmi:id="_Y5m-0HNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+              <language>java</language>
+              <body>String userIdStr = payload.get(&quot;userId&quot;);&#xD;
+	     String phone = payload.get(&quot;phone&quot;);&#xD;
+&#xD;
+	     if (userIdStr == null || phone == null || phone.isBlank()) {&#xD;
+	         return Mono.just(ResponseEntity.badRequest().body(Map.of(&quot;error&quot;, &quot;UserId and phone are required&quot;)));&#xD;
+	     }&#xD;
+&#xD;
+	     ObjectId userId;&#xD;
+	     try {&#xD;
+	         userId = new ObjectId(userIdStr);&#xD;
+	     } catch (IllegalArgumentException e) {&#xD;
+	         return Mono.just(ResponseEntity.badRequest().body(Map.of(&quot;error&quot;, &quot;Invalid userId format&quot;)));&#xD;
+	     }&#xD;
+&#xD;
+	     return hospitalServices.getHospitalById(userId)&#xD;
+	         .flatMap(hospital -> {&#xD;
+	             if (hospital == null) {&#xD;
+	                 return Mono.just(ResponseEntity.status(HttpStatus.NOT_FOUND).body(Map.of(&quot;error&quot;, &quot;Hospital not found&quot;)));&#xD;
+	             }&#xD;
+	             if (hospital.getContact_info() != null &amp;&amp; phone.equals(hospital.getContact_info().getPhone())) {&#xD;
+	                 return Mono.just(ResponseEntity.ok(Map.of(&quot;message&quot;, &quot;Phone number matches&quot;)));&#xD;
+	             } else {&#xD;
+	                 return Mono.just(ResponseEntity.badRequest().body(Map.of(&quot;error&quot;, &quot;Phone number does not match&quot;)));&#xD;
+	             }&#xD;
+	         })&#xD;
+	         .defaultIfEmpty(ResponseEntity.status(HttpStatus.NOT_FOUND).body(Map.of(&quot;error&quot;, &quot;Hospital not found&quot;)));&#xD;
+	 </body>
+            </ownedBehavior>
+            <ownedOperation xmi:id="_YqKNgXNVEfCZGI2eLVhxng" name="getCustomerById" method="_Y5kigHNVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_YqKNgnNVEfCZGI2eLVhxng" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_Y4-soHNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_YqLbpXNVEfCZGI2eLVhxng" name="getCustomerByAadharNumber" method="_Y5kig3NVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_YqMCsHNVEfCZGI2eLVhxng" name="aadharCardNumber">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_Y4-soXNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_YqMpxXNVEfCZGI2eLVhxng" name="getAllCustomers" method="_Y5lJkHNVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_Y4_TsHNVEfCZGI2eLVhxng" type="_Y4IYEXNVEfCZGI2eLVhxng" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_YqN34HNVEfCZGI2eLVhxng" name="getHospitalById" method="_Y5lJknNVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_YqN34XNVEfCZGI2eLVhxng" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_Y4_TsXNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_YqSJUHNVEfCZGI2eLVhxng" name="getAllHospitals" method="_Y5lJlXNVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_Y4_TsnNVEfCZGI2eLVhxng" type="_Y4IYEXNVEfCZGI2eLVhxng" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_YqVzsHNVEfCZGI2eLVhxng" name="deleteCustomer" method="_Y5mXsHNVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_YqVzsXNVEfCZGI2eLVhxng" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_Y4_6wHNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_YqY3AHNVEfCZGI2eLVhxng" name="deleteHospital" method="_Y5mXs3NVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_YqY3AXNVEfCZGI2eLVhxng" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_Y4_6wXNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_Y4LbYHNVEfCZGI2eLVhxng" name="addNewCustomer" method="_Y5lJl3NVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_Y4LbYXNVEfCZGI2eLVhxng" name="customerEO" type="_Yp-AQHNVEfCZGI2eLVhxng"/>
+              <ownedParameter xmi:id="_Y4_Ts3NVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_Y4PFwHNVEfCZGI2eLVhxng" name="addNewHospital" method="_Y5lwoHNVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_Y4PFwXNVEfCZGI2eLVhxng" name="hospitalEO" type="_YqBqoHNVEfCZGI2eLVhxng"/>
+              <ownedParameter xmi:id="_Y4_TtHNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_Y4RiAHNVEfCZGI2eLVhxng" name="updateCustomer" method="_Y5lwo3NVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_Y4RiAXNVEfCZGI2eLVhxng" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_Y4RiAnNVEfCZGI2eLVhxng" name="customerEO" type="_Yp-AQHNVEfCZGI2eLVhxng"/>
+              <ownedParameter xmi:id="_Y4_TtXNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_Y4UlUHNVEfCZGI2eLVhxng" name="updateHospital" method="_Y5lwp3NVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_Y4UlUXNVEfCZGI2eLVhxng" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_Y4UlUnNVEfCZGI2eLVhxng" name="hospitalEO" type="_YqBqoHNVEfCZGI2eLVhxng"/>
+              <ownedParameter xmi:id="_Y4_TtnNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_Y4XooHNVEfCZGI2eLVhxng" name="patientLogin" method="_Y5m-wHNVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_Y4XooXNVEfCZGI2eLVhxng" name="loginRequest" type="_Yqb6UHNVEfCZGI2eLVhxng"/>
+              <ownedParameter xmi:id="_Y4_6wnNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_Y4_6w3NVEfCZGI2eLVhxng" name="updateHospitalPassword" method="_Y5m-w3NVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_Y4_6xHNVEfCZGI2eLVhxng" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_Y4_6xXNVEfCZGI2eLVhxng" name="payload" type="_Y39Y8HNVEfCZGI2eLVhxng"/>
+              <ownedParameter xmi:id="_Y5Ah0XNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_Y5Bv8HNVEfCZGI2eLVhxng" name="updateHospitalProfilePic" method="_Y5m-x3NVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_Y5Bv8XNVEfCZGI2eLVhxng" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_Y5Bv8nNVEfCZGI2eLVhxng" name="payload" type="_Y39Y8HNVEfCZGI2eLVhxng"/>
+              <ownedParameter xmi:id="_Y5CXAHNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_Y5C-FXNVEfCZGI2eLVhxng" name="checkEmail" method="_Y5m-y3NVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_Y5C-FnNVEfCZGI2eLVhxng" name="payload" type="_Y39Y8HNVEfCZGI2eLVhxng"/>
+              <ownedParameter xmi:id="_Y5DlIXNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_Y5FaUHNVEfCZGI2eLVhxng" name="verifyPhone" method="_Y5m-znNVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_Y5FaUXNVEfCZGI2eLVhxng" name="payload" type="_Y39Y8HNVEfCZGI2eLVhxng"/>
+              <ownedParameter xmi:id="_Y5GBYXNVEfCZGI2eLVhxng" type="_Y4I_IXNVEfCZGI2eLVhxng" direction="return"/>
+            </ownedOperation>
+            <nestedClassifier xmi:type="uml:Class" xmi:id="_Yqb6UHNVEfCZGI2eLVhxng" name="CustomerLoginRequest">
+              <eAnnotations xmi:id="_Yqb6UXNVEfCZGI2eLVhxng" source="http://www.eclipse.org/uml2/2.0.0/UML">
+                <details xmi:id="_Yqb6UnNVEfCZGI2eLVhxng" key="static"/>
+              </eAnnotations>
+              <ownedAttribute xmi:id="_Y5fC9XNVEfCZGI2eLVhxng" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedAttribute>
+              <ownedAttribute xmi:id="_Y5fqAHNVEfCZGI2eLVhxng" name="name">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedAttribute>
+            </nestedClassifier>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_Y54EhHNVEfCZGI2eLVhxng" name="" memberEnd="_Y54EhXNVEfCZGI2eLVhxng _Y5eb5XNVEfCZGI2eLVhxng">
+            <ownedEnd xmi:id="_Y54EhXNVEfCZGI2eLVhxng" name="" type="_YqI_Y3NVEfCZGI2eLVhxng" association="_Y54EhHNVEfCZGI2eLVhxng"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_Y54rkXNVEfCZGI2eLVhxng" name="" memberEnd="_Y54rknNVEfCZGI2eLVhxng _Y5fC8nNVEfCZGI2eLVhxng">
+            <ownedEnd xmi:id="_Y54rknNVEfCZGI2eLVhxng" name="" type="_YqI_Y3NVEfCZGI2eLVhxng" association="_Y54rkXNVEfCZGI2eLVhxng"/>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_YpWVMHNVEfCZGI2eLVhxng" name="config">
+          <packagedElement xmi:type="uml:Class" xmi:id="_YrGBoHNVEfCZGI2eLVhxng" name="MongoConfig">
+            <ownedAttribute xmi:id="_Y5g4I3NVEfCZGI2eLVhxng" name="mappingMongoConverter" visibility="private" type="_Y407oXNVEfCZGI2eLVhxng" association="_Y55SpHNVEfCZGI2eLVhxng"/>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5pbAHNVEfCZGI2eLVhxng" name="setUp" specification="_YrHPwHNVEfCZGI2eLVhxng">
+              <language>java</language>
+              <body>mappingMongoConverter.setTypeMapper(new DefaultMongoTypeMapper(null));&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedOperation xmi:id="_YrHPwHNVEfCZGI2eLVhxng" name="setUp" method="_Y5pbAHNVEfCZGI2eLVhxng"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_Y55SpHNVEfCZGI2eLVhxng" name="" memberEnd="_Y55SpXNVEfCZGI2eLVhxng _Y5g4I3NVEfCZGI2eLVhxng">
+            <ownedEnd xmi:id="_Y55SpXNVEfCZGI2eLVhxng" name="" type="_YrGBoHNVEfCZGI2eLVhxng" association="_Y55SpHNVEfCZGI2eLVhxng"/>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_Ypb0wHNVEfCZGI2eLVhxng" name="tests">
+          <packagedElement xmi:type="uml:Class" xmi:id="_YrJE8HNVEfCZGI2eLVhxng" name="InsurerManageUsersControllerTest">
+            <eAnnotations xmi:id="_YrJsAHNVEfCZGI2eLVhxng" source="http://ns.yatta.de/umllab">
+              <contents xmi:type="ecore:EAnnotation" xmi:id="_YrJsAXNVEfCZGI2eLVhxng" source="codegen">
+                <details xmi:id="_YrJsAnNVEfCZGI2eLVhxng" key="codegenDirectory" value="/InusrerManageUsersMicroservice/src/test/java"/>
+              </contents>
+            </eAnnotations>
+            <ownedAttribute xmi:id="_Y5hfMnNVEfCZGI2eLVhxng" name="webTestClient" visibility="private" type="_Y43X43NVEfCZGI2eLVhxng" association="_Y555sXNVEfCZGI2eLVhxng"/>
+            <ownedAttribute xmi:id="_Y5hfNXNVEfCZGI2eLVhxng" name="hospitalServices" visibility="private" type="_YqrK4HNVEfCZGI2eLVhxng" association="_Y555tHNVEfCZGI2eLVhxng"/>
+            <ownedAttribute xmi:id="_Y5iGQHNVEfCZGI2eLVhxng" name="customerServicesImplRef" visibility="private" type="_YqztwHNVEfCZGI2eLVhxng" association="_Y555t3NVEfCZGI2eLVhxng"/>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5pbAXNVEfCZGI2eLVhxng" name="createNewSampleCustomer" specification="_YrK6IHNVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_Y5pbAnNVEfCZGI2eLVhxng" type="_Yp-AQHNVEfCZGI2eLVhxng" direction="return"/>
+              <language>java</language>
+              <body>CustomerEO customer = new CustomerEO();&#xD;
+     // New ObjectId&#xD;
+     customer.set_id(new ObjectId(&quot;68a1bb889eabe275b5930001&quot;));&#xD;
+     customer.setName(&quot;Arjun&quot;);&#xD;
+     customer.setEmail(&quot;arjun@example.com&quot;);&#xD;
+     customer.setPassword(&quot;Arjun@987654&quot;);&#xD;
+     customer.setAadharCardNumber(&quot;123456789012&quot;);&#xD;
+     customer.setDate_of_birth(&quot;1990-05-21&quot;);&#xD;
+     customer.setGender(&quot;Male&quot;);&#xD;
+     customer.setBlood_group(&quot;A+&quot;);&#xD;
+     customer.setMobile_number(&quot;9876543210&quot;);&#xD;
+     // Add other necessary fields as needed&#xD;
+     return customer;&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5pbA3NVEfCZGI2eLVhxng" name="createNewSampleHospital" specification="_YrLhMHNVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_Y5pbBHNVEfCZGI2eLVhxng" type="_YqBqoHNVEfCZGI2eLVhxng" direction="return"/>
+              <language>java</language>
+              <body>HospitalEO hospital = new HospitalEO();&#xD;
+     hospital.set_id(new ObjectId(&quot;68a1ab559d8030cb9b3b8901&quot;));&#xD;
+     hospital.setName(&quot;Green Valley Hospital&quot;);&#xD;
+     hospital.setEmail(&quot;contact@greenvalley.htl&quot;);&#xD;
+     hospital.setPassword(&quot;Green@123456&quot;);&#xD;
+     // Additional fields like address or contact_info can be set if you have them&#xD;
+     return hospital;&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5pbBXNVEfCZGI2eLVhxng" name="testGetCustomerById_Success" specification="_YrLhMnNVEfCZGI2eLVhxng">
+              <language>java</language>
+              <body>ObjectId id = new ObjectId(&quot;68a1bb889eabe275b5930001&quot;);&#xD;
+     CustomerEO customer = createNewSampleCustomer();&#xD;
+&#xD;
+     when(customerServicesImplRef.getCustomerById(id)).thenReturn(Mono.just(customer));&#xD;
+&#xD;
+     webTestClient.get()&#xD;
+         .uri(&quot;/api/insurer/manage/customer/{id}&quot;, id.toHexString())&#xD;
+         .exchange()&#xD;
+         .expectStatus().isOk()&#xD;
+         .expectBody()&#xD;
+         .jsonPath(&quot;$.name&quot;).isEqualTo(&quot;Arjun&quot;)&#xD;
+         .jsonPath(&quot;$.email&quot;).isEqualTo(&quot;arjun@example.com&quot;);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5pbBnNVEfCZGI2eLVhxng" name="testGetCustomerByAadharNumber_Success" specification="_YrMIQnNVEfCZGI2eLVhxng">
+              <language>java</language>
+              <body>String aadhar = &quot;123456789012&quot;;&#xD;
+     CustomerEO customer = createNewSampleCustomer();&#xD;
+&#xD;
+     when(customerServicesImplRef.getCustomerByAadharNumber(aadhar)).thenReturn(Mono.just(customer));&#xD;
+&#xD;
+     webTestClient.get()&#xD;
+         .uri(uriBuilder -> uriBuilder&#xD;
+             .path(&quot;/api/insurer/manage/customer&quot;)&#xD;
+             .queryParam(&quot;AadharNumber&quot;, aadhar)&#xD;
+             .build())&#xD;
+         .exchange()&#xD;
+         .expectStatus().isOk()&#xD;
+         .expectBody()&#xD;
+         .jsonPath(&quot;$.aadharCardNumber&quot;).isEqualTo(aadhar);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5pbB3NVEfCZGI2eLVhxng" name="testGetCustomerByAadharNumber_NotFound" specification="_YrMvUnNVEfCZGI2eLVhxng">
+              <language>java</language>
+              <body>when(customerServicesImplRef.getCustomerByAadharNumber(anyString())).thenReturn(Mono.empty());&#xD;
+&#xD;
+     webTestClient.get()&#xD;
+         .uri(uriBuilder -> uriBuilder&#xD;
+             .path(&quot;/api/insurer/manage/customer&quot;)&#xD;
+             .queryParam(&quot;AadharNumber&quot;, &quot;nonexistent&quot;)&#xD;
+             .build())&#xD;
+         .exchange()&#xD;
+         .expectStatus().isNotFound();&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5pbCHNVEfCZGI2eLVhxng" name="testAddNewCustomer_Success" specification="_YrNWYXNVEfCZGI2eLVhxng">
+              <language>java</language>
+              <body>CustomerEO customer = createNewSampleCustomer();&#xD;
+&#xD;
+     when(customerServicesImplRef.addNewCustomer(any(CustomerEO.class))).thenReturn(Mono.just(customer));&#xD;
+&#xD;
+     webTestClient.post()&#xD;
+         .uri(&quot;/api/insurer/manage/customers&quot;)&#xD;
+         .contentType(MediaType.APPLICATION_JSON)&#xD;
+         .bodyValue(customer)&#xD;
+         .exchange()&#xD;
+         .expectStatus().isOk()&#xD;
+         .expectBody()&#xD;
+         .jsonPath(&quot;$.name&quot;).isEqualTo(&quot;Arjun&quot;);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5pbCXNVEfCZGI2eLVhxng" name="testDeleteCustomer_Success" specification="_YrN9cnNVEfCZGI2eLVhxng">
+              <language>java</language>
+              <body>ObjectId id = new ObjectId(&quot;68a1bb889eabe275b5930001&quot;);&#xD;
+     CustomerEO customer = createNewSampleCustomer();&#xD;
+&#xD;
+     when(customerServicesImplRef.deleteCustomer(id)).thenReturn(Mono.just(customer));&#xD;
+&#xD;
+     webTestClient.delete()&#xD;
+         .uri(&quot;/api/insurer/manage/customer/{id}&quot;, id.toHexString())&#xD;
+         .exchange()&#xD;
+         .expectStatus().isOk();&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5pbCnNVEfCZGI2eLVhxng" name="testPatientLogin_Success" specification="_YrOkgnNVEfCZGI2eLVhxng">
+              <language>java</language>
+              <body>ObjectId id = new ObjectId(&quot;68a1bb889eabe275b5930001&quot;);&#xD;
+     CustomerEO customer = createNewSampleCustomer();&#xD;
+&#xD;
+     when(customerServicesImplRef.getCustomerById(id)).thenReturn(Mono.just(customer));&#xD;
+&#xD;
+     webTestClient.post()&#xD;
+         .uri(&quot;/api/insurer/manage/patient/login&quot;)&#xD;
+         .contentType(MediaType.APPLICATION_JSON)&#xD;
+         .bodyValue(Map.of(&quot;id&quot;, id.toHexString(), &quot;name&quot;, &quot;Arjun&quot;))&#xD;
+         .exchange()&#xD;
+         .expectStatus().isOk()&#xD;
+         .expectBody()&#xD;
+         .jsonPath(&quot;$.name&quot;).isEqualTo(&quot;Arjun&quot;);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5pbC3NVEfCZGI2eLVhxng" name="testPatientLogin_Unauthorized" specification="_YrPLknNVEfCZGI2eLVhxng">
+              <language>java</language>
+              <body>ObjectId id = new ObjectId(&quot;68a1bb889eabe275b5930001&quot;);&#xD;
+     CustomerEO customer = createNewSampleCustomer();&#xD;
+&#xD;
+     when(customerServicesImplRef.getCustomerById(id)).thenReturn(Mono.just(customer));&#xD;
+&#xD;
+     webTestClient.post()&#xD;
+         .uri(&quot;/api/insurer/manage/patient/login&quot;)&#xD;
+         .contentType(MediaType.APPLICATION_JSON)&#xD;
+         .bodyValue(Map.of(&quot;id&quot;, id.toHexString(), &quot;name&quot;, &quot;WrongName&quot;))&#xD;
+         .exchange()&#xD;
+         .expectStatus().isUnauthorized();&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5pbDHNVEfCZGI2eLVhxng" name="testGetHospitalById_Success" specification="_YrPyonNVEfCZGI2eLVhxng">
+              <language>java</language>
+              <body>ObjectId id = new ObjectId(&quot;68a1ab559d8030cb9b3b8901&quot;);&#xD;
+     HospitalEO hospital = createNewSampleHospital();&#xD;
+&#xD;
+     when(hospitalServices.getHospitalById(id)).thenReturn(Mono.just(hospital));&#xD;
+&#xD;
+     webTestClient.get()&#xD;
+         .uri(uriBuilder -> uriBuilder.path(&quot;/api/insurer/manage/hospital&quot;)&#xD;
+             .queryParam(&quot;id&quot;, id.toHexString())&#xD;
+             .build())&#xD;
+         .exchange()&#xD;
+         .expectStatus().isOk()&#xD;
+         .expectBody()&#xD;
+         .jsonPath(&quot;$.name&quot;).isEqualTo(&quot;Green Valley Hospital&quot;)&#xD;
+         .jsonPath(&quot;$.email&quot;).isEqualTo(&quot;contact@greenvalley.htl&quot;);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5pbDXNVEfCZGI2eLVhxng" name="testGetHospitalById_NotFound" specification="_YrQZsHNVEfCZGI2eLVhxng">
+              <language>java</language>
+              <body>ObjectId id = new ObjectId(&quot;1c2c3d4e5f67890123456789&quot;);&#xD;
+&#xD;
+     when(hospitalServices.getHospitalById(id)).thenReturn(Mono.empty());&#xD;
+&#xD;
+     webTestClient.get()&#xD;
+         .uri(uriBuilder -> uriBuilder.path(&quot;/api/insurer/manage/hospital&quot;)&#xD;
+             .queryParam(&quot;id&quot;, id.toHexString())&#xD;
+             .build())&#xD;
+         .exchange()&#xD;
+         .expectStatus().isNotFound();&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5qCEHNVEfCZGI2eLVhxng" name="testAddNewHospital_Success" specification="_YrQZs3NVEfCZGI2eLVhxng">
+              <language>java</language>
+              <body>HospitalEO hospital = createNewSampleHospital();&#xD;
+&#xD;
+     when(hospitalServices.addNewHospital(any(HospitalEO.class))).thenReturn(Mono.just(hospital));&#xD;
+&#xD;
+     webTestClient.post()&#xD;
+         .uri(&quot;/api/insurer/manage/hospital&quot;)&#xD;
+         .contentType(MediaType.APPLICATION_JSON)&#xD;
+         .bodyValue(hospital)&#xD;
+         .exchange()&#xD;
+         .expectStatus().isOk()&#xD;
+         .expectBody()&#xD;
+         .jsonPath(&quot;$.name&quot;).isEqualTo(&quot;Green Valley Hospital&quot;);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5qCEXNVEfCZGI2eLVhxng" name="testDeleteHospital_Success" specification="_YrRAwnNVEfCZGI2eLVhxng">
+              <language>java</language>
+              <body>ObjectId id = new ObjectId(&quot;68a1ab559d8030cb9b3b8901&quot;);&#xD;
+     HospitalEO hospital = createNewSampleHospital();&#xD;
+&#xD;
+     when(hospitalServices.deletehospital(id)).thenReturn(Mono.just(hospital));&#xD;
+&#xD;
+     webTestClient.delete()&#xD;
+         .uri(&quot;/api/insurer/manage/hospital/{id}&quot;, id.toHexString())&#xD;
+         .exchange()&#xD;
+         .expectStatus().isOk();&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5qCEnNVEfCZGI2eLVhxng" name="testUpdateHospitalPassword_Success" specification="_YrRn0nNVEfCZGI2eLVhxng">
+              <language>java</language>
+              <body>ObjectId id = new ObjectId(&quot;68a1ab559d8030cb9b3b8901&quot;);&#xD;
+&#xD;
+     when(hospitalServices.updatePasswordById(id, &quot;newPassword&quot;)).thenReturn(Mono.just(true));&#xD;
+&#xD;
+     webTestClient.put()&#xD;
+         .uri(&quot;/api/insurer/manage/hospital/updatePassword/{id}&quot;, id.toHexString())&#xD;
+         .contentType(MediaType.APPLICATION_JSON)&#xD;
+         .bodyValue(Map.of(&quot;password&quot;, &quot;newPassword&quot;))&#xD;
+         .exchange()&#xD;
+         .expectStatus().isOk()&#xD;
+         .expectBody(String.class)&#xD;
+         .isEqualTo(&quot;Password updated successfully&quot;);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5qCE3NVEfCZGI2eLVhxng" name="testUpdateHospitalPassword_InvalidPassword" specification="_YrSO4nNVEfCZGI2eLVhxng">
+              <language>java</language>
+              <body>webTestClient.put()&#xD;
+         .uri(&quot;/api/insurer/manage/hospital/updatePassword/{id}&quot;, &quot;someid&quot;)&#xD;
+         .contentType(MediaType.APPLICATION_JSON)&#xD;
+         .bodyValue(Map.of()) // No password key&#xD;
+         .exchange()&#xD;
+         .expectStatus().isBadRequest()&#xD;
+         .expectBody(String.class)&#xD;
+         .isEqualTo(&quot;Password must not be empty&quot;);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5qCFHNVEfCZGI2eLVhxng" name="testUpdateHospitalProfilePic_Success" specification="_YrS18nNVEfCZGI2eLVhxng">
+              <language>java</language>
+              <body>ObjectId id = new ObjectId(&quot;68a1ab559d8030cb9b3b8901&quot;);&#xD;
+     HospitalEO updatedHospital = createNewSampleHospital();&#xD;
+     updatedHospital.setProfilepic(&quot;newPicBase64EncodedString&quot;);&#xD;
+&#xD;
+     when(hospitalServices.updateProfilePic(id, &quot;newPicBase64EncodedString&quot;)).thenReturn(Mono.just(updatedHospital));&#xD;
+&#xD;
+     webTestClient.put()&#xD;
+         .uri(&quot;/api/insurer/manage/hospital/updateProfilePic/{id}&quot;, id.toHexString())&#xD;
+         .contentType(MediaType.APPLICATION_JSON)&#xD;
+         .bodyValue(Map.of(&quot;profilepic&quot;, &quot;newPicBase64EncodedString&quot;))&#xD;
+         .exchange()&#xD;
+         .expectStatus().isOk()&#xD;
+         .expectBody()&#xD;
+         .jsonPath(&quot;$.profilepic&quot;).isEqualTo(&quot;newPicBase64EncodedString&quot;);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5qCFXNVEfCZGI2eLVhxng" name="testUpdateHospitalProfilePic_MissingProfilePic" specification="_YrTdAHNVEfCZGI2eLVhxng">
+              <language>java</language>
+              <body>webTestClient.put()&#xD;
+         .uri(&quot;/api/insurer/manage/hospital/updateProfilePic/{id}&quot;, &quot;someid&quot;)&#xD;
+         .contentType(MediaType.APPLICATION_JSON)&#xD;
+         .bodyValue(Map.of()) // no profilepic key&#xD;
+         .exchange()&#xD;
+         .expectStatus().isBadRequest()&#xD;
+         .expectBody(String.class)&#xD;
+         .isEqualTo(&quot;Profile picture is required&quot;);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5qCFnNVEfCZGI2eLVhxng" name="testCheckEmail_Success" specification="_YrUEEHNVEfCZGI2eLVhxng">
+              <language>java</language>
+              <body>HospitalEO hospital = createNewSampleHospital();&#xD;
+&#xD;
+     when(hospitalServices.findByEmail(&quot;contact@greenvalley.htl&quot;)).thenReturn(Mono.just(hospital));&#xD;
+&#xD;
+     webTestClient.post()&#xD;
+         .uri(&quot;/api/insurer/manage/check-email&quot;)&#xD;
+         .contentType(MediaType.APPLICATION_JSON)&#xD;
+         .bodyValue(Map.of(&quot;email&quot;, &quot;contact@greenvalley.htl&quot;))&#xD;
+         .exchange()&#xD;
+         .expectStatus().isOk()&#xD;
+         .expectBody()&#xD;
+         .jsonPath(&quot;$.userId&quot;).isEqualTo(hospital.get_id_asString());&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5qCF3NVEfCZGI2eLVhxng" name="testCheckEmail_BadRequest" specification="_YrUEE3NVEfCZGI2eLVhxng">
+              <language>java</language>
+              <body>webTestClient.post()&#xD;
+         .uri(&quot;/api/insurer/manage/check-email&quot;)&#xD;
+         .contentType(MediaType.APPLICATION_JSON)&#xD;
+         .bodyValue(Map.of(&quot;email&quot;, &quot;&quot;))&#xD;
+         .exchange()&#xD;
+         .expectStatus().isBadRequest()&#xD;
+         .expectBody()&#xD;
+         .jsonPath(&quot;$.error&quot;).isEqualTo(&quot;Email is required&quot;);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5qCGHNVEfCZGI2eLVhxng" name="testCheckEmail_NotFound" specification="_YrUEFnNVEfCZGI2eLVhxng">
+              <language>java</language>
+              <body>when(hospitalServices.findByEmail(&quot;notfound@example.com&quot;)).thenReturn(Mono.empty());&#xD;
+&#xD;
+     webTestClient.post()&#xD;
+         .uri(&quot;/api/insurer/manage/check-email&quot;)&#xD;
+         .contentType(MediaType.APPLICATION_JSON)&#xD;
+         .bodyValue(Map.of(&quot;email&quot;, &quot;notfound@example.com&quot;))&#xD;
+         .exchange()&#xD;
+         .expectStatus().isNotFound()&#xD;
+         .expectBody()&#xD;
+         .jsonPath(&quot;$.error&quot;).isEqualTo(&quot;Email not found&quot;);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5qCGXNVEfCZGI2eLVhxng" name="testVerifyPhone_Success" specification="_YrUrInNVEfCZGI2eLVhxng">
+              <language>java</language>
+              <body>ObjectId id = new ObjectId(&quot;68a1ab559d8030cb9b3b8901&quot;);&#xD;
+     HospitalEO hospital = createNewSampleHospital();&#xD;
+&#xD;
+     // Mock hospital's contact_info.phone value&#xD;
+     var contactInfo = new training.iqgateway.entities.ContactInfoEO();&#xD;
+     contactInfo.setPhone(&quot;9123456789&quot;);&#xD;
+     hospital.setContact_info(contactInfo);&#xD;
+&#xD;
+     when(hospitalServices.getHospitalById(id)).thenReturn(Mono.just(hospital));&#xD;
+&#xD;
+     webTestClient.post()&#xD;
+         .uri(&quot;/api/insurer/manage/verify-phone&quot;)&#xD;
+         .contentType(MediaType.APPLICATION_JSON)&#xD;
+         .bodyValue(Map.of(&quot;userId&quot;, id.toHexString(), &quot;phone&quot;, &quot;9123456789&quot;))&#xD;
+         .exchange()&#xD;
+         .expectStatus().isOk()&#xD;
+         .expectBody()&#xD;
+         .jsonPath(&quot;$.message&quot;).isEqualTo(&quot;Phone number matches&quot;);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5qCGnNVEfCZGI2eLVhxng" name="testVerifyPhone_PhoneMismatch" specification="_YrUrJXNVEfCZGI2eLVhxng">
+              <language>java</language>
+              <body>ObjectId id = new ObjectId(&quot;68a1ab559d8030cb9b3b8901&quot;);&#xD;
+     HospitalEO hospital = createNewSampleHospital();&#xD;
+&#xD;
+     var contactInfo = new training.iqgateway.entities.ContactInfoEO();&#xD;
+     contactInfo.setPhone(&quot;9123456789&quot;);&#xD;
+     hospital.setContact_info(contactInfo);&#xD;
+&#xD;
+     when(hospitalServices.getHospitalById(id)).thenReturn(Mono.just(hospital));&#xD;
+&#xD;
+     webTestClient.post()&#xD;
+         .uri(&quot;/api/insurer/manage/verify-phone&quot;)&#xD;
+         .contentType(MediaType.APPLICATION_JSON)&#xD;
+         .bodyValue(Map.of(&quot;userId&quot;, id.toHexString(), &quot;phone&quot;, &quot;0000000000&quot;))&#xD;
+         .exchange()&#xD;
+         .expectStatus().isBadRequest()&#xD;
+         .expectBody()&#xD;
+         .jsonPath(&quot;$.error&quot;).isEqualTo(&quot;Phone number does not match&quot;);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5qCG3NVEfCZGI2eLVhxng" name="testVerifyPhone_BadRequest_MissingParams" specification="_YrVSMnNVEfCZGI2eLVhxng">
+              <language>java</language>
+              <body>webTestClient.post()&#xD;
+         .uri(&quot;/api/insurer/manage/verify-phone&quot;)&#xD;
+         .contentType(MediaType.APPLICATION_JSON)&#xD;
+         .bodyValue(Map.of()) // Missing userId and phone&#xD;
+         .exchange()&#xD;
+         .expectStatus().isBadRequest()&#xD;
+         .expectBody()&#xD;
+         .jsonPath(&quot;$.error&quot;).isEqualTo(&quot;UserId and phone are required&quot;);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5qCHHNVEfCZGI2eLVhxng" name="testVerifyPhone_InvalidUserIdFormat" specification="_YrVSNXNVEfCZGI2eLVhxng">
+              <language>java</language>
+              <body>webTestClient.post()&#xD;
+         .uri(&quot;/api/insurer/manage/verify-phone&quot;)&#xD;
+         .contentType(MediaType.APPLICATION_JSON)&#xD;
+         .bodyValue(Map.of(&quot;userId&quot;, &quot;invalidObjectId&quot;, &quot;phone&quot;, &quot;1234567890&quot;))&#xD;
+         .exchange()&#xD;
+         .expectStatus().isBadRequest()&#xD;
+         .expectBody()&#xD;
+         .jsonPath(&quot;$.error&quot;).isEqualTo(&quot;Invalid userId format&quot;);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5qpIHNVEfCZGI2eLVhxng" name="testVerifyPhone_HospitalNotFound" specification="_YrV5QHNVEfCZGI2eLVhxng">
+              <language>java</language>
+              <body>ObjectId id = new ObjectId(&quot;68a1ab559d8030cb9b3b8901&quot;);&#xD;
+&#xD;
+     when(hospitalServices.getHospitalById(id)).thenReturn(Mono.empty());&#xD;
+&#xD;
+     webTestClient.post()&#xD;
+         .uri(&quot;/api/insurer/manage/verify-phone&quot;)&#xD;
+         .contentType(MediaType.APPLICATION_JSON)&#xD;
+         .bodyValue(Map.of(&quot;userId&quot;, id.toHexString(), &quot;phone&quot;, &quot;1234567890&quot;))&#xD;
+         .exchange()&#xD;
+         .expectStatus().isNotFound()&#xD;
+         .expectBody()&#xD;
+         .jsonPath(&quot;$.error&quot;).isEqualTo(&quot;Hospital not found&quot;);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedOperation xmi:id="_YrK6IHNVEfCZGI2eLVhxng" name="createNewSampleCustomer" visibility="private" method="_Y5pbAXNVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_Y43-8XNVEfCZGI2eLVhxng" type="_Yp-AQHNVEfCZGI2eLVhxng" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_YrLhMHNVEfCZGI2eLVhxng" name="createNewSampleHospital" visibility="private" method="_Y5pbA3NVEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_Y43-8nNVEfCZGI2eLVhxng" type="_YqBqoHNVEfCZGI2eLVhxng" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_YrLhMnNVEfCZGI2eLVhxng" name="testGetCustomerById_Success" method="_Y5pbBXNVEfCZGI2eLVhxng"/>
+            <ownedOperation xmi:id="_YrMIQnNVEfCZGI2eLVhxng" name="testGetCustomerByAadharNumber_Success" method="_Y5pbBnNVEfCZGI2eLVhxng"/>
+            <ownedOperation xmi:id="_YrMvUnNVEfCZGI2eLVhxng" name="testGetCustomerByAadharNumber_NotFound" method="_Y5pbB3NVEfCZGI2eLVhxng"/>
+            <ownedOperation xmi:id="_YrNWYXNVEfCZGI2eLVhxng" name="testAddNewCustomer_Success" method="_Y5pbCHNVEfCZGI2eLVhxng"/>
+            <ownedOperation xmi:id="_YrN9cnNVEfCZGI2eLVhxng" name="testDeleteCustomer_Success" method="_Y5pbCXNVEfCZGI2eLVhxng"/>
+            <ownedOperation xmi:id="_YrOkgnNVEfCZGI2eLVhxng" name="testPatientLogin_Success" method="_Y5pbCnNVEfCZGI2eLVhxng"/>
+            <ownedOperation xmi:id="_YrPLknNVEfCZGI2eLVhxng" name="testPatientLogin_Unauthorized" method="_Y5pbC3NVEfCZGI2eLVhxng"/>
+            <ownedOperation xmi:id="_YrPyonNVEfCZGI2eLVhxng" name="testGetHospitalById_Success" method="_Y5pbDHNVEfCZGI2eLVhxng"/>
+            <ownedOperation xmi:id="_YrQZsHNVEfCZGI2eLVhxng" name="testGetHospitalById_NotFound" method="_Y5pbDXNVEfCZGI2eLVhxng"/>
+            <ownedOperation xmi:id="_YrQZs3NVEfCZGI2eLVhxng" name="testAddNewHospital_Success" method="_Y5qCEHNVEfCZGI2eLVhxng"/>
+            <ownedOperation xmi:id="_YrRAwnNVEfCZGI2eLVhxng" name="testDeleteHospital_Success" method="_Y5qCEXNVEfCZGI2eLVhxng"/>
+            <ownedOperation xmi:id="_YrRn0nNVEfCZGI2eLVhxng" name="testUpdateHospitalPassword_Success" method="_Y5qCEnNVEfCZGI2eLVhxng"/>
+            <ownedOperation xmi:id="_YrSO4nNVEfCZGI2eLVhxng" name="testUpdateHospitalPassword_InvalidPassword" method="_Y5qCE3NVEfCZGI2eLVhxng"/>
+            <ownedOperation xmi:id="_YrS18nNVEfCZGI2eLVhxng" name="testUpdateHospitalProfilePic_Success" method="_Y5qCFHNVEfCZGI2eLVhxng"/>
+            <ownedOperation xmi:id="_YrTdAHNVEfCZGI2eLVhxng" name="testUpdateHospitalProfilePic_MissingProfilePic" method="_Y5qCFXNVEfCZGI2eLVhxng"/>
+            <ownedOperation xmi:id="_YrUEEHNVEfCZGI2eLVhxng" name="testCheckEmail_Success" method="_Y5qCFnNVEfCZGI2eLVhxng"/>
+            <ownedOperation xmi:id="_YrUEE3NVEfCZGI2eLVhxng" name="testCheckEmail_BadRequest" method="_Y5qCF3NVEfCZGI2eLVhxng"/>
+            <ownedOperation xmi:id="_YrUEFnNVEfCZGI2eLVhxng" name="testCheckEmail_NotFound" method="_Y5qCGHNVEfCZGI2eLVhxng"/>
+            <ownedOperation xmi:id="_YrUrInNVEfCZGI2eLVhxng" name="testVerifyPhone_Success" method="_Y5qCGXNVEfCZGI2eLVhxng"/>
+            <ownedOperation xmi:id="_YrUrJXNVEfCZGI2eLVhxng" name="testVerifyPhone_PhoneMismatch" method="_Y5qCGnNVEfCZGI2eLVhxng"/>
+            <ownedOperation xmi:id="_YrVSMnNVEfCZGI2eLVhxng" name="testVerifyPhone_BadRequest_MissingParams" method="_Y5qCG3NVEfCZGI2eLVhxng"/>
+            <ownedOperation xmi:id="_YrVSNXNVEfCZGI2eLVhxng" name="testVerifyPhone_InvalidUserIdFormat" method="_Y5qCHHNVEfCZGI2eLVhxng"/>
+            <ownedOperation xmi:id="_YrV5QHNVEfCZGI2eLVhxng" name="testVerifyPhone_HospitalNotFound" method="_Y5qpIHNVEfCZGI2eLVhxng"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_Y555sXNVEfCZGI2eLVhxng" name="" memberEnd="_Y555snNVEfCZGI2eLVhxng _Y5hfMnNVEfCZGI2eLVhxng">
+            <ownedEnd xmi:id="_Y555snNVEfCZGI2eLVhxng" name="" type="_YrJE8HNVEfCZGI2eLVhxng" association="_Y555sXNVEfCZGI2eLVhxng"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_Y555tHNVEfCZGI2eLVhxng" name="" memberEnd="_Y555tXNVEfCZGI2eLVhxng _Y5hfNXNVEfCZGI2eLVhxng">
+            <ownedEnd xmi:id="_Y555tXNVEfCZGI2eLVhxng" name="" type="_YrJE8HNVEfCZGI2eLVhxng" association="_Y555tHNVEfCZGI2eLVhxng"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_Y555t3NVEfCZGI2eLVhxng" name="" memberEnd="_Y56gwHNVEfCZGI2eLVhxng _Y5iGQHNVEfCZGI2eLVhxng">
+            <ownedEnd xmi:id="_Y56gwHNVEfCZGI2eLVhxng" name="" type="_YrJE8HNVEfCZGI2eLVhxng" association="_Y555t3NVEfCZGI2eLVhxng"/>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="_Yp0PQHNVEfCZGI2eLVhxng" name="InusrermanageusersApplication">
+          <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Y5jUYHNVEfCZGI2eLVhxng" name="main" specification="_Yp1dYHNVEfCZGI2eLVhxng">
+            <ownedParameter xmi:id="_Y5jUYXNVEfCZGI2eLVhxng" name="args">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_Y5jUYnNVEfCZGI2eLVhxng" value="*"/>
+            </ownedParameter>
+            <language>java</language>
+            <body>SpringApplication.run(InusrermanageusersApplication.class, args);
+	</body>
+          </ownedBehavior>
+          <ownedOperation xmi:id="_Yp1dYHNVEfCZGI2eLVhxng" name="main" isStatic="true" method="_Y5jUYHNVEfCZGI2eLVhxng">
+            <ownedParameter xmi:id="_Yp1dYXNVEfCZGI2eLVhxng" name="args">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_Yp2EcXNVEfCZGI2eLVhxng" value="*"/>
+            </ownedParameter>
+          </ownedOperation>
+        </packagedElement>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_YoNswHNVEfCZGI2eLVhxng" name="org">
+      <packagedElement xmi:type="uml:Package" xmi:id="_YoNswXNVEfCZGI2eLVhxng" name="springframework">
+        <packagedElement xmi:type="uml:Package" xmi:id="_YoNswnNVEfCZGI2eLVhxng" name="boot">
+          <packagedElement xmi:type="uml:Package" xmi:id="_YoOT0HNVEfCZGI2eLVhxng" name="autoconfigure">
+            <packagedElement xmi:type="uml:Package" xmi:id="_YoOT0XNVEfCZGI2eLVhxng" name="jdbc">
+              <packagedElement xmi:type="uml:Class" xmi:id="_Y3oo0XNVEfCZGI2eLVhxng" name="DataSourceAutoConfiguration"/>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Interface" xmi:id="_Y3oBwHNVEfCZGI2eLVhxng" name="SpringBootApplication"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Package" xmi:id="_YoRXI3NVEfCZGI2eLVhxng" name="test">
+            <packagedElement xmi:type="uml:Package" xmi:id="_YoRXJHNVEfCZGI2eLVhxng" name="context">
+              <packagedElement xmi:type="uml:Interface" xmi:id="_Y3qeAXNVEfCZGI2eLVhxng" name="SpringBootTest"/>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Package" xmi:id="_YpXjUHNVEfCZGI2eLVhxng" name="autoconfigure">
+              <packagedElement xmi:type="uml:Package" xmi:id="_YpXjUXNVEfCZGI2eLVhxng" name="web">
+                <packagedElement xmi:type="uml:Package" xmi:id="_YpXjUnNVEfCZGI2eLVhxng" name="reactive">
+                  <packagedElement xmi:type="uml:Interface" xmi:id="_Y42w0XNVEfCZGI2eLVhxng" name="WebFluxTest"/>
+                </packagedElement>
+              </packagedElement>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Package" xmi:id="_YpXjU3NVEfCZGI2eLVhxng" name="mock">
+              <packagedElement xmi:type="uml:Package" xmi:id="_YpXjVHNVEfCZGI2eLVhxng" name="mockito">
+                <packagedElement xmi:type="uml:Interface" xmi:id="_Y42w03NVEfCZGI2eLVhxng" name="MockBean"/>
+              </packagedElement>
+            </packagedElement>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Class" xmi:id="_Y3llgHNVEfCZGI2eLVhxng" name="SpringApplication"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_YoVBgHNVEfCZGI2eLVhxng" name="data">
+          <packagedElement xmi:type="uml:Package" xmi:id="_YoVBgXNVEfCZGI2eLVhxng" name="mongodb">
+            <packagedElement xmi:type="uml:Package" xmi:id="_YoVBgnNVEfCZGI2eLVhxng" name="repository">
+              <packagedElement xmi:type="uml:Interface" xmi:id="_Y3sTMXNVEfCZGI2eLVhxng" name="MongoRepository"/>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Package" xmi:id="_YogAonNVEfCZGI2eLVhxng" name="core">
+              <packagedElement xmi:type="uml:Package" xmi:id="_YognsHNVEfCZGI2eLVhxng" name="mapping">
+                <packagedElement xmi:type="uml:Interface" xmi:id="_Y32EMXNVEfCZGI2eLVhxng" name="Document"/>
+              </packagedElement>
+              <packagedElement xmi:type="uml:Package" xmi:id="_YpJg4HNVEfCZGI2eLVhxng" name="query">
+                <packagedElement xmi:type="uml:Class" xmi:id="_Y4m5MHNVEfCZGI2eLVhxng" name="Criteria"/>
+                <packagedElement xmi:type="uml:Class" xmi:id="_Y4ngQXNVEfCZGI2eLVhxng" name="Query"/>
+                <packagedElement xmi:type="uml:Class" xmi:id="_Y4ouYHNVEfCZGI2eLVhxng" name="Update"/>
+              </packagedElement>
+              <packagedElement xmi:type="uml:Package" xmi:id="_YpVuIHNVEfCZGI2eLVhxng" name="convert">
+                <packagedElement xmi:type="uml:Class" xmi:id="_Y40UkXNVEfCZGI2eLVhxng" name="DefaultMongoTypeMapper"/>
+                <packagedElement xmi:type="uml:Class" xmi:id="_Y407oXNVEfCZGI2eLVhxng" name="MappingMongoConverter"/>
+              </packagedElement>
+              <packagedElement xmi:type="uml:Class" xmi:id="_Y4lrEHNVEfCZGI2eLVhxng" name="ReactiveMongoTemplate"/>
+            </packagedElement>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Package" xmi:id="_YogAoXNVEfCZGI2eLVhxng" name="annotation">
+            <packagedElement xmi:type="uml:Interface" xmi:id="_Y31dIHNVEfCZGI2eLVhxng" name="Id"/>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_YoVBg3NVEfCZGI2eLVhxng" name="stereotype">
+          <packagedElement xmi:type="uml:Interface" xmi:id="_Y3thUHNVEfCZGI2eLVhxng" name="Repository"/>
+          <packagedElement xmi:type="uml:Interface" xmi:id="_Y4p8gHNVEfCZGI2eLVhxng" name="Service"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_Yo3NAHNVEfCZGI2eLVhxng" name="beans">
+          <packagedElement xmi:type="uml:Package" xmi:id="_Yo3NAXNVEfCZGI2eLVhxng" name="factory">
+            <packagedElement xmi:type="uml:Package" xmi:id="_Yo3NAnNVEfCZGI2eLVhxng" name="annotation">
+              <packagedElement xmi:type="uml:Interface" xmi:id="_Y3-nEHNVEfCZGI2eLVhxng" name="Autowired"/>
+            </packagedElement>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_Yo3NA3NVEfCZGI2eLVhxng" name="http">
+          <packagedElement xmi:type="uml:Enumeration" xmi:id="_Y3_OIXNVEfCZGI2eLVhxng" name="HttpStatus"/>
+          <packagedElement xmi:type="uml:Class" xmi:id="_Y4AcQXNVEfCZGI2eLVhxng" name="ResponseEntity"/>
+          <packagedElement xmi:type="uml:Class" xmi:id="_Y43X4XNVEfCZGI2eLVhxng" name="MediaType"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_Yo3NBHNVEfCZGI2eLVhxng" name="web">
+          <packagedElement xmi:type="uml:Package" xmi:id="_Yo3NBXNVEfCZGI2eLVhxng" name="bind">
+            <packagedElement xmi:type="uml:Package" xmi:id="_Yo3NBnNVEfCZGI2eLVhxng" name="annotation">
+              <packagedElement xmi:type="uml:Interface" xmi:id="_Y4BqYXNVEfCZGI2eLVhxng" name="DeleteMapping"/>
+              <packagedElement xmi:type="uml:Interface" xmi:id="_Y4CRcXNVEfCZGI2eLVhxng" name="GetMapping"/>
+              <packagedElement xmi:type="uml:Interface" xmi:id="_Y4C4gXNVEfCZGI2eLVhxng" name="PathVariable"/>
+              <packagedElement xmi:type="uml:Interface" xmi:id="_Y4DfkXNVEfCZGI2eLVhxng" name="PostMapping"/>
+              <packagedElement xmi:type="uml:Interface" xmi:id="_Y4EGoXNVEfCZGI2eLVhxng" name="PutMapping"/>
+              <packagedElement xmi:type="uml:Interface" xmi:id="_Y4FUwHNVEfCZGI2eLVhxng" name="RequestBody"/>
+              <packagedElement xmi:type="uml:Interface" xmi:id="_Y4F70XNVEfCZGI2eLVhxng" name="RequestMapping"/>
+              <packagedElement xmi:type="uml:Interface" xmi:id="_Y4Gi4XNVEfCZGI2eLVhxng" name="RequestParam"/>
+              <packagedElement xmi:type="uml:Interface" xmi:id="_Y4HJ8XNVEfCZGI2eLVhxng" name="RestController"/>
+            </packagedElement>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_YpVHEHNVEfCZGI2eLVhxng" name="context">
+          <packagedElement xmi:type="uml:Package" xmi:id="_YpVHEXNVEfCZGI2eLVhxng" name="annotation">
+            <packagedElement xmi:type="uml:Interface" xmi:id="_Y4zGcHNVEfCZGI2eLVhxng" name="Configuration"/>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_YpXjVXNVEfCZGI2eLVhxng" name="test">
+          <packagedElement xmi:type="uml:Package" xmi:id="_YpXjVnNVEfCZGI2eLVhxng" name="web">
+            <packagedElement xmi:type="uml:Package" xmi:id="_YpXjV3NVEfCZGI2eLVhxng" name="reactive">
+              <packagedElement xmi:type="uml:Package" xmi:id="_YpXjWHNVEfCZGI2eLVhxng" name="server">
+                <packagedElement xmi:type="uml:Interface" xmi:id="_Y43X43NVEfCZGI2eLVhxng" name="WebTestClient"/>
+              </packagedElement>
+            </packagedElement>
+          </packagedElement>
+        </packagedElement>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_YoRXIHNVEfCZGI2eLVhxng" name="junit">
+        <packagedElement xmi:type="uml:Package" xmi:id="_YoRXIXNVEfCZGI2eLVhxng" name="jupiter">
+          <packagedElement xmi:type="uml:Package" xmi:id="_YoRXInNVEfCZGI2eLVhxng" name="api">
+            <packagedElement xmi:type="uml:Interface" xmi:id="_Y3p28HNVEfCZGI2eLVhxng" name="Test"/>
+          </packagedElement>
+        </packagedElement>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_YoUacHNVEfCZGI2eLVhxng" name="bson">
+        <packagedElement xmi:type="uml:Package" xmi:id="_YoUacXNVEfCZGI2eLVhxng" name="types">
+          <packagedElement xmi:type="uml:Class" xmi:id="_Y3rsIHNVEfCZGI2eLVhxng" name="ObjectId"/>
+        </packagedElement>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_YpW8QHNVEfCZGI2eLVhxng" name="mockito">
+        <packagedElement xmi:type="uml:Class" xmi:id="_Y42JwHNVEfCZGI2eLVhxng" name="ArgumentMatchers"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_Y42JwnNVEfCZGI2eLVhxng" name="Mockito"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_YoR-MHNVEfCZGI2eLVhxng" name="cps">
+      <packagedElement xmi:type="uml:Class" xmi:id="_Yp2rgXNVEfCZGI2eLVhxng" name="InusrermanageusersApplicationTests" visibility="package">
+        <eAnnotations xmi:id="_Yp3SkHNVEfCZGI2eLVhxng" source="http://ns.yatta.de/umllab">
+          <contents xmi:type="ecore:EAnnotation" xmi:id="_Yp3SkXNVEfCZGI2eLVhxng" source="codegen">
+            <details xmi:id="_Yp3SknNVEfCZGI2eLVhxng" key="codegenDirectory" value="/InusrerManageUsersMicroservice/src/test/java"/>
+          </contents>
+        </eAnnotations>
+        <ownedOperation xmi:id="_Yp35oHNVEfCZGI2eLVhxng" name="contextLoads" visibility="package"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_YoXdwHNVEfCZGI2eLVhxng" name="lombok">
+      <packagedElement xmi:type="uml:Interface" xmi:id="_Y3vWgHNVEfCZGI2eLVhxng" name="AllArgsConstructor"/>
+      <packagedElement xmi:type="uml:Interface" xmi:id="_Y3wkoHNVEfCZGI2eLVhxng" name="Getter"/>
+      <packagedElement xmi:type="uml:Interface" xmi:id="_Y3xLsXNVEfCZGI2eLVhxng" name="NoArgsConstructor"/>
+      <packagedElement xmi:type="uml:Interface" xmi:id="_Y3xywXNVEfCZGI2eLVhxng" name="Setter"/>
+      <packagedElement xmi:type="uml:Interface" xmi:id="_Y3yZ0XNVEfCZGI2eLVhxng" name="ToString"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_YofZkHNVEfCZGI2eLVhxng" name="java">
+      <packagedElement xmi:type="uml:Package" xmi:id="_YogAoHNVEfCZGI2eLVhxng" name="util">
+        <packagedElement xmi:type="uml:Package" xmi:id="_YpNLQHNVEfCZGI2eLVhxng" name="regex">
+          <packagedElement xmi:type="uml:Class" xmi:id="_Y4vcEHNVEfCZGI2eLVhxng" name="Pattern"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Interface" xmi:id="_Y30PAHNVEfCZGI2eLVhxng" name="List"/>
+        <packagedElement xmi:type="uml:Interface" xmi:id="_Y39Y8HNVEfCZGI2eLVhxng" name="Map"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_YognsXNVEfCZGI2eLVhxng" name="com">
+      <packagedElement xmi:type="uml:Package" xmi:id="_YognsnNVEfCZGI2eLVhxng" name="fasterxml">
+        <packagedElement xmi:type="uml:Package" xmi:id="_Yogns3NVEfCZGI2eLVhxng" name="jackson">
+          <packagedElement xmi:type="uml:Package" xmi:id="_YohOwHNVEfCZGI2eLVhxng" name="annotation">
+            <packagedElement xmi:type="uml:Interface" xmi:id="_Y32rQXNVEfCZGI2eLVhxng" name="JsonProperty"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Package" xmi:id="_YpJg4XNVEfCZGI2eLVhxng" name="databind">
+            <packagedElement xmi:type="uml:Class" xmi:id="_Y4rKoHNVEfCZGI2eLVhxng" name="ObjectMapper"/>
+          </packagedElement>
+        </packagedElement>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_Yo30EHNVEfCZGI2eLVhxng" name="mongodb">
+        <packagedElement xmi:type="uml:Package" xmi:id="_Yo30EXNVEfCZGI2eLVhxng" name="client">
+          <packagedElement xmi:type="uml:Package" xmi:id="_Yo30EnNVEfCZGI2eLVhxng" name="result">
+            <packagedElement xmi:type="uml:Class" xmi:id="_Y4HxAXNVEfCZGI2eLVhxng" name="UpdateResult"/>
+          </packagedElement>
+        </packagedElement>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_Yo30E3NVEfCZGI2eLVhxng" name="reactor">
+      <packagedElement xmi:type="uml:Package" xmi:id="_Yo30FHNVEfCZGI2eLVhxng" name="core">
+        <packagedElement xmi:type="uml:Package" xmi:id="_Yo30FXNVEfCZGI2eLVhxng" name="publisher">
+          <packagedElement xmi:type="uml:Class" xmi:id="_Y4IYEXNVEfCZGI2eLVhxng" name="Flux"/>
+          <packagedElement xmi:type="uml:Class" xmi:id="_Y4I_IXNVEfCZGI2eLVhxng" name="Mono"/>
+        </packagedElement>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_YpVuIXNVEfCZGI2eLVhxng" name="jakarta">
+      <packagedElement xmi:type="uml:Package" xmi:id="_YpVuInNVEfCZGI2eLVhxng" name="annotation">
+        <packagedElement xmi:type="uml:Interface" xmi:id="_Y41isHNVEfCZGI2eLVhxng" name="PostConstruct"/>
+      </packagedElement>
+    </packagedElement>
+    <profileApplication xmi:id="_YCV_kHNVEfCZGI2eLVhxng">
+      <eAnnotations xmi:id="_YCV_kXNVEfCZGI2eLVhxng" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="pathmap://UMLLAB_PROFILES/UMLLab.profile.uml#UMLLabProfile-Annotation_2-UMLLabProfile"/>
+      </eAnnotations>
+      <appliedProfile href="pathmap://UMLLAB_PROFILES/UMLLab.profile.uml#UMLLabProfile"/>
+    </profileApplication>
+  </uml:Model>
+  <UMLLabProfile:TargetLanguage xmi:id="_YCWmoHNVEfCZGI2eLVhxng" base_Package="_XtfJ4HNVEfCZGI2eLVhxng">
+    <languageName>java</languageName>
+  </UMLLabProfile:TargetLanguage>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_Yp02UHNVEfCZGI2eLVhxng" base_Element="_Yp0PQHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:StyledElement xmi:id="_Yp2EcHNVEfCZGI2eLVhxng" base_Element="_Yp1dYHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_Yp2EcnNVEfCZGI2eLVhxng" base_Element="_Yp0PQHNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Yp2Ec3NVEfCZGI2eLVhxng" name="SpringBootApplication">
+      <annotationParameters xmi:id="_Yp2rgHNVEfCZGI2eLVhxng" name="exclude">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_Y5rQMHNVEfCZGI2eLVhxng" value="DataSourceAutoConfiguration.class"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_Yp3Sk3NVEfCZGI2eLVhxng" base_Element="_Yp2rgXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_Yp4gsHNVEfCZGI2eLVhxng" base_Element="_Yp35oHNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Yp4gsXNVEfCZGI2eLVhxng" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_Yp5HwHNVEfCZGI2eLVhxng" base_Element="_Yp2rgXNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Yp5HwXNVEfCZGI2eLVhxng" name="SpringBootTest"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_Yp5u0HNVEfCZGI2eLVhxng" base_Element="_Yp5HwnNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_Yp5u0XNVEfCZGI2eLVhxng" base_Element="_Yp5HwnNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Yp5u0nNVEfCZGI2eLVhxng" name="Repository"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_Yp6V4XNVEfCZGI2eLVhxng" base_Element="_Yp6V4HNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_Yp688HNVEfCZGI2eLVhxng" base_Element="_Yp6V4HNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Yp688XNVEfCZGI2eLVhxng" name="Repository"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_Yp7kAHNVEfCZGI2eLVhxng" base_Element="_Yp688nNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_Yp8LEHNVEfCZGI2eLVhxng" base_Element="_Yp688nNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Yp8LEXNVEfCZGI2eLVhxng" name="Getter"/>
+    <annotations xmi:id="_Yp8LEnNVEfCZGI2eLVhxng" name="Setter"/>
+    <annotations xmi:id="_Yp8LE3NVEfCZGI2eLVhxng" name="NoArgsConstructor"/>
+    <annotations xmi:id="_Yp8LFHNVEfCZGI2eLVhxng" name="AllArgsConstructor"/>
+    <annotations xmi:id="_Yp8LFXNVEfCZGI2eLVhxng" name="ToString"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_Yp8yIHNVEfCZGI2eLVhxng" base_Element="_Yp8LFnNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_Yp9ZMHNVEfCZGI2eLVhxng" base_Element="_Yp8LFnNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Yp9ZMXNVEfCZGI2eLVhxng" name="Getter"/>
+    <annotations xmi:id="_Yp9ZMnNVEfCZGI2eLVhxng" name="Setter"/>
+    <annotations xmi:id="_Yp9ZM3NVEfCZGI2eLVhxng" name="NoArgsConstructor"/>
+    <annotations xmi:id="_Yp9ZNHNVEfCZGI2eLVhxng" name="AllArgsConstructor"/>
+    <annotations xmi:id="_Yp9ZNXNVEfCZGI2eLVhxng" name="ToString"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_Yp-AQXNVEfCZGI2eLVhxng" base_Element="_Yp-AQHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_Yp_OYXNVEfCZGI2eLVhxng" base_Element="_Yp-nUHNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Yp_OYnNVEfCZGI2eLVhxng" name="JsonProperty">
+      <annotationParameters xmi:id="_Yp_OY3NVEfCZGI2eLVhxng" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_Y5r3QXNVEfCZGI2eLVhxng" value="&quot;_id&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_Yp_1cHNVEfCZGI2eLVhxng" base_Element="_Yp-AQHNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Yp_1cXNVEfCZGI2eLVhxng" name="Getter"/>
+    <annotations xmi:id="_Yp_1cnNVEfCZGI2eLVhxng" name="Setter"/>
+    <annotations xmi:id="_Yp_1c3NVEfCZGI2eLVhxng" name="NoArgsConstructor"/>
+    <annotations xmi:id="_Yp_1dHNVEfCZGI2eLVhxng" name="Document">
+      <annotationParameters xmi:id="_Yp_1dXNVEfCZGI2eLVhxng" name="collection" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_Y5r3QHNVEfCZGI2eLVhxng" value="&quot;customers&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_YqCRsHNVEfCZGI2eLVhxng" base_Element="_YqBqoHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_YqEG4XNVEfCZGI2eLVhxng" base_Element="_YqDf0HNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YqEG4nNVEfCZGI2eLVhxng" name="JsonProperty">
+      <annotationParameters xmi:id="_YqEG43NVEfCZGI2eLVhxng" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_Y5r3Q3NVEfCZGI2eLVhxng" value="&quot;_id&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_YqEt8HNVEfCZGI2eLVhxng" base_Element="_YqBqoHNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YqEt8XNVEfCZGI2eLVhxng" name="Getter"/>
+    <annotations xmi:id="_YqEt8nNVEfCZGI2eLVhxng" name="Setter"/>
+    <annotations xmi:id="_YqEt83NVEfCZGI2eLVhxng" name="NoArgsConstructor"/>
+    <annotations xmi:id="_YqEt9HNVEfCZGI2eLVhxng" name="Document">
+      <annotationParameters xmi:id="_YqEt9XNVEfCZGI2eLVhxng" name="collection" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_Y5r3QnNVEfCZGI2eLVhxng" value="&quot;hospitals&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_YqGjIXNVEfCZGI2eLVhxng" base_Element="_YqGjIHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_YqHKMHNVEfCZGI2eLVhxng" base_Element="_YqGjIHNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YqHKMXNVEfCZGI2eLVhxng" name="Getter"/>
+    <annotations xmi:id="_YqHKMnNVEfCZGI2eLVhxng" name="Setter"/>
+    <annotations xmi:id="_YqHKM3NVEfCZGI2eLVhxng" name="NoArgsConstructor"/>
+    <annotations xmi:id="_YqHKNHNVEfCZGI2eLVhxng" name="AllArgsConstructor"/>
+    <annotations xmi:id="_YqHKNXNVEfCZGI2eLVhxng" name="ToString"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_YqIYUHNVEfCZGI2eLVhxng" base_Element="_YqHxQHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_YqIYUXNVEfCZGI2eLVhxng" base_Element="_YqHxQHNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YqIYUnNVEfCZGI2eLVhxng" name="Getter"/>
+    <annotations xmi:id="_YqIYU3NVEfCZGI2eLVhxng" name="Setter"/>
+    <annotations xmi:id="_YqI_YHNVEfCZGI2eLVhxng" name="NoArgsConstructor"/>
+    <annotations xmi:id="_YqI_YXNVEfCZGI2eLVhxng" name="AllArgsConstructor"/>
+    <annotations xmi:id="_YqI_YnNVEfCZGI2eLVhxng" name="ToString"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_YqKNgHNVEfCZGI2eLVhxng" base_Element="_YqI_Y3NVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Generics xmi:id="_YqK0kHNVEfCZGI2eLVhxng" genericsValue="CustomerEO" base_Element="_YqKNgXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_YqLboHNVEfCZGI2eLVhxng" base_Element="_YqKNgnNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YqLboXNVEfCZGI2eLVhxng" name="PathVariable"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_YqLbonNVEfCZGI2eLVhxng" base_Element="_YqKNgXNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YqLbo3NVEfCZGI2eLVhxng" name="GetMapping">
+      <annotationParameters xmi:id="_YqLbpHNVEfCZGI2eLVhxng" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_Y5r3RXNVEfCZGI2eLVhxng" value="&quot;/customer/{id}&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_YqMCsXNVEfCZGI2eLVhxng" genericsValue="ResponseEntity&lt;CustomerEO>" base_Element="_YqLbpXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_YqMCsnNVEfCZGI2eLVhxng" base_Element="_YqMCsHNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YqMCs3NVEfCZGI2eLVhxng" name="RequestParam">
+      <annotationParameters xmi:id="_YqMpwHNVEfCZGI2eLVhxng" name="value" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_Y5r3R3NVEfCZGI2eLVhxng" value="&quot;AadharNumber&quot;"/>
+      </annotationParameters>
+      <annotationParameters xmi:id="_YqMpwXNVEfCZGI2eLVhxng" name="required" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_Y5r3SHNVEfCZGI2eLVhxng" value="true"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_YqMpwnNVEfCZGI2eLVhxng" base_Element="_YqLbpXNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YqMpw3NVEfCZGI2eLVhxng" name="GetMapping">
+      <annotationParameters xmi:id="_YqMpxHNVEfCZGI2eLVhxng" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_Y5r3RnNVEfCZGI2eLVhxng" value="&quot;/customer&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_YqNQ0HNVEfCZGI2eLVhxng" genericsValue="CustomerEO" base_Element="_YqMpxXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_YqNQ0XNVEfCZGI2eLVhxng" base_Element="_YqMpxXNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YqNQ0nNVEfCZGI2eLVhxng" name="GetMapping">
+      <annotationParameters xmi:id="_YqNQ03NVEfCZGI2eLVhxng" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_Y5r3SXNVEfCZGI2eLVhxng" value="&quot;/customers&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_YqPtEHNVEfCZGI2eLVhxng" genericsValue="ResponseEntity&lt;HospitalEO>" base_Element="_YqN34HNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_YqQ7MHNVEfCZGI2eLVhxng" base_Element="_YqN34XNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YqQ7MXNVEfCZGI2eLVhxng" name="RequestParam">
+      <annotationParameters xmi:id="_YqQ7MnNVEfCZGI2eLVhxng" name="value" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_Y5seUHNVEfCZGI2eLVhxng" value="&quot;id&quot;"/>
+      </annotationParameters>
+      <annotationParameters xmi:id="_YqQ7M3NVEfCZGI2eLVhxng" name="required" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_Y5seUXNVEfCZGI2eLVhxng" value="true"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_YqRiQHNVEfCZGI2eLVhxng" base_Element="_YqN34HNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YqRiQXNVEfCZGI2eLVhxng" name="GetMapping">
+      <annotationParameters xmi:id="_YqRiQnNVEfCZGI2eLVhxng" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_Y5r3SnNVEfCZGI2eLVhxng" value="&quot;/hospital&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_YqSwYHNVEfCZGI2eLVhxng" genericsValue="HospitalEO" base_Element="_YqSJUHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_YqT-gHNVEfCZGI2eLVhxng" base_Element="_YqSJUHNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YqT-gXNVEfCZGI2eLVhxng" name="GetMapping">
+      <annotationParameters xmi:id="_YqT-gnNVEfCZGI2eLVhxng" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_Y5seUnNVEfCZGI2eLVhxng" value="&quot;/hospitals&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_YqWawHNVEfCZGI2eLVhxng" genericsValue="CustomerEO" base_Element="_YqVzsHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_YqXB0HNVEfCZGI2eLVhxng" base_Element="_YqVzsXNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YqXB0XNVEfCZGI2eLVhxng" name="PathVariable"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_YqXo4HNVEfCZGI2eLVhxng" base_Element="_YqVzsHNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YqXo4XNVEfCZGI2eLVhxng" name="DeleteMapping">
+      <annotationParameters xmi:id="_YqXo4nNVEfCZGI2eLVhxng" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_Y5seV3NVEfCZGI2eLVhxng" value="&quot;/customer/{id}&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_YqZeEHNVEfCZGI2eLVhxng" genericsValue="HospitalEO" base_Element="_YqY3AHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_YqaFIHNVEfCZGI2eLVhxng" base_Element="_YqY3AXNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YqasMHNVEfCZGI2eLVhxng" name="PathVariable"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_YqasMXNVEfCZGI2eLVhxng" base_Element="_YqY3AHNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YqasMnNVEfCZGI2eLVhxng" name="DeleteMapping">
+      <annotationParameters xmi:id="_YqbTQHNVEfCZGI2eLVhxng" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_Y5seWHNVEfCZGI2eLVhxng" value="&quot;/hospital/{id}&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:StyledElement xmi:id="_YqchYHNVEfCZGI2eLVhxng" base_Element="_Yqb6UHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_YqdvgHNVEfCZGI2eLVhxng" base_Element="_YqI_Y3NVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YqeWkHNVEfCZGI2eLVhxng" name="RestController"/>
+    <annotations xmi:id="_YqeWkXNVEfCZGI2eLVhxng" name="RequestMapping">
+      <annotationParameters xmi:id="_YqeWknNVEfCZGI2eLVhxng" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_Y5r3RHNVEfCZGI2eLVhxng" value="&quot;/api/insurer/manage&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_YqnggXNVEfCZGI2eLVhxng" genericsValue="CustomerEO" base_Element="_YqnggHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Generics xmi:id="_YqouoHNVEfCZGI2eLVhxng" genericsValue="CustomerEO" base_Element="_YqoHkHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Generics xmi:id="_YqtnIHNVEfCZGI2eLVhxng" genericsValue="HospitalEO" base_Element="_YqsZAHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Generics xmi:id="_Yqu1QHNVEfCZGI2eLVhxng" genericsValue="String" base_Element="_YquOMHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Generics xmi:id="_YqwqcHNVEfCZGI2eLVhxng" genericsValue="HospitalEO" base_Element="_YqwDYHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Generics xmi:id="_Yqx4kHNVEfCZGI2eLVhxng" genericsValue="HospitalEO" base_Element="_YqwqcXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_Yq0U0HNVEfCZGI2eLVhxng" base_Element="_YqztwHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Generics xmi:id="_Yq074HNVEfCZGI2eLVhxng" genericsValue="CustomerEO" base_Element="_Yq0U0XNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_Yq074XNVEfCZGI2eLVhxng" base_Element="_Yq0U0XNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Yq074nNVEfCZGI2eLVhxng" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_Yq1i8nNVEfCZGI2eLVhxng" genericsValue="CustomerEO" base_Element="_Yq1i8HNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_Yq2KAHNVEfCZGI2eLVhxng" base_Element="_Yq1i8HNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Yq2KAXNVEfCZGI2eLVhxng" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_Yq2KAnNVEfCZGI2eLVhxng" base_Element="_YqztwHNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Yq2xEHNVEfCZGI2eLVhxng" name="Service"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_Yq6bcHNVEfCZGI2eLVhxng" base_Element="_Yq50YHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Generics xmi:id="_Yq7pkHNVEfCZGI2eLVhxng" genericsValue="HospitalEO" base_Element="_Yq7CgHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_Yq8QoHNVEfCZGI2eLVhxng" base_Element="_Yq7CgHNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Yq8QoXNVEfCZGI2eLVhxng" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_Yq9ewXNVEfCZGI2eLVhxng" genericsValue="String" base_Element="_Yq83sHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_Yq-F0HNVEfCZGI2eLVhxng" base_Element="_Yq83sHNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Yq-F0XNVEfCZGI2eLVhxng" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_Yq_7AHNVEfCZGI2eLVhxng" genericsValue="HospitalEO" base_Element="_Yq_T8HNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_YrBJIHNVEfCZGI2eLVhxng" base_Element="_Yq_T8HNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YrBJIXNVEfCZGI2eLVhxng" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_YrCXQHNVEfCZGI2eLVhxng" genericsValue="HospitalEO" base_Element="_YrBJInNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_YrC-UHNVEfCZGI2eLVhxng" base_Element="_YrBJInNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YrC-UXNVEfCZGI2eLVhxng" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_YrDlYHNVEfCZGI2eLVhxng" base_Element="_Yq50YHNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YrDlYXNVEfCZGI2eLVhxng" name="Service"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_YrGosHNVEfCZGI2eLVhxng" base_Element="_YrGBoHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_YrH20HNVEfCZGI2eLVhxng" base_Element="_YrHPwHNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YrH20XNVEfCZGI2eLVhxng" name="PostConstruct"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_YrId4HNVEfCZGI2eLVhxng" base_Element="_YrGBoHNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YrId4XNVEfCZGI2eLVhxng" name="Configuration"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_YrKTEHNVEfCZGI2eLVhxng" base_Element="_YrJE8HNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:StyledElement xmi:id="_YrK6IXNVEfCZGI2eLVhxng" base_Element="_YrK6IHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:StyledElement xmi:id="_YrLhMXNVEfCZGI2eLVhxng" base_Element="_YrLhMHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_YrMIQHNVEfCZGI2eLVhxng" base_Element="_YrLhMnNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YrMIQXNVEfCZGI2eLVhxng" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_YrMvUHNVEfCZGI2eLVhxng" base_Element="_YrMIQnNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YrMvUXNVEfCZGI2eLVhxng" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_YrMvU3NVEfCZGI2eLVhxng" base_Element="_YrMvUnNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YrNWYHNVEfCZGI2eLVhxng" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_YrN9cHNVEfCZGI2eLVhxng" base_Element="_YrNWYXNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YrN9cXNVEfCZGI2eLVhxng" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_YrOkgHNVEfCZGI2eLVhxng" base_Element="_YrN9cnNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YrOkgXNVEfCZGI2eLVhxng" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_YrPLkHNVEfCZGI2eLVhxng" base_Element="_YrOkgnNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YrPLkXNVEfCZGI2eLVhxng" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_YrPyoHNVEfCZGI2eLVhxng" base_Element="_YrPLknNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YrPyoXNVEfCZGI2eLVhxng" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_YrPyo3NVEfCZGI2eLVhxng" base_Element="_YrPyonNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YrPypHNVEfCZGI2eLVhxng" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_YrQZsXNVEfCZGI2eLVhxng" base_Element="_YrQZsHNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YrQZsnNVEfCZGI2eLVhxng" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_YrRAwHNVEfCZGI2eLVhxng" base_Element="_YrQZs3NVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YrRAwXNVEfCZGI2eLVhxng" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_YrRn0HNVEfCZGI2eLVhxng" base_Element="_YrRAwnNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YrRn0XNVEfCZGI2eLVhxng" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_YrSO4HNVEfCZGI2eLVhxng" base_Element="_YrRn0nNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YrSO4XNVEfCZGI2eLVhxng" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_YrS18HNVEfCZGI2eLVhxng" base_Element="_YrSO4nNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YrS18XNVEfCZGI2eLVhxng" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_YrS183NVEfCZGI2eLVhxng" base_Element="_YrS18nNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YrS19HNVEfCZGI2eLVhxng" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_YrTdAXNVEfCZGI2eLVhxng" base_Element="_YrTdAHNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YrTdAnNVEfCZGI2eLVhxng" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_YrUEEXNVEfCZGI2eLVhxng" base_Element="_YrUEEHNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YrUEEnNVEfCZGI2eLVhxng" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_YrUEFHNVEfCZGI2eLVhxng" base_Element="_YrUEE3NVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YrUEFXNVEfCZGI2eLVhxng" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_YrUrIHNVEfCZGI2eLVhxng" base_Element="_YrUEFnNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YrUrIXNVEfCZGI2eLVhxng" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_YrUrI3NVEfCZGI2eLVhxng" base_Element="_YrUrInNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YrUrJHNVEfCZGI2eLVhxng" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_YrVSMHNVEfCZGI2eLVhxng" base_Element="_YrUrJXNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YrVSMXNVEfCZGI2eLVhxng" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_YrVSM3NVEfCZGI2eLVhxng" base_Element="_YrVSMnNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YrVSNHNVEfCZGI2eLVhxng" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_YrVSNnNVEfCZGI2eLVhxng" base_Element="_YrVSNXNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YrVSN3NVEfCZGI2eLVhxng" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_YrV5QXNVEfCZGI2eLVhxng" base_Element="_YrV5QHNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YrV5QnNVEfCZGI2eLVhxng" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_YrWgUHNVEfCZGI2eLVhxng" base_Element="_YrJE8HNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_YrWgUXNVEfCZGI2eLVhxng" name="WebFluxTest">
+      <annotationParameters xmi:id="_YrWgUnNVEfCZGI2eLVhxng" name="controllers" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_Y5tFYHNVEfCZGI2eLVhxng" value="InsurerManageUsersController.class"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Reference xmi:id="_Y3mzoHNVEfCZGI2eLVhxng" base_Element="_Y3llgHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y3oo0HNVEfCZGI2eLVhxng" base_Element="_Y3oBwHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y3pP4HNVEfCZGI2eLVhxng" base_Element="_Y3oo0XNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y3qeAHNVEfCZGI2eLVhxng" base_Element="_Y3p28HNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y3rFEHNVEfCZGI2eLVhxng" base_Element="_Y3qeAXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y3sTMHNVEfCZGI2eLVhxng" base_Element="_Y3rsIHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y3s6QHNVEfCZGI2eLVhxng" base_Element="_Y3sTMXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y3uIYHNVEfCZGI2eLVhxng" base_Element="_Y3thUHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y3v9kHNVEfCZGI2eLVhxng" base_Element="_Y3vWgHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y3xLsHNVEfCZGI2eLVhxng" base_Element="_Y3wkoHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y3xywHNVEfCZGI2eLVhxng" base_Element="_Y3xLsXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y3yZ0HNVEfCZGI2eLVhxng" base_Element="_Y3xywXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y3zA4HNVEfCZGI2eLVhxng" base_Element="_Y3yZ0XNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y302EHNVEfCZGI2eLVhxng" base_Element="_Y30PAHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y32EMHNVEfCZGI2eLVhxng" base_Element="_Y31dIHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y32rQHNVEfCZGI2eLVhxng" base_Element="_Y32EMXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y33SUHNVEfCZGI2eLVhxng" base_Element="_Y32rQXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y3-AAHNVEfCZGI2eLVhxng" base_Element="_Y39Y8HNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y3_OIHNVEfCZGI2eLVhxng" base_Element="_Y3-nEHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y4AcQHNVEfCZGI2eLVhxng" base_Element="_Y3_OIXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y4BqYHNVEfCZGI2eLVhxng" base_Element="_Y4AcQXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y4CRcHNVEfCZGI2eLVhxng" base_Element="_Y4BqYXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y4C4gHNVEfCZGI2eLVhxng" base_Element="_Y4CRcXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y4DfkHNVEfCZGI2eLVhxng" base_Element="_Y4C4gXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y4EGoHNVEfCZGI2eLVhxng" base_Element="_Y4DfkXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y4EtsHNVEfCZGI2eLVhxng" base_Element="_Y4EGoXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y4F70HNVEfCZGI2eLVhxng" base_Element="_Y4FUwHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y4Gi4HNVEfCZGI2eLVhxng" base_Element="_Y4F70XNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y4HJ8HNVEfCZGI2eLVhxng" base_Element="_Y4Gi4XNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y4HxAHNVEfCZGI2eLVhxng" base_Element="_Y4HJ8XNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y4IYEHNVEfCZGI2eLVhxng" base_Element="_Y4HxAXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y4I_IHNVEfCZGI2eLVhxng" base_Element="_Y4IYEXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y4KNQHNVEfCZGI2eLVhxng" base_Element="_Y4I_IXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Generics xmi:id="_Y4MpgHNVEfCZGI2eLVhxng" genericsValue="ResponseEntity&lt;CustomerEO>" base_Element="_Y4LbYHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_Y4N3oHNVEfCZGI2eLVhxng" base_Element="_Y4LbYXNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y4N3oXNVEfCZGI2eLVhxng" name="RequestBody"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_Y4OesHNVEfCZGI2eLVhxng" base_Element="_Y4LbYHNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y4OesXNVEfCZGI2eLVhxng" name="PostMapping">
+      <annotationParameters xmi:id="_Y4OesnNVEfCZGI2eLVhxng" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_Y5seU3NVEfCZGI2eLVhxng" value="&quot;/customers&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_Y4QT4HNVEfCZGI2eLVhxng" genericsValue="ResponseEntity&lt;HospitalEO>" base_Element="_Y4PFwHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_Y4QT4XNVEfCZGI2eLVhxng" base_Element="_Y4PFwXNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y4QT4nNVEfCZGI2eLVhxng" name="RequestBody"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_Y4Q68HNVEfCZGI2eLVhxng" base_Element="_Y4PFwHNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y4Q68XNVEfCZGI2eLVhxng" name="PostMapping">
+      <annotationParameters xmi:id="_Y4Q68nNVEfCZGI2eLVhxng" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_Y5seVHNVEfCZGI2eLVhxng" value="&quot;/hospital&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_Y4SwIHNVEfCZGI2eLVhxng" genericsValue="ResponseEntity&lt;UpdateResult>" base_Element="_Y4RiAHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_Y4SwIXNVEfCZGI2eLVhxng" base_Element="_Y4RiAXNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y4SwInNVEfCZGI2eLVhxng" name="PathVariable"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_Y4TXMHNVEfCZGI2eLVhxng" base_Element="_Y4RiAnNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y4TXMXNVEfCZGI2eLVhxng" name="RequestBody"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_Y4T-QHNVEfCZGI2eLVhxng" base_Element="_Y4RiAHNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y4T-QXNVEfCZGI2eLVhxng" name="PutMapping">
+      <annotationParameters xmi:id="_Y4T-QnNVEfCZGI2eLVhxng" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_Y5seVXNVEfCZGI2eLVhxng" value="&quot;/customer/{id}&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_Y4VzcHNVEfCZGI2eLVhxng" genericsValue="ResponseEntity&lt;UpdateResult>" base_Element="_Y4UlUHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_Y4VzcXNVEfCZGI2eLVhxng" base_Element="_Y4UlUXNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y4VzcnNVEfCZGI2eLVhxng" name="PathVariable"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_Y4WagHNVEfCZGI2eLVhxng" base_Element="_Y4UlUnNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y4WagXNVEfCZGI2eLVhxng" name="RequestBody"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_Y4WagnNVEfCZGI2eLVhxng" base_Element="_Y4UlUHNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y4Wag3NVEfCZGI2eLVhxng" name="PutMapping">
+      <annotationParameters xmi:id="_Y4XBkHNVEfCZGI2eLVhxng" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_Y5seVnNVEfCZGI2eLVhxng" value="&quot;/hospital/{id}&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_Y4YPsHNVEfCZGI2eLVhxng" genericsValue="ResponseEntity&lt;CustomerEO>" base_Element="_Y4XooHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_Y4Y2wHNVEfCZGI2eLVhxng" base_Element="_Y4XooXNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y4Y2wXNVEfCZGI2eLVhxng" name="RequestBody"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_Y4Y2wnNVEfCZGI2eLVhxng" base_Element="_Y4XooHNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y4Y2w3NVEfCZGI2eLVhxng" name="PostMapping">
+      <annotationParameters xmi:id="_Y4Zd0HNVEfCZGI2eLVhxng" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_Y5seWXNVEfCZGI2eLVhxng" value="&quot;/patient/login&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_Y4fkcHNVEfCZGI2eLVhxng" genericsValue="CustomerEO" base_Element="_Y4e9YHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Generics xmi:id="_Y4inwHNVEfCZGI2eLVhxng" genericsValue="HospitalEO" base_Element="_Y4iAsHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y4mSIHNVEfCZGI2eLVhxng" base_Element="_Y4lrEHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y4ngQHNVEfCZGI2eLVhxng" base_Element="_Y4m5MHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y4oHUHNVEfCZGI2eLVhxng" base_Element="_Y4ngQXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y4pVcHNVEfCZGI2eLVhxng" base_Element="_Y4ouYHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y4qjkHNVEfCZGI2eLVhxng" base_Element="_Y4p8gHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y4rKoXNVEfCZGI2eLVhxng" base_Element="_Y4rKoHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Generics xmi:id="_Y4s_0nNVEfCZGI2eLVhxng" genericsValue="CustomerEO" base_Element="_Y4s_0HNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_Y4tm4HNVEfCZGI2eLVhxng" base_Element="_Y4s_0HNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y4tm4XNVEfCZGI2eLVhxng" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Reference xmi:id="_Y4vcEXNVEfCZGI2eLVhxng" base_Element="_Y4vcEHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Generics xmi:id="_Y4wDInNVEfCZGI2eLVhxng" genericsValue="HospitalEO" base_Element="_Y4wDIHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_Y4wqMHNVEfCZGI2eLVhxng" base_Element="_Y4wDIHNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y4xRQHNVEfCZGI2eLVhxng" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Reference xmi:id="_Y40UkHNVEfCZGI2eLVhxng" base_Element="_Y4zGcHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y407oHNVEfCZGI2eLVhxng" base_Element="_Y40UkXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y407onNVEfCZGI2eLVhxng" base_Element="_Y407oXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y41isXNVEfCZGI2eLVhxng" base_Element="_Y41isHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y42JwXNVEfCZGI2eLVhxng" base_Element="_Y42JwHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y42w0HNVEfCZGI2eLVhxng" base_Element="_Y42JwnNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y42w0nNVEfCZGI2eLVhxng" base_Element="_Y42w0XNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y43X4HNVEfCZGI2eLVhxng" base_Element="_Y42w03NVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y43X4nNVEfCZGI2eLVhxng" base_Element="_Y43X4XNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y43-8HNVEfCZGI2eLVhxng" base_Element="_Y43X43NVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Generics xmi:id="_Y483cHNVEfCZGI2eLVhxng" genericsValue="HospitalEO, ObjectId" base_Element="_Y48QYHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Generics xmi:id="_Y49egHNVEfCZGI2eLVhxng" genericsValue="CustomerEO, ObjectId" base_Element="_Y483cXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Generics xmi:id="_Y5Ah0HNVEfCZGI2eLVhxng" genericsValue="ResponseEntity&lt;String>" base_Element="_Y4_6w3NVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_Y5Ah0nNVEfCZGI2eLVhxng" base_Element="_Y4_6xHNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y5BI4HNVEfCZGI2eLVhxng" name="PathVariable"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_Y5BI4XNVEfCZGI2eLVhxng" genericsValue="String, String" base_Element="_Y4_6xXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_Y5BI4nNVEfCZGI2eLVhxng" base_Element="_Y4_6xXNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y5BI43NVEfCZGI2eLVhxng" name="RequestBody"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_Y5BI5HNVEfCZGI2eLVhxng" base_Element="_Y4_6w3NVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y5BI5XNVEfCZGI2eLVhxng" name="PutMapping">
+      <annotationParameters xmi:id="_Y5BI5nNVEfCZGI2eLVhxng" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_Y5seWnNVEfCZGI2eLVhxng" value="&quot;/hospital/updatePassword/{id}&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_Y5Bv83NVEfCZGI2eLVhxng" genericsValue="ResponseEntity&lt;?>" base_Element="_Y5Bv8HNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_Y5CXAXNVEfCZGI2eLVhxng" base_Element="_Y5Bv8XNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y5CXAnNVEfCZGI2eLVhxng" name="PathVariable"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_Y5CXA3NVEfCZGI2eLVhxng" genericsValue="String, String" base_Element="_Y5Bv8nNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_Y5C-EHNVEfCZGI2eLVhxng" base_Element="_Y5Bv8nNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y5C-EXNVEfCZGI2eLVhxng" name="RequestBody"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_Y5C-EnNVEfCZGI2eLVhxng" base_Element="_Y5Bv8HNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y5C-E3NVEfCZGI2eLVhxng" name="PutMapping">
+      <annotationParameters xmi:id="_Y5C-FHNVEfCZGI2eLVhxng" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_Y5seW3NVEfCZGI2eLVhxng" value="&quot;/hospital/updateProfilePic/{id}&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_Y5DlIHNVEfCZGI2eLVhxng" genericsValue="ResponseEntity&lt;Map&lt;String, String>>" base_Element="_Y5C-FXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Generics xmi:id="_Y5EMMHNVEfCZGI2eLVhxng" genericsValue="String, String" base_Element="_Y5C-FnNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_Y5EzQHNVEfCZGI2eLVhxng" base_Element="_Y5C-FnNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y5EzQXNVEfCZGI2eLVhxng" name="RequestBody"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_Y5EzQnNVEfCZGI2eLVhxng" base_Element="_Y5C-FXNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y5EzQ3NVEfCZGI2eLVhxng" name="PostMapping">
+      <annotationParameters xmi:id="_Y5EzRHNVEfCZGI2eLVhxng" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_Y5seXHNVEfCZGI2eLVhxng" value="&quot;/check-email&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_Y5GBYHNVEfCZGI2eLVhxng" genericsValue="ResponseEntity&lt;Map&lt;String, String>>" base_Element="_Y5FaUHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Generics xmi:id="_Y5GocHNVEfCZGI2eLVhxng" genericsValue="String, String" base_Element="_Y5FaUXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_Y5HPgHNVEfCZGI2eLVhxng" base_Element="_Y5FaUXNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y5HPgXNVEfCZGI2eLVhxng" name="RequestBody"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_Y5H2kHNVEfCZGI2eLVhxng" base_Element="_Y5FaUHNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y5H2kXNVEfCZGI2eLVhxng" name="PostMapping">
+      <annotationParameters xmi:id="_Y5H2knNVEfCZGI2eLVhxng" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_Y5seXXNVEfCZGI2eLVhxng" value="&quot;/verify-phone&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_Y5JEsHNVEfCZGI2eLVhxng" genericsValue="CustomerEO" base_Element="_Y5IdoXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Generics xmi:id="_Y5JrwHNVEfCZGI2eLVhxng" genericsValue="UpdateResult" base_Element="_Y5JEs3NVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Generics xmi:id="_Y5KS0HNVEfCZGI2eLVhxng" genericsValue="CustomerEO" base_Element="_Y5JrwnNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Generics xmi:id="_Y5K54HNVEfCZGI2eLVhxng" genericsValue="HospitalEO" base_Element="_Y5KS03NVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Generics xmi:id="_Y5Lg8HNVEfCZGI2eLVhxng" genericsValue="UpdateResult" base_Element="_Y5K54nNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Generics xmi:id="_Y5MIAHNVEfCZGI2eLVhxng" genericsValue="HospitalEO" base_Element="_Y5Lg8nNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Generics xmi:id="_Y5MvEHNVEfCZGI2eLVhxng" genericsValue="Boolean" base_Element="_Y5MIA3NVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Generics xmi:id="_Y5NWIHNVEfCZGI2eLVhxng" genericsValue="HospitalEO" base_Element="_Y5MvEnNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Generics xmi:id="_Y5OkQHNVEfCZGI2eLVhxng" genericsValue="CustomerEO" base_Element="_Y5N9MnNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_Y5OkQnNVEfCZGI2eLVhxng" base_Element="_Y5N9MnNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y5OkQ3NVEfCZGI2eLVhxng" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_Y5PLUnNVEfCZGI2eLVhxng" genericsValue="UpdateResult" base_Element="_Y5OkRXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_Y5PLVHNVEfCZGI2eLVhxng" base_Element="_Y5OkRXNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y5PyYHNVEfCZGI2eLVhxng" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_Y5PyY3NVEfCZGI2eLVhxng" genericsValue="CustomerEO" base_Element="_Y5PyYXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_Y5QZcHNVEfCZGI2eLVhxng" base_Element="_Y5PyYXNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y5QZcXNVEfCZGI2eLVhxng" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_Y5RAgnNVEfCZGI2eLVhxng" genericsValue="HospitalEO" base_Element="_Y5RAgHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_Y5RAhHNVEfCZGI2eLVhxng" base_Element="_Y5RAgHNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y5RAhXNVEfCZGI2eLVhxng" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_Y5Rnk3NVEfCZGI2eLVhxng" genericsValue="UpdateResult" base_Element="_Y5RnkHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_Y5SOoXNVEfCZGI2eLVhxng" base_Element="_Y5RnkHNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y5SOonNVEfCZGI2eLVhxng" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_Y5S1snNVEfCZGI2eLVhxng" genericsValue="HospitalEO" base_Element="_Y5S1sHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_Y5TcwXNVEfCZGI2eLVhxng" base_Element="_Y5S1sHNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y5TcwnNVEfCZGI2eLVhxng" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_Y5UD0HNVEfCZGI2eLVhxng" genericsValue="Boolean" base_Element="_Y5TcxHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_Y5UD0nNVEfCZGI2eLVhxng" base_Element="_Y5TcxHNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y5UD03NVEfCZGI2eLVhxng" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_Y5Uq43NVEfCZGI2eLVhxng" genericsValue="HospitalEO" base_Element="_Y5Uq4HNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_Y5VR8HNVEfCZGI2eLVhxng" base_Element="_Y5Uq4HNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y5VR8XNVEfCZGI2eLVhxng" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_Y5Y8UHNVEfCZGI2eLVhxng" base_Element="_Y5YVQ3NVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y5Y8UXNVEfCZGI2eLVhxng" name="Id"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_Y5b_oXNVEfCZGI2eLVhxng" base_Element="_Y5b_oHNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y5cmsHNVEfCZGI2eLVhxng" name="Id"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_Y5fC8HNVEfCZGI2eLVhxng" base_Element="_Y5eb5XNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y5fC8XNVEfCZGI2eLVhxng" name="Autowired"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_Y5fC83NVEfCZGI2eLVhxng" base_Element="_Y5fC8nNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y5fC9HNVEfCZGI2eLVhxng" name="Autowired"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_Y5gREXNVEfCZGI2eLVhxng" base_Element="_Y5gREHNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y5gREnNVEfCZGI2eLVhxng" name="Autowired"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_Y5g4IXNVEfCZGI2eLVhxng" base_Element="_Y5g4IHNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y5g4InNVEfCZGI2eLVhxng" name="Autowired"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_Y5hfMHNVEfCZGI2eLVhxng" base_Element="_Y5g4I3NVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y5hfMXNVEfCZGI2eLVhxng" name="Autowired"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_Y5hfM3NVEfCZGI2eLVhxng" base_Element="_Y5hfMnNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y5hfNHNVEfCZGI2eLVhxng" name="Autowired"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_Y5hfNnNVEfCZGI2eLVhxng" base_Element="_Y5hfNXNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y5hfN3NVEfCZGI2eLVhxng" name="MockBean"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_Y5iGQXNVEfCZGI2eLVhxng" base_Element="_Y5iGQHNVEfCZGI2eLVhxng">
+    <annotations xmi:id="_Y5iGQnNVEfCZGI2eLVhxng" name="MockBean"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Reference xmi:id="_Y51BMHNVEfCZGI2eLVhxng" base_Element="_Y50aIHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y51oQHNVEfCZGI2eLVhxng" base_Element="_Y51BMXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y51oQ3NVEfCZGI2eLVhxng" base_Element="_Y51oQXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y52PUHNVEfCZGI2eLVhxng" base_Element="_Y51oRHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y52PU3NVEfCZGI2eLVhxng" base_Element="_Y52PUXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y522YHNVEfCZGI2eLVhxng" base_Element="_Y52PVHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y522Y3NVEfCZGI2eLVhxng" base_Element="_Y522YXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y53dcnNVEfCZGI2eLVhxng" base_Element="_Y53dcHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y54EgHNVEfCZGI2eLVhxng" base_Element="_Y53dc3NVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y54Eg3NVEfCZGI2eLVhxng" base_Element="_Y54EgXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y54rkHNVEfCZGI2eLVhxng" base_Element="_Y54EhHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y54rk3NVEfCZGI2eLVhxng" base_Element="_Y54rkXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y55SoHNVEfCZGI2eLVhxng" base_Element="_Y54rlHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y55So3NVEfCZGI2eLVhxng" base_Element="_Y55SoXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y555sHNVEfCZGI2eLVhxng" base_Element="_Y55SpHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y555s3NVEfCZGI2eLVhxng" base_Element="_Y555sXNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y555tnNVEfCZGI2eLVhxng" base_Element="_Y555tHNVEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Y56gwXNVEfCZGI2eLVhxng" base_Element="_Y555t3NVEfCZGI2eLVhxng"/>
+</xmi:XMI>

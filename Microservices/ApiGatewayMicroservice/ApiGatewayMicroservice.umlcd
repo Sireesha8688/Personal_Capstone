@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<com.yattasolutions.uml.diagrams.classifier:ClassDiagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:com.yattasolutions.uml.diagrams.classifier="http://ns.yatta-solutions.com/umllab/diagrams/classifier/1.1.0" xmi:id="_SneEkHNQEfCZGI2eLVhxng">
+  <modelElement href="ApiGatewayMicroservice.uml#_Sk4qoHNQEfCZGI2eLVhxng"/>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_TdfGkHNQEfCZGI2eLVhxng" name="ApiGatewayMicroserviceApplication">
+    <modelElement href="ApiGatewayMicroservice.uml#_S3dBUHNQEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_TdfGkXNQEfCZGI2eLVhxng" position="30.0,30.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_TdfGknNQEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="ApiGatewayMicroservice.uml#_S3gEoHNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_TdfGk3NQEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="ApiGatewayMicroservice.uml#_S3kWEHNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_TdfGlHNQEfCZGI2eLVhxng" label="+"/>
+    <operations xmi:id="_TdfGlXNQEfCZGI2eLVhxng" name="main" staticOperation="true">
+      <modelElement href="ApiGatewayMicroservice.uml#_S3h50HNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_TdfGlnNQEfCZGI2eLVhxng" name="StyledElement">
+        <modelElement href="ApiGatewayMicroservice.uml#_S3ig4HNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_TdfGl3NQEfCZGI2eLVhxng" label="+"/>
+      <cardinality xmi:id="_TdfGmHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+      <parameters xmi:id="_TdfGmXNQEfCZGI2eLVhxng" name="args">
+        <modelElement href="ApiGatewayMicroservice.uml#_S3h50XNQEfCZGI2eLVhxng"/>
+        <cardinality xmi:id="_TdfGmnNQEfCZGI2eLVhxng" label="1..*" max="-1" min="1"/>
+        <type xmi:id="_TdfGm3NQEfCZGI2eLVhxng" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_TdlNMHNQEfCZGI2eLVhxng" name="ApiGatewayMicroserviceApplicationTests">
+    <modelElement href="ApiGatewayMicroservice.uml#_S3lkMHNQEfCZGI2eLVhxng"/>
+    <visualProperties xmi:id="_TdlNMXNQEfCZGI2eLVhxng" position="-299.0,30.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_TdlNMnNQEfCZGI2eLVhxng" name="LegacyStyledElement">
+      <modelElement href="ApiGatewayMicroservice.uml#_S3myUHNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <stereotypes xmi:id="_TdlNM3NQEfCZGI2eLVhxng" name="Annotations">
+      <modelElement href="ApiGatewayMicroservice.uml#_S3qcsHNQEfCZGI2eLVhxng"/>
+    </stereotypes>
+    <visibility xmi:id="_TdlNNHNQEfCZGI2eLVhxng" label="~"/>
+    <operations xmi:id="_TdlNNXNQEfCZGI2eLVhxng" name="contextLoads">
+      <modelElement href="ApiGatewayMicroservice.uml#_S3oAcHNQEfCZGI2eLVhxng"/>
+      <stereotypes xmi:id="_TdlNNnNQEfCZGI2eLVhxng" name="Annotations">
+        <modelElement href="ApiGatewayMicroservice.uml#_S3pOkHNQEfCZGI2eLVhxng"/>
+      </stereotypes>
+      <visibility xmi:id="_TdlNN3NQEfCZGI2eLVhxng" label="~"/>
+      <cardinality xmi:id="_TdlNOHNQEfCZGI2eLVhxng" label="1" max="1" min="1"/>
+    </operations>
+  </nodes>
+</com.yattasolutions.uml.diagrams.classifier:ClassDiagram>

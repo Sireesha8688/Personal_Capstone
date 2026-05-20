@@ -1,0 +1,142 @@
+[{
+  "_id": {
+    "$oid": "68793fed3e994f1ed3ce17ab"
+  },
+  "name": "Essential Health Shield",
+  "description": "A foundational health plan covering common medical needs.",
+  "covers": [
+    "6880b17f80b95c255d4640dd",
+    "6880b17f80b95c255d4640e4"
+  ],
+  "baseSumAssured": 104000,
+  "basePremium": 3250,
+  "administrativeFee": 150,
+  "taxRate": 0.18,
+  "premium": 4012,
+  "sumAssured": 104000,
+  "totalPolicyPremiumFormula": "4012 = (basePremium+administrativeFee)*(1 + 0.18 = 1.18) -> (formula)"
+},
+{
+  "_id": {
+    "$oid": "68793fed3e994f1ed3ce17ac"
+  },
+  "name": "Family Protection Plan",
+  "description": "Comprehensive coverage for the entire family.",
+  "covers": [
+    "6880b17f80b95c255d4640da",
+    "6880b17f80b95c255d4640db",
+    "6880b17f80b95c255d4640df",
+    "6880b17f80b95c255d4640e0"
+  ],
+  "baseSumAssured": 15500,
+  "basePremium": 700,
+  "administrativeFee": 100,
+  "taxRate": 0.18,
+  "premium": 944,
+  "sumAssured": 15500
+},
+{
+  "_id": {
+    "$oid": "68793fed3e994f1ed3ce17ad"
+  },
+  "name": "Maternity & Beyond",
+  "description": "Specialized plan for expecting mothers and new families.",
+  "covers": [
+    "6880b17f80b95c255d4640dc",
+    "6880b17f80b95c255d4640e4",
+    "6880b17f80b95c255d4640e3"
+  ],
+  "baseSumAssured": 54500,
+  "basePremium": 1780,
+  "administrativeFee": 120,
+  "taxRate": 0.18,
+  "premium": 2242,
+  "sumAssured": 54500
+},
+{
+  "_id": {
+    "$oid": "68793fed3e994f1ed3ce17ae"
+  },
+  "name": "Holistic Health Protector",
+  "description": "A health insurance plan focused on preventive care, chronic disease management, and overall wellness support.",
+  "covers": [
+    "6880b17f80b95c255d4640dd",
+    "6880b17f80b95c255d4640de",
+    "6880b17f80b95c255d4640e8"
+  ],
+  "baseSumAssured": 135000,
+  "basePremium": 4350,
+  "administrativeFee": 200,
+  "taxRate": 0.18,
+  "premium": 5369,
+  "sumAssured": 135000
+},
+{
+  "_id": {
+    "$oid": "68793fed3e994f1ed3ce17af"
+  },
+  "name": "Wellness Pro",
+  "description": "Focus on preventive care and overall well-being.",
+  "covers": [
+    "6880b17f80b95c255d4640e0",
+    "6880b17f80b95c255d4640e1",
+    "6880b17f80b95c255d4640e2",
+    "6880b17f80b95c255d4640e6"
+  ],
+  "premium": 530,
+  "sumAssured": 5800
+},
+{
+  "_id": {
+    "$oid": "68793fed3e994f1ed3ce17b0"
+  },
+  "name": "Accident Shield Plus",
+  "description": "Enhanced protection against unexpected accidents.",
+  "covers": [
+    "6880b17f80b95c255d4640da",
+    "6880b17f80b95c255d4640df",
+    "6880b17f80b95c255d4640e3"
+  ],
+  "baseSumAssured": 13500,
+  "basePremium": 580,
+  "administrativeFee": 90,
+  "taxRate": 0.18,
+  "premium": 791,
+  "sumAssured": 13500
+},
+{
+  "_id": {
+    "$oid": "68793fed3e994f1ed3ce17b1"
+  },
+  "name": "Premier Health Plan",
+  "description": "All-encompassing coverage for major medical events.",
+  "covers": [
+    "6880b17f80b95c255d4640dd",
+    "6880b17f80b95c255d4640de",
+    "6880b17f80b95c255d4640e5",
+    "6880b17f80b95c255d4640e7"
+  ],
+  "baseSumAssured": 207000,
+  "basePremium": 6050,
+  "administrativeFee": 250,
+  "taxRate": 0.18,
+  "premium": 7434,
+  "sumAssured": 207000
+},
+{
+  "_id": {
+    "$oid": "68793fed3e994f1ed3ce17b2"
+  },
+  "name": "Basic Hospitalization",
+  "description": "Covers essential hospitalization costs.",
+  "covers": [
+    "6880b17f80b95c255d4640db",
+    "6880b17f80b95c255d4640e3"
+  ],
+  "baseSumAssured": 2000,
+  "basePremium": 130,
+  "administrativeFee": 70,
+  "taxRate": 0.18,
+  "premium": 236,
+  "sumAssured": 2000
+}]

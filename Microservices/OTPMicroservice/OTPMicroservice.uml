@@ -1,0 +1,1101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:UMLLabProfile="http:///schemas/UMLLabProfile/NS/0" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xsi:schemaLocation="http:///schemas/UMLLabProfile/NS/0 pathmap://UMLLAB_PROFILES/UMLLab.profile.uml#UMLLabProfile-Annotation_2-UMLLabProfile">
+  <uml:Model xmi:id="_KTcX4HNbEfCZGI2eLVhxng" name="OTPMicroservice">
+    <eAnnotations xmi:id="_Klme4HNbEfCZGI2eLVhxng" source="http://ns.yatta.de/umllab">
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_Klme4XNbEfCZGI2eLVhxng" source="codegen">
+        <details xmi:id="_Klme4nNbEfCZGI2eLVhxng" key="codegenDirectory" value="/OTPMicroservice/src/main/java"/>
+        <details xmi:id="_Lr4xgHNbEfCZGI2eLVhxng" key="AssociatedSourceCode" value="/OTPMicroservice/src/main/java/training/iqgateway/service/SmsService.java;3516461643/1;/OTPMicroservice/src/main/java/training/iqgateway/config/TwilioConfig.java;1668024179/1;/OTPMicroservice/src/main/java/training/iqgateway/config/WebConfig.java;848837467/1;/OTPMicroservice/src/main/java/training/iqgateway/controller/OtpController.java;953352259/1;/OTPMicroservice/src/main/java/training/iqgateway/entities/UserOtp.java;1704484871/1;/OTPMicroservice/src/main/java/training/iqgateway/repositories/UserOtpRepository.java;1539566294/1;/OTPMicroservice/src/main/java/training/iqgateway/service/OtpService.java;2564783484/1;/OTPMicroservice/src/main/java/training/iqgateway/service/SmsSenderService.java;2012180731/1;/OTPMicroservice/src/main/java/training/iqgateway/OtpMicroserviceApplication.java;1358269992/1;/OTPMicroservice/src/main/java/training/iqgateway/serviceImpl/DummySmsServiceImpl.java;2258894050/1;/OTPMicroservice/src/main/java/training/iqgateway/serviceImpl/OtpServiceImpl.java;4016250765/1;/OTPMicroservice/src/test/java/training/iqgateway/OtpMicroserviceApplicationTests.java;3238220694/1;/OTPMicroservice/src/test/java/training/iqgateway/tests/OtpControllerTest.java;1196739083/1;"/>
+      </contents>
+    </eAnnotations>
+    <elementImport xmi:id="_K_mTQHNbEfCZGI2eLVhxng">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+    </elementImport>
+    <elementImport xmi:id="_K_mTQXNbEfCZGI2eLVhxng">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#byte"/>
+    </elementImport>
+    <elementImport xmi:id="_K_mTQnNbEfCZGI2eLVhxng">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#char"/>
+    </elementImport>
+    <elementImport xmi:id="_K_mTQ3NbEfCZGI2eLVhxng">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#double"/>
+    </elementImport>
+    <elementImport xmi:id="_K_mTRHNbEfCZGI2eLVhxng">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+    </elementImport>
+    <elementImport xmi:id="_K_mTRXNbEfCZGI2eLVhxng">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+    </elementImport>
+    <elementImport xmi:id="_K_m6UHNbEfCZGI2eLVhxng">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#long"/>
+    </elementImport>
+    <elementImport xmi:id="_K_m6UXNbEfCZGI2eLVhxng">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#short"/>
+    </elementImport>
+    <elementImport xmi:id="_K_m6UnNbEfCZGI2eLVhxng">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </elementImport>
+    <packagedElement xmi:type="uml:Package" xmi:id="_K-aAcHNbEfCZGI2eLVhxng" name="training">
+      <packagedElement xmi:type="uml:Package" xmi:id="_K-aAcXNbEfCZGI2eLVhxng" name="iqgateway">
+        <packagedElement xmi:type="uml:Package" xmi:id="_K-bOkHNbEfCZGI2eLVhxng" name="service">
+          <packagedElement xmi:type="uml:Interface" xmi:id="_K_lFIHNbEfCZGI2eLVhxng" name="SmsService">
+            <ownedOperation xmi:id="_K_m6U3NbEfCZGI2eLVhxng" name="sendSms">
+              <ownedParameter xmi:id="_K_m6VHNbEfCZGI2eLVhxng" name="phoneNumber">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_K_m6VXNbEfCZGI2eLVhxng" name="message">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_K_nhYHNbEfCZGI2eLVhxng" direction="return">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+              </ownedParameter>
+            </ownedOperation>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Interface" xmi:id="_K_-GsHNbEfCZGI2eLVhxng" name="OtpService">
+            <ownedOperation xmi:id="_K__U0HNbEfCZGI2eLVhxng" name="generateAndSendOtp" raisedException="_LcUrgXNbEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_K__U0XNbEfCZGI2eLVhxng" name="userId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_K__74HNbEfCZGI2eLVhxng" name="phone">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+            </ownedOperation>
+            <ownedOperation xmi:id="_LAAi8HNbEfCZGI2eLVhxng" name="verifyOtp">
+              <ownedParameter xmi:id="_LAAi8XNbEfCZGI2eLVhxng" name="userId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_LAAi8nNbEfCZGI2eLVhxng" name="phone">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_LAAi83NbEfCZGI2eLVhxng" name="otp">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_LABKAHNbEfCZGI2eLVhxng" direction="return">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+              </ownedParameter>
+            </ownedOperation>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Class" xmi:id="_LABKAXNbEfCZGI2eLVhxng" name="SmsSenderService">
+            <ownedAttribute xmi:id="_LcdOYHNbEfCZGI2eLVhxng" name="fromPhoneNumber" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Lcj8EHNbEfCZGI2eLVhxng" name="sendSms" specification="_LAC_MHNbEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_Lcj8EXNbEfCZGI2eLVhxng" name="toPhoneNumber">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_Lcj8EnNbEfCZGI2eLVhxng" name="messageBody">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_Lcj8E3NbEfCZGI2eLVhxng" direction="return">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+              </ownedParameter>
+              <language>java</language>
+              <body>try {&#xD;
+         Message message = Message.creator(&#xD;
+                 new PhoneNumber(toPhoneNumber),&#xD;
+                 new PhoneNumber(fromPhoneNumber),&#xD;
+                 messageBody)&#xD;
+             .create();&#xD;
+&#xD;
+         System.out.println(&quot;SMS sent, SID: &quot; + message.getSid());&#xD;
+         return true;  // success&#xD;
+     } catch (Exception e) {&#xD;
+         System.err.println(&quot;Failed to send SMS: &quot; + e.getMessage());&#xD;
+         return false; // failure&#xD;
+     }&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedOperation xmi:id="_LAC_MHNbEfCZGI2eLVhxng" name="sendSms" method="_Lcj8EHNbEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_LADmQHNbEfCZGI2eLVhxng" name="toPhoneNumber">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_LADmQXNbEfCZGI2eLVhxng" name="messageBody">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_LADmQnNbEfCZGI2eLVhxng" direction="return">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+              </ownedParameter>
+            </ownedOperation>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_K-guIHNbEfCZGI2eLVhxng" name="config">
+          <packagedElement xmi:type="uml:Class" xmi:id="_K_nhYXNbEfCZGI2eLVhxng" name="TwilioConfig">
+            <ownedAttribute xmi:id="_LcXu0HNbEfCZGI2eLVhxng" name="accountSid" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_LcYV43NbEfCZGI2eLVhxng" name="authToken" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Lchf0HNbEfCZGI2eLVhxng" name="initTwilio" specification="_K_ovgHNbEfCZGI2eLVhxng">
+              <language>java</language>
+              <body>Twilio.init(accountSid, authToken);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedOperation xmi:id="_K_ovgHNbEfCZGI2eLVhxng" name="initTwilio" method="_Lchf0HNbEfCZGI2eLVhxng"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Class" xmi:id="_K_qksHNbEfCZGI2eLVhxng" name="WebConfig">
+            <interfaceRealization xmi:id="_LcK6gHNbEfCZGI2eLVhxng" client="_K_qksHNbEfCZGI2eLVhxng" supplier="_LbrLQXNbEfCZGI2eLVhxng" contract="_LbrLQXNbEfCZGI2eLVhxng"/>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Lchf0XNbEfCZGI2eLVhxng" name="addCorsMappings" specification="_LcLhkHNbEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_LciG4HNbEfCZGI2eLVhxng" name="registry" type="_LbqkMHNbEfCZGI2eLVhxng"/>
+              <language>java</language>
+              <body>registry.addMapping(&quot;/**&quot;)&#xD;
+   .allowedOrigins(&quot;http://localhost:5173&quot;)&#xD;
+   .allowedMethods(&quot;GET&quot;, &quot;POST&quot;, &quot;PUT&quot;, &quot;DELETE&quot;, &quot;OPTIONS&quot;)&#xD;
+   .allowedHeaders(&quot;*&quot;);&#xD;
+  </body>
+            </ownedBehavior>
+            <ownedOperation xmi:id="_LcLhkHNbEfCZGI2eLVhxng" name="addCorsMappings" method="_Lchf0XNbEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_LcLhkXNbEfCZGI2eLVhxng" name="registry" type="_LbqkMHNbEfCZGI2eLVhxng"/>
+            </ownedOperation>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_K-s7YHNbEfCZGI2eLVhxng" name="controller">
+          <packagedElement xmi:type="uml:Class" xmi:id="_K_tA8HNbEfCZGI2eLVhxng" name="OtpController">
+            <ownedAttribute xmi:id="_LcY883NbEfCZGI2eLVhxng" name="otpService" visibility="private" type="_K_-GsHNbEfCZGI2eLVhxng" association="_LctGAHNbEfCZGI2eLVhxng"/>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_LciG4XNbEfCZGI2eLVhxng" name="sendOtp" specification="_LcMvsHNbEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_LciG4nNbEfCZGI2eLVhxng" name="request" type="_LbryUHNbEfCZGI2eLVhxng"/>
+              <ownedParameter xmi:id="_LciG43NbEfCZGI2eLVhxng" type="_LbtAcHNbEfCZGI2eLVhxng" direction="return"/>
+              <language>java</language>
+              <body>String userId = request.get(&quot;userId&quot;);&#xD;
+     String phone = request.get(&quot;phone&quot;);&#xD;
+&#xD;
+     if (userId == null || phone == null || phone.isBlank()) {&#xD;
+         return ResponseEntity.badRequest().body(&quot;userId and phone are required&quot;);&#xD;
+     }&#xD;
+     try {&#xD;
+         otpService.generateAndSendOtp(userId, phone);&#xD;
+         return ResponseEntity.ok(&quot;OTP sent successfully&quot;);&#xD;
+     } catch (Exception e) {&#xD;
+         return ResponseEntity.status(500).body(&quot;Failed to send OTP&quot;);&#xD;
+     }&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Lcit8HNbEfCZGI2eLVhxng" name="verifyOtp" specification="_LcPL8XNbEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_Lcit8XNbEfCZGI2eLVhxng" name="request" type="_LbryUHNbEfCZGI2eLVhxng"/>
+              <ownedParameter xmi:id="_Lcit8nNbEfCZGI2eLVhxng" type="_LbtAcHNbEfCZGI2eLVhxng" direction="return"/>
+              <language>java</language>
+              <body>String userId = request.get(&quot;userId&quot;);&#xD;
+     String phone = request.get(&quot;phone&quot;);&#xD;
+     String otp = request.get(&quot;otp&quot;);&#xD;
+&#xD;
+     if (userId == null || phone == null || otp == null ) {&#xD;
+         return ResponseEntity.badRequest().body(&quot;userId, phone, and otp are required&quot;);&#xD;
+     }&#xD;
+&#xD;
+     boolean valid = otpService.verifyOtp(userId, phone, otp);&#xD;
+     if (valid) {&#xD;
+         return ResponseEntity.ok(&quot;OTP verified&quot;);&#xD;
+     } else {&#xD;
+         return ResponseEntity.status(401).body(&quot;Invalid or expired OTP&quot;);&#xD;
+     }&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedOperation xmi:id="_LcMvsHNbEfCZGI2eLVhxng" name="sendOtp" method="_LciG4XNbEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_LcMvsXNbEfCZGI2eLVhxng" name="request" type="_LbryUHNbEfCZGI2eLVhxng"/>
+              <ownedParameter xmi:id="_LcNWwXNbEfCZGI2eLVhxng" type="_LbtAcHNbEfCZGI2eLVhxng" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_LcPL8XNbEfCZGI2eLVhxng" name="verifyOtp" method="_Lcit8HNbEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_LcPL8nNbEfCZGI2eLVhxng" name="request" type="_LbryUHNbEfCZGI2eLVhxng"/>
+              <ownedParameter xmi:id="_LcQaEHNbEfCZGI2eLVhxng" type="_LbtAcHNbEfCZGI2eLVhxng" direction="return"/>
+            </ownedOperation>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_LctGAHNbEfCZGI2eLVhxng" name="" memberEnd="_LctGAXNbEfCZGI2eLVhxng _LcY883NbEfCZGI2eLVhxng">
+            <ownedEnd xmi:id="_LctGAXNbEfCZGI2eLVhxng" name="" type="_K_tA8HNbEfCZGI2eLVhxng" association="_LctGAHNbEfCZGI2eLVhxng"/>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_K-3TcHNbEfCZGI2eLVhxng" name="entities">
+          <packagedElement xmi:type="uml:Class" xmi:id="_K_xSYHNbEfCZGI2eLVhxng" name="UserOtp">
+            <ownedAttribute xmi:id="_LcZkAnNbEfCZGI2eLVhxng" name="id" visibility="private" type="_LbvcsHNbEfCZGI2eLVhxng" association="_LcttEXNbEfCZGI2eLVhxng"/>
+            <ownedAttribute xmi:id="_LcaLEnNbEfCZGI2eLVhxng" name="userId" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_LcayIHNbEfCZGI2eLVhxng" name="phone" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_LcayIXNbEfCZGI2eLVhxng" name="otp" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_LcbZMHNbEfCZGI2eLVhxng" name="createdAt" visibility="private" type="_LbygAXNbEfCZGI2eLVhxng" association="_LcuUIXNbEfCZGI2eLVhxng">
+              <defaultValue xmi:type="uml:LiteralString" xmi:id="_LcbZMXNbEfCZGI2eLVhxng" value="Instant.now()"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_LccAQXNbEfCZGI2eLVhxng" name="expiresAt" visibility="private" type="_LbygAXNbEfCZGI2eLVhxng" association="_Lcu7MXNbEfCZGI2eLVhxng"/>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Lcit83NbEfCZGI2eLVhxng" name="UserOtp" specification="_LcSPQHNbEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_Lcit9HNbEfCZGI2eLVhxng" name="userId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_Lcit9XNbEfCZGI2eLVhxng" name="phone">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_Lcit9nNbEfCZGI2eLVhxng" name="otp">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_Lcit93NbEfCZGI2eLVhxng" name="expiresAt" type="_LbygAXNbEfCZGI2eLVhxng"/>
+              <ownedParameter xmi:id="_Lcit-HNbEfCZGI2eLVhxng" type="_K_xSYHNbEfCZGI2eLVhxng" direction="return"/>
+              <language>java</language>
+              <body>this.userId = userId;&#xD;
+     this.phone = phone;&#xD;
+     this.otp = otp;&#xD;
+     this.expiresAt = expiresAt;&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_LcjVAHNbEfCZGI2eLVhxng" name="get_id_asString" specification="_K_0VsHNbEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_LcjVAXNbEfCZGI2eLVhxng" direction="return">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <language>java</language>
+              <body>return id != null ? id.toHexString() : null;&#xD;
+	</body>
+            </ownedBehavior>
+            <ownedOperation xmi:id="_K_0VsHNbEfCZGI2eLVhxng" name="get_id_asString" method="_LcjVAHNbEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_K_0VsXNbEfCZGI2eLVhxng" direction="return">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+            </ownedOperation>
+            <ownedOperation xmi:id="_LcSPQHNbEfCZGI2eLVhxng" name="UserOtp" method="_Lcit83NbEfCZGI2eLVhxng">
+              <eAnnotations xmi:id="_LcSPRXNbEfCZGI2eLVhxng" source="http://www.eclipse.org/uml2/2.0.0/UML">
+                <details xmi:id="_LcS2UHNbEfCZGI2eLVhxng" key="create"/>
+              </eAnnotations>
+              <ownedParameter xmi:id="_LcSPQXNbEfCZGI2eLVhxng" name="userId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_LcSPQnNbEfCZGI2eLVhxng" name="phone">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_LcSPQ3NbEfCZGI2eLVhxng" name="otp">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_LcSPRHNbEfCZGI2eLVhxng" name="expiresAt" type="_LbygAXNbEfCZGI2eLVhxng"/>
+              <ownedParameter xmi:id="_LcS2UXNbEfCZGI2eLVhxng" type="_K_xSYHNbEfCZGI2eLVhxng" direction="return"/>
+            </ownedOperation>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_LcttEXNbEfCZGI2eLVhxng" name="" memberEnd="_LcttEnNbEfCZGI2eLVhxng _LcZkAnNbEfCZGI2eLVhxng">
+            <ownedEnd xmi:id="_LcttEnNbEfCZGI2eLVhxng" name="" type="_K_xSYHNbEfCZGI2eLVhxng" association="_LcttEXNbEfCZGI2eLVhxng"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_LcuUIXNbEfCZGI2eLVhxng" name="" memberEnd="_LcuUInNbEfCZGI2eLVhxng _LcbZMHNbEfCZGI2eLVhxng">
+            <ownedEnd xmi:id="_LcuUInNbEfCZGI2eLVhxng" name="" type="_K_xSYHNbEfCZGI2eLVhxng" association="_LcuUIXNbEfCZGI2eLVhxng"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_Lcu7MXNbEfCZGI2eLVhxng" name="" memberEnd="_Lcu7MnNbEfCZGI2eLVhxng _LccAQXNbEfCZGI2eLVhxng">
+            <ownedEnd xmi:id="_Lcu7MnNbEfCZGI2eLVhxng" name="" type="_K_xSYHNbEfCZGI2eLVhxng" association="_Lcu7MXNbEfCZGI2eLVhxng"/>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_K--BIHNbEfCZGI2eLVhxng" name="repositories">
+          <packagedElement xmi:type="uml:Interface" xmi:id="_K_4nIHNbEfCZGI2eLVhxng" name="UserOtpRepository">
+            <generalization xmi:id="_LcTdYHNbEfCZGI2eLVhxng" general="_Lb2KYXNbEfCZGI2eLVhxng"/>
+            <ownedOperation xmi:id="_K_51QHNbEfCZGI2eLVhxng" name="findByUserIdAndPhoneAndOtp">
+              <ownedParameter xmi:id="_K_51QXNbEfCZGI2eLVhxng" name="userId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_K_6cUHNbEfCZGI2eLVhxng" name="phone">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_K_6cUXNbEfCZGI2eLVhxng" name="otp">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_LcUEcXNbEfCZGI2eLVhxng" type="_Lb1jUHNbEfCZGI2eLVhxng" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_K_8RgHNbEfCZGI2eLVhxng" name="deleteByUserIdAndPhone">
+              <ownedParameter xmi:id="_K_8RgXNbEfCZGI2eLVhxng" name="userId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_K_8RgnNbEfCZGI2eLVhxng" name="phone">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+            </ownedOperation>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_K_F88HNbEfCZGI2eLVhxng" name="serviceImpl">
+          <packagedElement xmi:type="uml:Class" xmi:id="_LAHQoHNbEfCZGI2eLVhxng" name="DummySmsServiceImpl">
+            <ownedAttribute xmi:id="_LcdOZHNbEfCZGI2eLVhxng" name="logger" visibility="private" isLeaf="true" isStatic="true" type="_Lb8RAHNbEfCZGI2eLVhxng" isReadOnly="true" association="_LcviQXNbEfCZGI2eLVhxng">
+              <defaultValue xmi:type="uml:LiteralString" xmi:id="_Lcd1cHNbEfCZGI2eLVhxng" value="LoggerFactory.getLogger(DummySmsServiceImpl.class)"/>
+            </ownedAttribute>
+            <interfaceRealization xmi:id="_Lb9fIXNbEfCZGI2eLVhxng" client="_LAHQoHNbEfCZGI2eLVhxng" supplier="_K_lFIHNbEfCZGI2eLVhxng" contract="_K_lFIHNbEfCZGI2eLVhxng"/>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_LckjIHNbEfCZGI2eLVhxng" name="sendSms" specification="_LAIewHNbEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_LckjIXNbEfCZGI2eLVhxng" name="phoneNumber">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_LckjInNbEfCZGI2eLVhxng" name="message">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_LckjI3NbEfCZGI2eLVhxng" direction="return">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+              </ownedParameter>
+              <language>java</language>
+              <body>logger.info(&quot;Sending SMS to {}: {}&quot;, phoneNumber, message);&#xD;
+     return true; // simulate success&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedOperation xmi:id="_LAIewHNbEfCZGI2eLVhxng" name="sendSms" method="_LckjIHNbEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_LAIewXNbEfCZGI2eLVhxng" name="phoneNumber">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_LAJF0HNbEfCZGI2eLVhxng" name="message">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_LAJF0XNbEfCZGI2eLVhxng" direction="return">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+              </ownedParameter>
+            </ownedOperation>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Class" xmi:id="_LAK7AHNbEfCZGI2eLVhxng" name="OtpServiceImpl">
+            <ownedAttribute xmi:id="_Lcd1cnNbEfCZGI2eLVhxng" name="OTP_EXPIRY_MINUTES" visibility="private" isLeaf="true" isStatic="true" isReadOnly="true">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+              <defaultValue xmi:type="uml:LiteralString" xmi:id="_Lcd1c3NbEfCZGI2eLVhxng" value="5"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_LcecgXNbEfCZGI2eLVhxng" name="userOtpRepository" visibility="private" type="_K_4nIHNbEfCZGI2eLVhxng" association="_LcwJUXNbEfCZGI2eLVhxng"/>
+            <ownedAttribute xmi:id="_LcechHNbEfCZGI2eLVhxng" name="smsSenderService" visibility="private" type="_LABKAXNbEfCZGI2eLVhxng" association="_LcwJVHNbEfCZGI2eLVhxng"/>
+            <interfaceRealization xmi:id="_Lb_UUXNbEfCZGI2eLVhxng" client="_LAK7AHNbEfCZGI2eLVhxng" supplier="_K_-GsHNbEfCZGI2eLVhxng" contract="_K_-GsHNbEfCZGI2eLVhxng"/>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_LckjJHNbEfCZGI2eLVhxng" name="generateOtp" specification="_LAMJIHNbEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_LckjJXNbEfCZGI2eLVhxng" direction="return">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <language>java</language>
+              <body>int otp = (int) (Math.random() * 9000) + 1000;&#xD;
+     return String.valueOf(otp);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_LckjJnNbEfCZGI2eLVhxng" name="generateAndSendOtp" specification="_LAMwMnNbEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_LckjJ3NbEfCZGI2eLVhxng" name="userId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_LckjKHNbEfCZGI2eLVhxng" name="phone">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <language>java</language>
+              <body>String otp = generateOtp();&#xD;
+&#xD;
+     Instant now = Instant.now();&#xD;
+     Instant expiry = now.plus(OTP_EXPIRY_MINUTES, ChronoUnit.MINUTES);&#xD;
+&#xD;
+     // Remove any existing OTP for the user and phone&#xD;
+     userOtpRepository.deleteByUserIdAndPhone(userId, phone);&#xD;
+&#xD;
+     // Save new OTP with expiry&#xD;
+     UserOtp userOtp = new UserOtp(userId, phone, otp, expiry);&#xD;
+     userOtpRepository.save(userOtp);&#xD;
+&#xD;
+     // Construct SMS message&#xD;
+     String message = &quot;Your OTP code is: &quot; + otp + &quot;. It is valid for &quot; + OTP_EXPIRY_MINUTES + &quot; minutes.&quot;;&#xD;
+&#xD;
+     // Send SMS and check result (assumes sendSms returns boolean)&#xD;
+     boolean smsSent = smsSenderService.sendSms(phone, message);&#xD;
+     if (!smsSent) {&#xD;
+         // Optionally remove OTP record on failure to send SMS&#xD;
+         userOtpRepository.delete(userOtp);&#xD;
+         throw new Exception(&quot;Failed to send OTP SMS&quot;);&#xD;
+     }&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_LckjKXNbEfCZGI2eLVhxng" name="verifyOtp" specification="_LAOlYHNbEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_LckjKnNbEfCZGI2eLVhxng" name="userId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_LckjK3NbEfCZGI2eLVhxng" name="phone">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_LckjLHNbEfCZGI2eLVhxng" name="otp">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_LckjLXNbEfCZGI2eLVhxng" direction="return">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+              </ownedParameter>
+              <language>java</language>
+              <body>Optional&lt;UserOtp> userOtpOpt = userOtpRepository.findByUserIdAndPhoneAndOtp(userId, phone, otp);&#xD;
+     if (userOtpOpt.isEmpty()) {&#xD;
+         return false; // No match found&#xD;
+     }&#xD;
+&#xD;
+     UserOtp userOtp = userOtpOpt.get();&#xD;
+&#xD;
+     // Check if OTP expired&#xD;
+     if (userOtp.getExpiresAt().isBefore(Instant.now())) {&#xD;
+         // OTP expired - delete from DB&#xD;
+         userOtpRepository.delete(userOtp);&#xD;
+         return false;&#xD;
+     }&#xD;
+&#xD;
+     // OTP is valid, remove it to prevent reuse&#xD;
+     userOtpRepository.delete(userOtp);&#xD;
+     return true;&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedOperation xmi:id="_LAMJIHNbEfCZGI2eLVhxng" name="generateOtp" visibility="private" method="_LckjJHNbEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_LAMwMHNbEfCZGI2eLVhxng" direction="return">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+            </ownedOperation>
+            <ownedOperation xmi:id="_LAMwMnNbEfCZGI2eLVhxng" name="generateAndSendOtp" method="_LckjJnNbEfCZGI2eLVhxng" raisedException="_LcUrgXNbEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_LAMwM3NbEfCZGI2eLVhxng" name="userId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_LAMwNHNbEfCZGI2eLVhxng" name="phone">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+            </ownedOperation>
+            <ownedOperation xmi:id="_LAOlYHNbEfCZGI2eLVhxng" name="verifyOtp" method="_LckjKXNbEfCZGI2eLVhxng">
+              <ownedParameter xmi:id="_LAOlYXNbEfCZGI2eLVhxng" name="userId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_LAOlYnNbEfCZGI2eLVhxng" name="phone">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_LAOlY3NbEfCZGI2eLVhxng" name="otp">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_LAPMcHNbEfCZGI2eLVhxng" direction="return">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+              </ownedParameter>
+            </ownedOperation>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_LcviQXNbEfCZGI2eLVhxng" name="" memberEnd="_LcviQnNbEfCZGI2eLVhxng _LcdOZHNbEfCZGI2eLVhxng">
+            <ownedEnd xmi:id="_LcviQnNbEfCZGI2eLVhxng" name="" type="_LAHQoHNbEfCZGI2eLVhxng" association="_LcviQXNbEfCZGI2eLVhxng"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_LcwJUXNbEfCZGI2eLVhxng" name="" memberEnd="_LcwJUnNbEfCZGI2eLVhxng _LcecgXNbEfCZGI2eLVhxng">
+            <ownedEnd xmi:id="_LcwJUnNbEfCZGI2eLVhxng" name="" type="_LAK7AHNbEfCZGI2eLVhxng" association="_LcwJUXNbEfCZGI2eLVhxng"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_LcwJVHNbEfCZGI2eLVhxng" name="" memberEnd="_LcwwYHNbEfCZGI2eLVhxng _LcechHNbEfCZGI2eLVhxng">
+            <ownedEnd xmi:id="_LcwwYHNbEfCZGI2eLVhxng" name="" type="_LAK7AHNbEfCZGI2eLVhxng" association="_LcwJVHNbEfCZGI2eLVhxng"/>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_K_V0kHNbEfCZGI2eLVhxng" name="tests">
+          <packagedElement xmi:type="uml:Class" xmi:id="_LAVTEXNbEfCZGI2eLVhxng" name="OtpControllerTest">
+            <eAnnotations xmi:id="_LAV6IHNbEfCZGI2eLVhxng" source="http://ns.yatta.de/umllab">
+              <contents xmi:type="ecore:EAnnotation" xmi:id="_LAV6IXNbEfCZGI2eLVhxng" source="codegen">
+                <details xmi:id="_LAV6InNbEfCZGI2eLVhxng" key="codegenDirectory" value="/OTPMicroservice/src/test/java"/>
+              </contents>
+            </eAnnotations>
+            <ownedAttribute xmi:id="_LcfDknNbEfCZGI2eLVhxng" name="mockMvc" visibility="private" type="_LcEM0HNbEfCZGI2eLVhxng" association="_LcwwYnNbEfCZGI2eLVhxng"/>
+            <ownedAttribute xmi:id="_LcfqonNbEfCZGI2eLVhxng" name="otpService" visibility="private" type="_K_-GsHNbEfCZGI2eLVhxng" association="_LcxXcXNbEfCZGI2eLVhxng"/>
+            <ownedAttribute xmi:id="_LcgRsHNbEfCZGI2eLVhxng" name="mapper" visibility="private" type="_LcEM0nNbEfCZGI2eLVhxng" association="_Lcx-gXNbEfCZGI2eLVhxng"/>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_LckjLnNbEfCZGI2eLVhxng" name="setup" specification="_LAXIQHNbEfCZGI2eLVhxng">
+              <language>java</language>
+              <body>mapper = new ObjectMapper();&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_LclKMHNbEfCZGI2eLVhxng" name="sendOtp_success" specification="_LAXvUHNbEfCZGI2eLVhxng">
+              <language>java</language>
+              <body>Map&lt;String, String> request = Map.of(&#xD;
+         &quot;userId&quot;, &quot;user123&quot;,&#xD;
+         &quot;phone&quot;, &quot;9999999999&quot;&#xD;
+     );&#xD;
+&#xD;
+     // No exception expected from otpService&#xD;
+     mockMvc.perform(post(&quot;/otp/send&quot;)&#xD;
+             .contentType(MediaType.APPLICATION_JSON)&#xD;
+             .content(mapper.writeValueAsString(request)))&#xD;
+             .andExpect(status().isOk())&#xD;
+             .andExpect(content().string(&quot;OTP sent successfully&quot;));&#xD;
+&#xD;
+     verify(otpService).generateAndSendOtp(&quot;user123&quot;, &quot;9999999999&quot;);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_LclKMXNbEfCZGI2eLVhxng" name="sendOtp_missingUserId" specification="_LAYWYHNbEfCZGI2eLVhxng">
+              <language>java</language>
+              <body>Map&lt;String, String> request = Map.of(&#xD;
+         &quot;phone&quot;, &quot;9999999999&quot;&#xD;
+     );&#xD;
+&#xD;
+     mockMvc.perform(post(&quot;/otp/send&quot;)&#xD;
+             .contentType(MediaType.APPLICATION_JSON)&#xD;
+             .content(mapper.writeValueAsString(request)))&#xD;
+             .andExpect(status().isBadRequest())&#xD;
+             .andExpect(content().string(&quot;userId and phone are required&quot;));&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_LclKMnNbEfCZGI2eLVhxng" name="sendOtp_missingPhone" specification="_LAY9cnNbEfCZGI2eLVhxng">
+              <language>java</language>
+              <body>Map&lt;String, String> request = Map.of(&#xD;
+         &quot;userId&quot;, &quot;user123&quot;&#xD;
+     );&#xD;
+&#xD;
+     mockMvc.perform(post(&quot;/otp/send&quot;)&#xD;
+             .contentType(MediaType.APPLICATION_JSON)&#xD;
+             .content(mapper.writeValueAsString(request)))&#xD;
+             .andExpect(status().isBadRequest())&#xD;
+             .andExpect(content().string(&quot;userId and phone are required&quot;));&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_LclKM3NbEfCZGI2eLVhxng" name="sendOtp_emptyPhone" specification="_LAaLknNbEfCZGI2eLVhxng">
+              <language>java</language>
+              <body>Map&lt;String, String> request = Map.of(&#xD;
+         &quot;userId&quot;, &quot;user123&quot;,&#xD;
+         &quot;phone&quot;, &quot;  &quot;&#xD;
+     );&#xD;
+&#xD;
+     mockMvc.perform(post(&quot;/otp/send&quot;)&#xD;
+             .contentType(MediaType.APPLICATION_JSON)&#xD;
+             .content(mapper.writeValueAsString(request)))&#xD;
+             .andExpect(status().isBadRequest())&#xD;
+             .andExpect(content().string(&quot;userId and phone are required&quot;));&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_LclKNHNbEfCZGI2eLVhxng" name="sendOtp_serviceThrowsException" specification="_LAbZsHNbEfCZGI2eLVhxng">
+              <language>java</language>
+              <body>Map&lt;String, String> request = Map.of(&#xD;
+         &quot;userId&quot;, &quot;user123&quot;,&#xD;
+         &quot;phone&quot;, &quot;9999999999&quot;&#xD;
+     );&#xD;
+&#xD;
+     doThrow(new RuntimeException(&quot;Service error&quot;)).when(otpService).generateAndSendOtp(&quot;user123&quot;, &quot;9999999999&quot;);&#xD;
+&#xD;
+     mockMvc.perform(post(&quot;/otp/send&quot;)&#xD;
+             .contentType(MediaType.APPLICATION_JSON)&#xD;
+             .content(mapper.writeValueAsString(request)))&#xD;
+             .andExpect(status().isInternalServerError())&#xD;
+             .andExpect(content().string(&quot;Failed to send OTP&quot;));&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_LclKNXNbEfCZGI2eLVhxng" name="verifyOtp_success" specification="_LAcAwnNbEfCZGI2eLVhxng">
+              <language>java</language>
+              <body>Map&lt;String, String> request = Map.of(&#xD;
+         &quot;userId&quot;, &quot;user123&quot;,&#xD;
+         &quot;phone&quot;, &quot;9999999999&quot;,&#xD;
+         &quot;otp&quot;, &quot;1234&quot;&#xD;
+     );&#xD;
+&#xD;
+     when(otpService.verifyOtp(&quot;user123&quot;, &quot;9999999999&quot;, &quot;1234&quot;)).thenReturn(true);&#xD;
+&#xD;
+     mockMvc.perform(post(&quot;/otp/verify&quot;)&#xD;
+             .contentType(MediaType.APPLICATION_JSON)&#xD;
+             .content(mapper.writeValueAsString(request)))&#xD;
+             .andExpect(status().isOk())&#xD;
+             .andExpect(content().string(&quot;OTP verified&quot;));&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_LclKNnNbEfCZGI2eLVhxng" name="verifyOtp_missingUserId" specification="_LAdO4HNbEfCZGI2eLVhxng">
+              <language>java</language>
+              <body>Map&lt;String, String> request = Map.of(&#xD;
+         &quot;phone&quot;, &quot;9999999999&quot;,&#xD;
+         &quot;otp&quot;, &quot;1234&quot;&#xD;
+     );&#xD;
+&#xD;
+     mockMvc.perform(post(&quot;/otp/verify&quot;)&#xD;
+             .contentType(MediaType.APPLICATION_JSON)&#xD;
+             .content(mapper.writeValueAsString(request)))&#xD;
+             .andExpect(status().isBadRequest())&#xD;
+             .andExpect(content().string(&quot;userId, phone, and otp are required&quot;));&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_LclKN3NbEfCZGI2eLVhxng" name="verifyOtp_missingPhone" specification="_LAd18nNbEfCZGI2eLVhxng">
+              <language>java</language>
+              <body>Map&lt;String, String> request = Map.of(&#xD;
+         &quot;userId&quot;, &quot;user123&quot;,&#xD;
+         &quot;otp&quot;, &quot;1234&quot;&#xD;
+     );&#xD;
+&#xD;
+     mockMvc.perform(post(&quot;/otp/verify&quot;)&#xD;
+             .contentType(MediaType.APPLICATION_JSON)&#xD;
+             .content(mapper.writeValueAsString(request)))&#xD;
+             .andExpect(status().isBadRequest())&#xD;
+             .andExpect(content().string(&quot;userId, phone, and otp are required&quot;));&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_LclKOHNbEfCZGI2eLVhxng" name="verifyOtp_missingOtp" specification="_LAfEEHNbEfCZGI2eLVhxng">
+              <language>java</language>
+              <body>Map&lt;String, String> request = Map.of(&#xD;
+         &quot;userId&quot;, &quot;user123&quot;,&#xD;
+         &quot;phone&quot;, &quot;9999999999&quot;&#xD;
+     );&#xD;
+&#xD;
+     mockMvc.perform(post(&quot;/otp/verify&quot;)&#xD;
+             .contentType(MediaType.APPLICATION_JSON)&#xD;
+             .content(mapper.writeValueAsString(request)))&#xD;
+             .andExpect(status().isBadRequest())&#xD;
+             .andExpect(content().string(&quot;userId, phone, and otp are required&quot;));&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_LclKOXNbEfCZGI2eLVhxng" name="verifyOtp_invalidOtp" specification="_LAgSMHNbEfCZGI2eLVhxng">
+              <language>java</language>
+              <body>Map&lt;String, String> request = Map.of(&#xD;
+         &quot;userId&quot;, &quot;user123&quot;,&#xD;
+         &quot;phone&quot;, &quot;9999999999&quot;,&#xD;
+         &quot;otp&quot;, &quot;0000&quot;&#xD;
+     );&#xD;
+&#xD;
+     when(otpService.verifyOtp(&quot;user123&quot;, &quot;9999999999&quot;, &quot;0000&quot;)).thenReturn(false);&#xD;
+&#xD;
+     mockMvc.perform(post(&quot;/otp/verify&quot;)&#xD;
+             .contentType(MediaType.APPLICATION_JSON)&#xD;
+             .content(mapper.writeValueAsString(request)))&#xD;
+             .andExpect(status().isUnauthorized())&#xD;
+             .andExpect(content().string(&quot;Invalid or expired OTP&quot;));&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedOperation xmi:id="_LAXIQHNbEfCZGI2eLVhxng" name="setup" visibility="package" method="_LckjLnNbEfCZGI2eLVhxng"/>
+            <ownedOperation xmi:id="_LAXvUHNbEfCZGI2eLVhxng" name="sendOtp_success" visibility="package" method="_LclKMHNbEfCZGI2eLVhxng" raisedException="_LcUrgXNbEfCZGI2eLVhxng"/>
+            <ownedOperation xmi:id="_LAYWYHNbEfCZGI2eLVhxng" name="sendOtp_missingUserId" visibility="package" method="_LclKMXNbEfCZGI2eLVhxng" raisedException="_LcUrgXNbEfCZGI2eLVhxng"/>
+            <ownedOperation xmi:id="_LAY9cnNbEfCZGI2eLVhxng" name="sendOtp_missingPhone" visibility="package" method="_LclKMnNbEfCZGI2eLVhxng" raisedException="_LcUrgXNbEfCZGI2eLVhxng"/>
+            <ownedOperation xmi:id="_LAaLknNbEfCZGI2eLVhxng" name="sendOtp_emptyPhone" visibility="package" method="_LclKM3NbEfCZGI2eLVhxng" raisedException="_LcUrgXNbEfCZGI2eLVhxng"/>
+            <ownedOperation xmi:id="_LAbZsHNbEfCZGI2eLVhxng" name="sendOtp_serviceThrowsException" visibility="package" method="_LclKNHNbEfCZGI2eLVhxng" raisedException="_LcUrgXNbEfCZGI2eLVhxng"/>
+            <ownedOperation xmi:id="_LAcAwnNbEfCZGI2eLVhxng" name="verifyOtp_success" visibility="package" method="_LclKNXNbEfCZGI2eLVhxng" raisedException="_LcUrgXNbEfCZGI2eLVhxng"/>
+            <ownedOperation xmi:id="_LAdO4HNbEfCZGI2eLVhxng" name="verifyOtp_missingUserId" visibility="package" method="_LclKNnNbEfCZGI2eLVhxng" raisedException="_LcUrgXNbEfCZGI2eLVhxng"/>
+            <ownedOperation xmi:id="_LAd18nNbEfCZGI2eLVhxng" name="verifyOtp_missingPhone" visibility="package" method="_LclKN3NbEfCZGI2eLVhxng" raisedException="_LcUrgXNbEfCZGI2eLVhxng"/>
+            <ownedOperation xmi:id="_LAfEEHNbEfCZGI2eLVhxng" name="verifyOtp_missingOtp" visibility="package" method="_LclKOHNbEfCZGI2eLVhxng" raisedException="_LcUrgXNbEfCZGI2eLVhxng"/>
+            <ownedOperation xmi:id="_LAgSMHNbEfCZGI2eLVhxng" name="verifyOtp_invalidOtp" visibility="package" method="_LclKOXNbEfCZGI2eLVhxng" raisedException="_LcUrgXNbEfCZGI2eLVhxng"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_LcwwYnNbEfCZGI2eLVhxng" name="" memberEnd="_LcwwY3NbEfCZGI2eLVhxng _LcfDknNbEfCZGI2eLVhxng">
+            <ownedEnd xmi:id="_LcwwY3NbEfCZGI2eLVhxng" name="" type="_LAVTEXNbEfCZGI2eLVhxng" association="_LcwwYnNbEfCZGI2eLVhxng"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_LcxXcXNbEfCZGI2eLVhxng" name="" memberEnd="_LcxXcnNbEfCZGI2eLVhxng _LcfqonNbEfCZGI2eLVhxng">
+            <ownedEnd xmi:id="_LcxXcnNbEfCZGI2eLVhxng" name="" type="_LAVTEXNbEfCZGI2eLVhxng" association="_LcxXcXNbEfCZGI2eLVhxng"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_Lcx-gXNbEfCZGI2eLVhxng" name="" memberEnd="_Lcx-gnNbEfCZGI2eLVhxng _LcgRsHNbEfCZGI2eLVhxng">
+            <ownedEnd xmi:id="_Lcx-gnNbEfCZGI2eLVhxng" name="" type="_LAVTEXNbEfCZGI2eLVhxng" association="_Lcx-gXNbEfCZGI2eLVhxng"/>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="_LAE0YHNbEfCZGI2eLVhxng" name="OtpMicroserviceApplication">
+          <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_Lcj8FHNbEfCZGI2eLVhxng" name="main" specification="_LAFbcXNbEfCZGI2eLVhxng">
+            <ownedParameter xmi:id="_Lcj8FXNbEfCZGI2eLVhxng" name="args">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_Lcj8FnNbEfCZGI2eLVhxng" value="*"/>
+            </ownedParameter>
+            <language>java</language>
+            <body>SpringApplication.run(OtpMicroserviceApplication.class, args);
+	</body>
+          </ownedBehavior>
+          <ownedOperation xmi:id="_LAFbcXNbEfCZGI2eLVhxng" name="main" isStatic="true" method="_Lcj8FHNbEfCZGI2eLVhxng">
+            <ownedParameter xmi:id="_LAGCgHNbEfCZGI2eLVhxng" name="args">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_LAGCgnNbEfCZGI2eLVhxng" value="*"/>
+            </ownedParameter>
+          </ownedOperation>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="_LAS20HNbEfCZGI2eLVhxng" name="OtpMicroserviceApplicationTests" visibility="package">
+          <eAnnotations xmi:id="_LATd4HNbEfCZGI2eLVhxng" source="http://ns.yatta.de/umllab">
+            <contents xmi:type="ecore:EAnnotation" xmi:id="_LATd4XNbEfCZGI2eLVhxng" source="codegen">
+              <details xmi:id="_LATd4nNbEfCZGI2eLVhxng" key="codegenDirectory" value="/OTPMicroservice/src/test/java"/>
+            </contents>
+          </eAnnotations>
+          <ownedOperation xmi:id="_LAUE8HNbEfCZGI2eLVhxng" name="contextLoads" visibility="package"/>
+        </packagedElement>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_K-dDwHNbEfCZGI2eLVhxng" name="com">
+      <packagedElement xmi:type="uml:Package" xmi:id="_K-dDwXNbEfCZGI2eLVhxng" name="twilio">
+        <packagedElement xmi:type="uml:Package" xmi:id="_K_BrgHNbEfCZGI2eLVhxng" name="rest">
+          <packagedElement xmi:type="uml:Package" xmi:id="_K_BrgXNbEfCZGI2eLVhxng" name="api">
+            <packagedElement xmi:type="uml:Package" xmi:id="_K_BrgnNbEfCZGI2eLVhxng" name="v2010">
+              <packagedElement xmi:type="uml:Package" xmi:id="_K_Brg3NbEfCZGI2eLVhxng" name="account">
+                <packagedElement xmi:type="uml:Class" xmi:id="_Lb3_kHNbEfCZGI2eLVhxng" name="Message"/>
+              </packagedElement>
+            </packagedElement>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_K_BrhHNbEfCZGI2eLVhxng" name="type">
+          <packagedElement xmi:type="uml:Class" xmi:id="_Lb4moXNbEfCZGI2eLVhxng" name="PhoneNumber"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="_LblrsHNbEfCZGI2eLVhxng" name="Twilio"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_K-xM0HNbEfCZGI2eLVhxng" name="fasterxml">
+        <packagedElement xmi:type="uml:Package" xmi:id="_K-xM0XNbEfCZGI2eLVhxng" name="jackson">
+          <packagedElement xmi:type="uml:Package" xmi:id="_K-xM0nNbEfCZGI2eLVhxng" name="annotation">
+            <packagedElement xmi:type="uml:Interface" xmi:id="_LbxR43NbEfCZGI2eLVhxng" name="JsonProperty"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Package" xmi:id="_K_RjInNbEfCZGI2eLVhxng" name="databind">
+            <packagedElement xmi:type="uml:Class" xmi:id="_LcEM0nNbEfCZGI2eLVhxng" name="ObjectMapper"/>
+          </packagedElement>
+        </packagedElement>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_K-dDwnNbEfCZGI2eLVhxng" name="jakarta">
+      <packagedElement xmi:type="uml:Package" xmi:id="_K-dDw3NbEfCZGI2eLVhxng" name="annotation">
+        <packagedElement xmi:type="uml:Interface" xmi:id="_LboH8HNbEfCZGI2eLVhxng" name="PostConstruct"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_K-dDxHNbEfCZGI2eLVhxng" name="org">
+      <packagedElement xmi:type="uml:Package" xmi:id="_K-dq0HNbEfCZGI2eLVhxng" name="springframework">
+        <packagedElement xmi:type="uml:Package" xmi:id="_K-dq0XNbEfCZGI2eLVhxng" name="beans">
+          <packagedElement xmi:type="uml:Package" xmi:id="_K-dq0nNbEfCZGI2eLVhxng" name="factory">
+            <packagedElement xmi:type="uml:Package" xmi:id="_K-dq03NbEfCZGI2eLVhxng" name="annotation">
+              <packagedElement xmi:type="uml:Interface" xmi:id="_LboH8nNbEfCZGI2eLVhxng" name="Value"/>
+              <packagedElement xmi:type="uml:Interface" xmi:id="_LbsZYXNbEfCZGI2eLVhxng" name="Autowired"/>
+            </packagedElement>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_K-dq1HNbEfCZGI2eLVhxng" name="context">
+          <packagedElement xmi:type="uml:Package" xmi:id="_K-dq1XNbEfCZGI2eLVhxng" name="annotation">
+            <packagedElement xmi:type="uml:Interface" xmi:id="_LbovAXNbEfCZGI2eLVhxng" name="Configuration"/>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_K-jxcHNbEfCZGI2eLVhxng" name="web">
+          <packagedElement xmi:type="uml:Package" xmi:id="_K-jxcXNbEfCZGI2eLVhxng" name="servlet">
+            <packagedElement xmi:type="uml:Package" xmi:id="_K-jxcnNbEfCZGI2eLVhxng" name="config">
+              <packagedElement xmi:type="uml:Package" xmi:id="_K-jxc3NbEfCZGI2eLVhxng" name="annotation">
+                <packagedElement xmi:type="uml:Class" xmi:id="_LbqkMHNbEfCZGI2eLVhxng" name="CorsRegistry"/>
+                <packagedElement xmi:type="uml:Interface" xmi:id="_LbrLQXNbEfCZGI2eLVhxng" name="WebMvcConfigurer"/>
+              </packagedElement>
+            </packagedElement>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Package" xmi:id="_K-oC4XNbEfCZGI2eLVhxng" name="bind">
+            <packagedElement xmi:type="uml:Package" xmi:id="_K-oC4nNbEfCZGI2eLVhxng" name="annotation"/>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_K-oC4HNbEfCZGI2eLVhxng" name="http">
+          <packagedElement xmi:type="uml:Class" xmi:id="_LbtAcHNbEfCZGI2eLVhxng" name="ResponseEntity"/>
+          <packagedElement xmi:type="uml:Class" xmi:id="_LcDlwXNbEfCZGI2eLVhxng" name="MediaType"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_K-v-snNbEfCZGI2eLVhxng" name="data">
+          <packagedElement xmi:type="uml:Package" xmi:id="_K-wlwHNbEfCZGI2eLVhxng" name="annotation">
+            <packagedElement xmi:type="uml:Interface" xmi:id="_LbwDwXNbEfCZGI2eLVhxng" name="CreatedDate"/>
+            <packagedElement xmi:type="uml:Interface" xmi:id="_Lbwq0XNbEfCZGI2eLVhxng" name="Id"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Package" xmi:id="_K-wlwXNbEfCZGI2eLVhxng" name="mongodb">
+            <packagedElement xmi:type="uml:Package" xmi:id="_K-wlwnNbEfCZGI2eLVhxng" name="core">
+              <packagedElement xmi:type="uml:Package" xmi:id="_K-wlw3NbEfCZGI2eLVhxng" name="index">
+                <packagedElement xmi:type="uml:Interface" xmi:id="_Lbwq03NbEfCZGI2eLVhxng" name="Indexed"/>
+              </packagedElement>
+              <packagedElement xmi:type="uml:Package" xmi:id="_K-wlxHNbEfCZGI2eLVhxng" name="mapping">
+                <packagedElement xmi:type="uml:Interface" xmi:id="_LbxR4XNbEfCZGI2eLVhxng" name="Document"/>
+              </packagedElement>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Package" xmi:id="_K-8L8HNbEfCZGI2eLVhxng" name="repository">
+              <packagedElement xmi:type="uml:Interface" xmi:id="_Lb2KYXNbEfCZGI2eLVhxng" name="MongoRepository"/>
+            </packagedElement>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_K-8L8XNbEfCZGI2eLVhxng" name="stereotype">
+          <packagedElement xmi:type="uml:Interface" xmi:id="_Lb2xcXNbEfCZGI2eLVhxng" name="Repository"/>
+          <packagedElement xmi:type="uml:Interface" xmi:id="_Lb5NsXNbEfCZGI2eLVhxng" name="Service"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_K_DgsHNbEfCZGI2eLVhxng" name="boot">
+          <packagedElement xmi:type="uml:Package" xmi:id="_K_DgsXNbEfCZGI2eLVhxng" name="autoconfigure">
+            <packagedElement xmi:type="uml:Interface" xmi:id="_Lb7p8HNbEfCZGI2eLVhxng" name="SpringBootApplication"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Package" xmi:id="_K_N4wHNbEfCZGI2eLVhxng" name="test">
+            <packagedElement xmi:type="uml:Package" xmi:id="_K_N4wXNbEfCZGI2eLVhxng" name="context">
+              <packagedElement xmi:type="uml:Interface" xmi:id="_LcBJgXNbEfCZGI2eLVhxng" name="SpringBootTest"/>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Package" xmi:id="_K_Q8EHNbEfCZGI2eLVhxng" name="autoconfigure">
+              <packagedElement xmi:type="uml:Package" xmi:id="_K_Q8EXNbEfCZGI2eLVhxng" name="web">
+                <packagedElement xmi:type="uml:Package" xmi:id="_K_Q8EnNbEfCZGI2eLVhxng" name="servlet">
+                  <packagedElement xmi:type="uml:Interface" xmi:id="_LcC-sHNbEfCZGI2eLVhxng" name="WebMvcTest"/>
+                </packagedElement>
+              </packagedElement>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Package" xmi:id="_K_Q8E3NbEfCZGI2eLVhxng" name="mock">
+              <packagedElement xmi:type="uml:Package" xmi:id="_K_Q8FHNbEfCZGI2eLVhxng" name="mockito">
+                <packagedElement xmi:type="uml:Interface" xmi:id="_LcC-snNbEfCZGI2eLVhxng" name="MockBean"/>
+              </packagedElement>
+            </packagedElement>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Class" xmi:id="_Lb6b0HNbEfCZGI2eLVhxng" name="SpringApplication"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_K_Q8FXNbEfCZGI2eLVhxng" name="test">
+          <packagedElement xmi:type="uml:Package" xmi:id="_K_RjIHNbEfCZGI2eLVhxng" name="web">
+            <packagedElement xmi:type="uml:Package" xmi:id="_K_RjIXNbEfCZGI2eLVhxng" name="servlet">
+              <packagedElement xmi:type="uml:Package" xmi:id="_K_RjI3NbEfCZGI2eLVhxng" name="request">
+                <packagedElement xmi:type="uml:Class" xmi:id="_LcEz4XNbEfCZGI2eLVhxng" name="MockMvcRequestBuilders"/>
+              </packagedElement>
+              <packagedElement xmi:type="uml:Package" xmi:id="_K_RjJHNbEfCZGI2eLVhxng" name="result">
+                <packagedElement xmi:type="uml:Class" xmi:id="_LcFa8XNbEfCZGI2eLVhxng" name="MockMvcResultMatchers"/>
+              </packagedElement>
+              <packagedElement xmi:type="uml:Class" xmi:id="_LcEM0HNbEfCZGI2eLVhxng" name="MockMvc"/>
+            </packagedElement>
+          </packagedElement>
+        </packagedElement>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_K-v-sHNbEfCZGI2eLVhxng" name="bson">
+        <packagedElement xmi:type="uml:Package" xmi:id="_K-v-sXNbEfCZGI2eLVhxng" name="types">
+          <packagedElement xmi:type="uml:Class" xmi:id="_LbvcsHNbEfCZGI2eLVhxng" name="ObjectId"/>
+        </packagedElement>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_K_Eu0HNbEfCZGI2eLVhxng" name="slf4j">
+        <packagedElement xmi:type="uml:Interface" xmi:id="_Lb8RAHNbEfCZGI2eLVhxng" name="Logger"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_Lb84EXNbEfCZGI2eLVhxng" name="LoggerFactory"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_K_MqoHNbEfCZGI2eLVhxng" name="junit">
+        <packagedElement xmi:type="uml:Package" xmi:id="_K_NRsHNbEfCZGI2eLVhxng" name="jupiter">
+          <packagedElement xmi:type="uml:Package" xmi:id="_K_NRsXNbEfCZGI2eLVhxng" name="api">
+            <packagedElement xmi:type="uml:Interface" xmi:id="_LcAicHNbEfCZGI2eLVhxng" name="Test"/>
+            <packagedElement xmi:type="uml:Interface" xmi:id="_LcCXoHNbEfCZGI2eLVhxng" name="BeforeEach"/>
+          </packagedElement>
+        </packagedElement>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_K_QVAHNbEfCZGI2eLVhxng" name="mockito">
+        <packagedElement xmi:type="uml:Class" xmi:id="_LcBwkXNbEfCZGI2eLVhxng" name="Mockito"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_K-nb0HNbEfCZGI2eLVhxng" name="java">
+      <packagedElement xmi:type="uml:Package" xmi:id="_K-nb0XNbEfCZGI2eLVhxng" name="util">
+        <packagedElement xmi:type="uml:Interface" xmi:id="_LbryUHNbEfCZGI2eLVhxng" name="Map"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_Lb1jUHNbEfCZGI2eLVhxng" name="Optional"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_K-xz4HNbEfCZGI2eLVhxng" name="time">
+        <packagedElement xmi:type="uml:Package" xmi:id="_K_HyIHNbEfCZGI2eLVhxng" name="temporal">
+          <packagedElement xmi:type="uml:Enumeration" xmi:id="_Lb-tQHNbEfCZGI2eLVhxng" name="ChronoUnit"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="_LbygAXNbEfCZGI2eLVhxng" name="Instant"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_LcUrgHNbEfCZGI2eLVhxng" name="lang">
+        <packagedElement xmi:type="uml:Class" xmi:id="_LcUrgXNbEfCZGI2eLVhxng" name="Exception"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_K-xM03NbEfCZGI2eLVhxng" name="lombok">
+      <packagedElement xmi:type="uml:Interface" xmi:id="_Lbx48XNbEfCZGI2eLVhxng" name="Data"/>
+    </packagedElement>
+    <profileApplication xmi:id="_Kl_gcHNbEfCZGI2eLVhxng">
+      <eAnnotations xmi:id="_KmAHgHNbEfCZGI2eLVhxng" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="pathmap://UMLLAB_PROFILES/UMLLab.profile.uml#UMLLabProfile-Annotation_2-UMLLabProfile"/>
+      </eAnnotations>
+      <appliedProfile href="pathmap://UMLLAB_PROFILES/UMLLab.profile.uml#UMLLabProfile"/>
+    </profileApplication>
+  </uml:Model>
+  <UMLLabProfile:TargetLanguage xmi:id="_KmAHgXNbEfCZGI2eLVhxng" base_Package="_KTcX4HNbEfCZGI2eLVhxng">
+    <languageName>java</languageName>
+  </UMLLabProfile:TargetLanguage>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_K_oIcHNbEfCZGI2eLVhxng" base_Element="_K_nhYXNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_K_pWkHNbEfCZGI2eLVhxng" base_Element="_K_ovgHNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_K_pWkXNbEfCZGI2eLVhxng" name="PostConstruct"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_K_p9oHNbEfCZGI2eLVhxng" base_Element="_K_nhYXNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_K_p9oXNbEfCZGI2eLVhxng" name="Configuration"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_K_rLwHNbEfCZGI2eLVhxng" base_Element="_K_qksHNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_K_ry0HNbEfCZGI2eLVhxng" base_Element="_K_qksHNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_K_ry0XNbEfCZGI2eLVhxng" name="Configuration"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_K_toAHNbEfCZGI2eLVhxng" base_Element="_K_tA8HNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_K_uPEHNbEfCZGI2eLVhxng" base_Element="_K_tA8HNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_K_uPEXNbEfCZGI2eLVhxng" name="CrossOrigin">
+      <annotationParameters xmi:id="_K_u2IHNbEfCZGI2eLVhxng" name="origins" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_LcmYUXNbEfCZGI2eLVhxng" value="&quot;http://localhost:5173&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_K_vdMHNbEfCZGI2eLVhxng" name="RestController"/>
+    <annotations xmi:id="_K_vdMXNbEfCZGI2eLVhxng" name="RequestMapping">
+      <annotationParameters xmi:id="_K_vdMnNbEfCZGI2eLVhxng" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_LcmYUnNbEfCZGI2eLVhxng" value="&quot;/otp&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_K_x5cHNbEfCZGI2eLVhxng" base_Element="_K_xSYHNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_K_08wHNbEfCZGI2eLVhxng" base_Element="_K_0VsHNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_K_08wXNbEfCZGI2eLVhxng" name="JsonProperty">
+      <annotationParameters xmi:id="_K_08wnNbEfCZGI2eLVhxng" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_Lcm_Y3NbEfCZGI2eLVhxng" value="&quot;id&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_K_1j0HNbEfCZGI2eLVhxng" base_Element="_K_xSYHNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_K_1j0XNbEfCZGI2eLVhxng" name="Data"/>
+    <annotations xmi:id="_K_1j0nNbEfCZGI2eLVhxng" name="Document">
+      <annotationParameters xmi:id="_K_1j03NbEfCZGI2eLVhxng" name="collection" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_Lcm_YHNbEfCZGI2eLVhxng" value="&quot;otps&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_K_5OMHNbEfCZGI2eLVhxng" base_Element="_K_4nIHNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Generics xmi:id="_K_7DYHNbEfCZGI2eLVhxng" genericsValue="UserOtp" base_Element="_K_51QHNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:StyledElement xmi:id="_K_7qcHNbEfCZGI2eLVhxng" base_Element="_K_51QHNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:StyledElement xmi:id="_K_84kHNbEfCZGI2eLVhxng" base_Element="_K_8RgHNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_K_9foHNbEfCZGI2eLVhxng" base_Element="_K_4nIHNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_K_9foXNbEfCZGI2eLVhxng" name="Repository"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_LACYIHNbEfCZGI2eLVhxng" base_Element="_LABKAXNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:StyledElement xmi:id="_LAENUHNbEfCZGI2eLVhxng" base_Element="_LAC_MHNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_LAENUXNbEfCZGI2eLVhxng" base_Element="_LABKAXNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_LAENUnNbEfCZGI2eLVhxng" name="Service"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_LAFbcHNbEfCZGI2eLVhxng" base_Element="_LAE0YHNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:StyledElement xmi:id="_LAGCgXNbEfCZGI2eLVhxng" base_Element="_LAFbcXNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_LAGpkHNbEfCZGI2eLVhxng" base_Element="_LAE0YHNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_LAGpkXNbEfCZGI2eLVhxng" name="SpringBootApplication"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_LAH3sHNbEfCZGI2eLVhxng" base_Element="_LAHQoHNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_LAJs4HNbEfCZGI2eLVhxng" base_Element="_LAIewHNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_LAJs4XNbEfCZGI2eLVhxng" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_LAKT8HNbEfCZGI2eLVhxng" base_Element="_LAHQoHNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_LAKT8XNbEfCZGI2eLVhxng" name="Service"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_LALiEHNbEfCZGI2eLVhxng" base_Element="_LAK7AHNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:StyledElement xmi:id="_LAMwMXNbEfCZGI2eLVhxng" base_Element="_LAMJIHNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_LAN-UHNbEfCZGI2eLVhxng" base_Element="_LAMwMnNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_LAN-UXNbEfCZGI2eLVhxng" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_LAPMcXNbEfCZGI2eLVhxng" base_Element="_LAOlYHNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_LAPzgHNbEfCZGI2eLVhxng" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_LAPzgXNbEfCZGI2eLVhxng" base_Element="_LAK7AHNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_LAQakHNbEfCZGI2eLVhxng" name="Service"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_LATd43NbEfCZGI2eLVhxng" base_Element="_LAS20HNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_LAUsAHNbEfCZGI2eLVhxng" base_Element="_LAUE8HNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_LAUsAXNbEfCZGI2eLVhxng" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_LAUsAnNbEfCZGI2eLVhxng" base_Element="_LAS20HNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_LAVTEHNbEfCZGI2eLVhxng" name="SpringBootTest"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_LAV6I3NbEfCZGI2eLVhxng" base_Element="_LAVTEXNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_LAXIQXNbEfCZGI2eLVhxng" base_Element="_LAXIQHNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_LAXIQnNbEfCZGI2eLVhxng" name="BeforeEach"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_LAXvUXNbEfCZGI2eLVhxng" base_Element="_LAXvUHNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_LAXvUnNbEfCZGI2eLVhxng" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_LAY9cHNbEfCZGI2eLVhxng" base_Element="_LAYWYHNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_LAY9cXNbEfCZGI2eLVhxng" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_LAaLkHNbEfCZGI2eLVhxng" base_Element="_LAY9cnNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_LAaLkXNbEfCZGI2eLVhxng" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_LAayoHNbEfCZGI2eLVhxng" base_Element="_LAaLknNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_LAayoXNbEfCZGI2eLVhxng" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_LAcAwHNbEfCZGI2eLVhxng" base_Element="_LAbZsHNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_LAcAwXNbEfCZGI2eLVhxng" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_LAcn0HNbEfCZGI2eLVhxng" base_Element="_LAcAwnNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_LAcn0XNbEfCZGI2eLVhxng" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_LAd18HNbEfCZGI2eLVhxng" base_Element="_LAdO4HNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_LAd18XNbEfCZGI2eLVhxng" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_LAedAHNbEfCZGI2eLVhxng" base_Element="_LAd18nNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_LAedAXNbEfCZGI2eLVhxng" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_LAfrIHNbEfCZGI2eLVhxng" base_Element="_LAfEEHNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_LAfrIXNbEfCZGI2eLVhxng" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_LAgSMXNbEfCZGI2eLVhxng" base_Element="_LAgSMHNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_LAg5QHNbEfCZGI2eLVhxng" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_LAhgUHNbEfCZGI2eLVhxng" base_Element="_LAVTEXNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_LAhgUXNbEfCZGI2eLVhxng" name="WebMvcTest">
+      <annotationParameters xmi:id="_LAhgUnNbEfCZGI2eLVhxng" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_LcnmcHNbEfCZGI2eLVhxng" value="OtpController.class"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Reference xmi:id="_Lbm50HNbEfCZGI2eLVhxng" base_Element="_LblrsHNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_LboH8XNbEfCZGI2eLVhxng" base_Element="_LboH8HNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_LbovAHNbEfCZGI2eLVhxng" base_Element="_LboH8nNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_LbpWEHNbEfCZGI2eLVhxng" base_Element="_LbovAXNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_LbrLQHNbEfCZGI2eLVhxng" base_Element="_LbqkMHNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_LbrLQnNbEfCZGI2eLVhxng" base_Element="_LbrLQXNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_LbsZYHNbEfCZGI2eLVhxng" base_Element="_LbryUHNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_LbsZYnNbEfCZGI2eLVhxng" base_Element="_LbsZYXNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_LbtAcXNbEfCZGI2eLVhxng" base_Element="_LbtAcHNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_LbwDwHNbEfCZGI2eLVhxng" base_Element="_LbvcsHNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Lbwq0HNbEfCZGI2eLVhxng" base_Element="_LbwDwXNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Lbwq0nNbEfCZGI2eLVhxng" base_Element="_Lbwq0XNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_LbxR4HNbEfCZGI2eLVhxng" base_Element="_Lbwq03NbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_LbxR4nNbEfCZGI2eLVhxng" base_Element="_LbxR4XNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Lbx48HNbEfCZGI2eLVhxng" base_Element="_LbxR43NbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_LbygAHNbEfCZGI2eLVhxng" base_Element="_Lbx48XNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_LbzHEHNbEfCZGI2eLVhxng" base_Element="_LbygAXNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Lb2KYHNbEfCZGI2eLVhxng" base_Element="_Lb1jUHNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Lb2xcHNbEfCZGI2eLVhxng" base_Element="_Lb2KYXNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Lb3YgHNbEfCZGI2eLVhxng" base_Element="_Lb2xcXNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Lb4moHNbEfCZGI2eLVhxng" base_Element="_Lb3_kHNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Lb5NsHNbEfCZGI2eLVhxng" base_Element="_Lb4moXNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Lb50wHNbEfCZGI2eLVhxng" base_Element="_Lb5NsXNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Lb7C4HNbEfCZGI2eLVhxng" base_Element="_Lb6b0HNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Lb7p8XNbEfCZGI2eLVhxng" base_Element="_Lb7p8HNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Lb84EHNbEfCZGI2eLVhxng" base_Element="_Lb8RAHNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Lb9fIHNbEfCZGI2eLVhxng" base_Element="_Lb84EXNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Lb_UUHNbEfCZGI2eLVhxng" base_Element="_Lb-tQHNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_LcBJgHNbEfCZGI2eLVhxng" base_Element="_LcAicHNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_LcBwkHNbEfCZGI2eLVhxng" base_Element="_LcBJgXNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_LcBwknNbEfCZGI2eLVhxng" base_Element="_LcBwkXNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_LcCXoXNbEfCZGI2eLVhxng" base_Element="_LcCXoHNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_LcC-sXNbEfCZGI2eLVhxng" base_Element="_LcC-sHNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_LcDlwHNbEfCZGI2eLVhxng" base_Element="_LcC-snNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_LcDlwnNbEfCZGI2eLVhxng" base_Element="_LcDlwXNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_LcEM0XNbEfCZGI2eLVhxng" base_Element="_LcEM0HNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_LcEz4HNbEfCZGI2eLVhxng" base_Element="_LcEM0nNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_LcFa8HNbEfCZGI2eLVhxng" base_Element="_LcEz4XNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_LcGCAHNbEfCZGI2eLVhxng" base_Element="_LcFa8XNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_LcMIoHNbEfCZGI2eLVhxng" base_Element="_LcLhkHNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_LcMIoXNbEfCZGI2eLVhxng" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_LcNWwHNbEfCZGI2eLVhxng" genericsValue="?" base_Element="_LcMvsHNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Generics xmi:id="_LcN90HNbEfCZGI2eLVhxng" genericsValue="String, String" base_Element="_LcMvsXNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_LcOk4HNbEfCZGI2eLVhxng" base_Element="_LcMvsXNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_LcOk4XNbEfCZGI2eLVhxng" name="RequestBody"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_LcOk4nNbEfCZGI2eLVhxng" base_Element="_LcMvsHNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_LcOk43NbEfCZGI2eLVhxng" name="PostMapping">
+      <annotationParameters xmi:id="_LcPL8HNbEfCZGI2eLVhxng" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_LcmYU3NbEfCZGI2eLVhxng" value="&quot;/send&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_LcPzAHNbEfCZGI2eLVhxng" genericsValue="?" base_Element="_LcPL8XNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Generics xmi:id="_LcQaEXNbEfCZGI2eLVhxng" genericsValue="String, String" base_Element="_LcPL8nNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_LcRBIHNbEfCZGI2eLVhxng" base_Element="_LcPL8nNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_LcRBIXNbEfCZGI2eLVhxng" name="RequestBody"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_LcRBInNbEfCZGI2eLVhxng" base_Element="_LcPL8XNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_LcRBI3NbEfCZGI2eLVhxng" name="PostMapping">
+      <annotationParameters xmi:id="_LcRBJHNbEfCZGI2eLVhxng" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_LcmYVHNbEfCZGI2eLVhxng" value="&quot;/verify&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:StyledElement xmi:id="_LcS2UnNbEfCZGI2eLVhxng" base_Element="_LcSPQHNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Generics xmi:id="_LcUEcHNbEfCZGI2eLVhxng" genericsValue="UserOtp, ObjectId" base_Element="_LcTdYHNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_LcUrgnNbEfCZGI2eLVhxng" base_Element="_LcUrgXNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_LcYV4HNbEfCZGI2eLVhxng" base_Element="_LcXu0HNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_LcYV4XNbEfCZGI2eLVhxng" name="Value">
+      <annotationParameters xmi:id="_LcYV4nNbEfCZGI2eLVhxng" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_LclxQHNbEfCZGI2eLVhxng" value="&quot;${twilio.account-sid}&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_LcY88HNbEfCZGI2eLVhxng" base_Element="_LcYV43NbEfCZGI2eLVhxng">
+    <annotations xmi:id="_LcY88XNbEfCZGI2eLVhxng" name="Value">
+      <annotationParameters xmi:id="_LcY88nNbEfCZGI2eLVhxng" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_LcmYUHNbEfCZGI2eLVhxng" value="&quot;${twilio.auth-token}&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_LcZkAHNbEfCZGI2eLVhxng" base_Element="_LcY883NbEfCZGI2eLVhxng">
+    <annotations xmi:id="_LcZkAXNbEfCZGI2eLVhxng" name="Autowired"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_LcaLEHNbEfCZGI2eLVhxng" base_Element="_LcZkAnNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_LcaLEXNbEfCZGI2eLVhxng" name="Id"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_LcbZMnNbEfCZGI2eLVhxng" base_Element="_LcbZMHNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_LccAQHNbEfCZGI2eLVhxng" name="CreatedDate"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_LccAQnNbEfCZGI2eLVhxng" base_Element="_LccAQXNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_LccnUHNbEfCZGI2eLVhxng" name="Indexed">
+      <annotationParameters xmi:id="_LccnUXNbEfCZGI2eLVhxng" name="name" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_Lcm_YXNbEfCZGI2eLVhxng" value="&quot;expire_at_idx&quot;"/>
+      </annotationParameters>
+      <annotationParameters xmi:id="_LccnUnNbEfCZGI2eLVhxng" name="expireAfterSeconds" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_Lcm_YnNbEfCZGI2eLVhxng" value="300"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_LcdOYXNbEfCZGI2eLVhxng" base_Element="_LcdOYHNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_LcdOYnNbEfCZGI2eLVhxng" name="Value">
+      <annotationParameters xmi:id="_LcdOY3NbEfCZGI2eLVhxng" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_Lcm_ZHNbEfCZGI2eLVhxng" value="&quot;${twilio.phone-number}&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:StyledElement xmi:id="_Lcd1cXNbEfCZGI2eLVhxng" base_Element="_LcdOZHNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:StyledElement xmi:id="_LcecgHNbEfCZGI2eLVhxng" base_Element="_Lcd1cnNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Annotations xmi:id="_LcecgnNbEfCZGI2eLVhxng" base_Element="_LcecgXNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_Lcecg3NbEfCZGI2eLVhxng" name="Autowired"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_LcfDkHNbEfCZGI2eLVhxng" base_Element="_LcechHNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_LcfDkXNbEfCZGI2eLVhxng" name="Autowired"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_LcfqoHNbEfCZGI2eLVhxng" base_Element="_LcfDknNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_LcfqoXNbEfCZGI2eLVhxng" name="Autowired"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_Lcfqo3NbEfCZGI2eLVhxng" base_Element="_LcfqonNbEfCZGI2eLVhxng">
+    <annotations xmi:id="_LcfqpHNbEfCZGI2eLVhxng" name="MockBean"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Reference xmi:id="_LcttEHNbEfCZGI2eLVhxng" base_Element="_LctGAHNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_LcuUIHNbEfCZGI2eLVhxng" base_Element="_LcttEXNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Lcu7MHNbEfCZGI2eLVhxng" base_Element="_LcuUIXNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_LcviQHNbEfCZGI2eLVhxng" base_Element="_Lcu7MXNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_LcwJUHNbEfCZGI2eLVhxng" base_Element="_LcviQXNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_LcwJU3NbEfCZGI2eLVhxng" base_Element="_LcwJUXNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_LcwwYXNbEfCZGI2eLVhxng" base_Element="_LcwJVHNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_LcxXcHNbEfCZGI2eLVhxng" base_Element="_LcwwYnNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_Lcx-gHNbEfCZGI2eLVhxng" base_Element="_LcxXcXNbEfCZGI2eLVhxng"/>
+  <UMLLabProfile:Reference xmi:id="_LcylkHNbEfCZGI2eLVhxng" base_Element="_Lcx-gXNbEfCZGI2eLVhxng"/>
+</xmi:XMI>

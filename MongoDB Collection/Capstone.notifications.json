@@ -1,0 +1,859 @@
+[{
+  "_id": {
+    "$oid": "6889d9177676062b18a74744"
+  },
+  "patientId": "6888be47bab8583307bd5f74",
+  "title": "Room Transfer Approved",
+  "message": "Your room transfer request from room G2-2 to room G1-5 has been approved.",
+  "type": "TRANSFER_APPROVED",
+  "read": true,
+  "createdAt": {
+    "$date": "2025-07-30T08:34:31.958Z"
+  },
+  "readAt": {
+    "$date": "2025-07-30T08:36:07.699Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6889f26d79a2d723fae95fdd"
+  },
+  "patientId": "6888be47bab8583307bd5f74",
+  "title": "Patient Discharged",
+  "message": "The patient has been discharged on Wed Jul 30 15:52:36 IST 2025",
+  "type": "DISCHARGED",
+  "read": true,
+  "createdAt": {
+    "$date": "2025-07-30T10:22:37.518Z"
+  },
+  "readAt": {
+    "$date": "2025-07-30T10:41:43.344Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6889f62679a2d723fae95fe0"
+  },
+  "patientId": "6888be47bab8583307bd5f74",
+  "title": "Claim Approved",
+  "message": "Your insurance claim has been approved.",
+  "type": "CLAIM_APPROVED",
+  "read": true,
+  "createdAt": {
+    "$date": "2025-07-30T10:38:30.509Z"
+  },
+  "readAt": {
+    "$date": "2025-07-30T11:56:49.299Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688a0a737676062b18a74749"
+  },
+  "notificationId": "6888be47bab8583307bd5f74",
+  "patientId": "6888be47bab8583307bd5f74",
+  "title": "Booking Approved",
+  "message": "Your booking request for Arjun Singh has been approved.",
+  "type": "BOOKING_APPROVED",
+  "read": true,
+  "createdAt": {
+    "$date": "2025-07-30T12:05:07.526Z"
+  },
+  "readAt": {
+    "$date": "2025-07-30T13:13:29.239Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688b050bcbfd9986303c9e15"
+  },
+  "notificationId": "688b03fb7ad7904ee59dba9e",
+  "patientId": "688b03fb7ad7904ee59dba9e",
+  "title": "Booking Approved",
+  "message": "Your booking request for Prasanthi Bobbili has been approved.",
+  "type": "BOOKING_APPROVED",
+  "read": true,
+  "createdAt": {
+    "$date": "2025-07-31T05:54:19.098Z"
+  },
+  "readAt": {
+    "$date": "2025-07-31T05:57:31.964Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688b0596cbfd9986303c9e17"
+  },
+  "patientId": "688b03fb7ad7904ee59dba9e",
+  "title": "Room Transfer Approved",
+  "message": "Your room transfer request from room G1-1 to room G5-3 has been approved.",
+  "type": "TRANSFER_APPROVED",
+  "read": true,
+  "createdAt": {
+    "$date": "2025-07-31T05:56:38.852Z"
+  },
+  "readAt": {
+    "$date": "2025-07-31T06:36:53.066Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688b09137ad7904ee59dba9f"
+  },
+  "patientId": "688b03fb7ad7904ee59dba9e",
+  "title": "Patient Discharged",
+  "message": "The patient has been discharged on Thu Jul 31 11:41:31 IST 2025",
+  "type": "DISCHARGED",
+  "read": true,
+  "createdAt": {
+    "$date": "2025-07-31T06:11:31.483Z"
+  },
+  "readAt": {
+    "$date": "2025-07-31T16:37:29.401Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688b0ac97ad7904ee59dbaa0"
+  },
+  "patientId": "688b03fb7ad7904ee59dba9e",
+  "title": "Claim Approved",
+  "message": "Your insurance claim has been approved.",
+  "type": "CLAIM_APPROVED",
+  "read": false,
+  "createdAt": {
+    "$date": "2025-07-31T06:18:49.643Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688b4923cbfd9986303c9e1e"
+  },
+  "notificationId": "68889080bab8583307bd5f72",
+  "patientId": "68889080bab8583307bd5f72",
+  "title": "Booking Approved",
+  "message": "Your booking request for Sireesha Bobbili has been approved.",
+  "type": "BOOKING_APPROVED",
+  "read": false,
+  "createdAt": {
+    "$date": "2025-07-31T10:44:51.109Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688b4925cbfd9986303c9e1f"
+  },
+  "notificationId": "687b5b37296823e0e0b0be78",
+  "patientId": "687b5b37296823e0e0b0be78",
+  "title": "Booking Approved",
+  "message": "Your booking request for Arun Sharma has been approved.",
+  "type": "BOOKING_APPROVED",
+  "read": false,
+  "createdAt": {
+    "$date": "2025-07-31T10:44:53.042Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688c5546a7fe667cac1a41bd"
+  },
+  "notificationId": "688c50d1e4c9e6cf7b5062ac",
+  "patientId": "688c50d1e4c9e6cf7b5062ac",
+  "title": "Booking Approved",
+  "message": "Your booking request for Sai has been approved.",
+  "type": "BOOKING_APPROVED",
+  "read": true,
+  "createdAt": {
+    "$date": "2025-08-01T05:48:54.595Z"
+  },
+  "readAt": {
+    "$date": "2025-08-01T05:56:14.612Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688c56e7a7fe667cac1a41bf"
+  },
+  "notificationId": "688c50d1e4c9e6cf7b5062ac",
+  "patientId": "688c50d1e4c9e6cf7b5062ac",
+  "title": "Booking Approved",
+  "message": "Your booking request for Sai has been approved.",
+  "type": "BOOKING_APPROVED",
+  "read": true,
+  "createdAt": {
+    "$date": "2025-08-01T05:55:51.945Z"
+  },
+  "readAt": {
+    "$date": "2025-08-01T05:56:19.501Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688c57ffa7fe667cac1a41c1"
+  },
+  "patientId": "688c50d1e4c9e6cf7b5062ac",
+  "title": "Room Transfer Approved",
+  "message": "Your room transfer request from room G2-1 to room G1-3 has been approved.",
+  "type": "TRANSFER_APPROVED",
+  "read": true,
+  "createdAt": {
+    "$date": "2025-08-01T06:00:31.778Z"
+  },
+  "readAt": {
+    "$date": "2025-08-01T06:00:47.487Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688c597ee4c9e6cf7b5062ad"
+  },
+  "patientId": "688c50d1e4c9e6cf7b5062ac",
+  "title": "Patient Discharged",
+  "message": "The patient has been discharged on Fri Aug 01 11:36:54 IST 2025",
+  "type": "DISCHARGED",
+  "read": false,
+  "createdAt": {
+    "$date": "2025-08-01T06:06:54.323Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688c5a1ee4c9e6cf7b5062ae"
+  },
+  "patientId": "688c50d1e4c9e6cf7b5062ac",
+  "title": "Claim Approved",
+  "message": "Your insurance claim has been approved.",
+  "type": "CLAIM_APPROVED",
+  "read": false,
+  "createdAt": {
+    "$date": "2025-08-01T06:09:34.600Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688f54e7f73d4534a338dd3c"
+  },
+  "notificationId": "688e34aee67429708357edac",
+  "patientId": "688e34aee67429708357edac",
+  "title": "Booking Approved",
+  "message": "Your booking request for Sai has been approved.",
+  "type": "BOOKING_APPROVED",
+  "read": true,
+  "createdAt": {
+    "$date": "2025-08-03T12:24:07.971Z"
+  },
+  "readAt": {
+    "$date": "2025-08-03T13:12:39.455Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688f5f0df73d4534a338dd3d"
+  },
+  "notificationId": "688e34aee67429708357edac",
+  "patientId": "688e34aee67429708357edac",
+  "title": "Booking Approved",
+  "message": "Your booking request for Sai has been approved.",
+  "type": "BOOKING_APPROVED",
+  "read": true,
+  "createdAt": {
+    "$date": "2025-08-03T13:07:25.211Z"
+  },
+  "readAt": {
+    "$date": "2025-08-03T13:12:41.963Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688f5f86f73d4534a338dd3f"
+  },
+  "patientId": "688e34aee67429708357edac",
+  "title": "Room Transfer Approved",
+  "message": "Your room transfer request from room G3-1 to room G2-3 has been approved.",
+  "type": "TRANSFER_APPROVED",
+  "read": false,
+  "createdAt": {
+    "$date": "2025-08-03T13:09:26.830Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688f5fa6401117897fa0ec43"
+  },
+  "patientId": "688e34aee67429708357edac",
+  "title": "Patient Discharged",
+  "message": "The patient has been discharged on Sun Aug 03 18:39:58 IST 2025",
+  "type": "DISCHARGED",
+  "read": false,
+  "createdAt": {
+    "$date": "2025-08-03T13:09:58.967Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688f600a401117897fa0ec44"
+  },
+  "patientId": "688e34aee67429708357edac",
+  "title": "Claim Approved",
+  "message": "Your insurance claim has been approved.",
+  "type": "CLAIM_APPROVED",
+  "read": false,
+  "createdAt": {
+    "$date": "2025-08-03T13:11:38.175Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6890415897b4b476f6a52b38"
+  },
+  "patientId": "688f6db8401117897fa0ec45",
+  "title": "Room Transfer Approved",
+  "message": "Your room transfer request from room G1-1 to room G1-5 has been approved.",
+  "type": "TRANSFER_APPROVED",
+  "read": false,
+  "createdAt": {
+    "$date": "2025-08-04T05:12:56.061Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6890a157fd1ac1fbf63d443f"
+  },
+  "notificationId": "688f6db8401117897fa0ec45",
+  "patientId": "688f6db8401117897fa0ec45",
+  "title": "Booking Approved",
+  "message": "Your booking request for Hima has been approved.",
+  "type": "BOOKING_APPROVED",
+  "read": false,
+  "createdAt": {
+    "$date": "2025-08-04T12:02:31.829Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6890a15bfd1ac1fbf63d4440"
+  },
+  "patientId": "68889080bab8583307bd5f72",
+  "title": "Room Transfer Approved",
+  "message": "Your room transfer request from room G2-1 to room G4-3 has been approved.",
+  "type": "TRANSFER_APPROVED",
+  "read": false,
+  "createdAt": {
+    "$date": "2025-08-04T12:02:35.100Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6890a15ffd1ac1fbf63d4441"
+  },
+  "patientId": "688f6db8401117897fa0ec45",
+  "title": "Room Transfer Approved",
+  "message": "Your room transfer request from room G1-1 to room G1-5 has been approved.",
+  "type": "TRANSFER_APPROVED",
+  "read": false,
+  "createdAt": {
+    "$date": "2025-08-04T12:02:39.103Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6890b672fd1ac1fbf63d4443"
+  },
+  "notificationId": "6890b50495a67a87fe14195c",
+  "patientId": "6890b50495a67a87fe14195c",
+  "title": "Booking Approved",
+  "message": "Your booking request for Divya has been approved.",
+  "type": "BOOKING_APPROVED",
+  "read": true,
+  "createdAt": {
+    "$date": "2025-08-04T13:32:34.498Z"
+  },
+  "readAt": {
+    "$date": "2025-08-04T13:33:17.192Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6890b711fd1ac1fbf63d4445"
+  },
+  "patientId": "6890b50495a67a87fe14195c",
+  "title": "Room Transfer Approved",
+  "message": "Your room transfer request from room G2-1 to room G4-4 has been approved.",
+  "type": "TRANSFER_APPROVED",
+  "read": true,
+  "createdAt": {
+    "$date": "2025-08-04T13:35:13.929Z"
+  },
+  "readAt": {
+    "$date": "2025-08-04T14:12:34.002Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6890b78f95a67a87fe14195d"
+  },
+  "patientId": "6890b50495a67a87fe14195c",
+  "title": "Patient Discharged",
+  "message": "The patient has been discharged on Mon Aug 04 19:07:19 IST 2025",
+  "type": "DISCHARGED",
+  "read": false,
+  "createdAt": {
+    "$date": "2025-08-04T13:37:19.965Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6890b93a95a67a87fe14195e"
+  },
+  "patientId": "6890b50495a67a87fe14195c",
+  "title": "Claim Approved",
+  "message": "Your insurance claim has been approved.",
+  "type": "CLAIM_APPROVED",
+  "read": false,
+  "createdAt": {
+    "$date": "2025-08-04T13:44:26.354Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6890bc0895a67a87fe14195f"
+  },
+  "patientId": "688775bd0b53579b206673c1",
+  "title": "Claim Approved",
+  "message": "Your insurance claim has been approved.",
+  "type": "CLAIM_APPROVED",
+  "read": false,
+  "createdAt": {
+    "$date": "2025-08-04T13:56:24.731Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "689216d4d22972fe5faa0008"
+  },
+  "notificationId": "689214cd7488a9d028027e5e",
+  "patientId": "689214cd7488a9d028027e5e",
+  "title": "Booking Approved",
+  "message": "Your booking request for Naveen has been approved.",
+  "type": "BOOKING_APPROVED",
+  "read": true,
+  "createdAt": {
+    "$date": "2025-08-05T14:36:04.885Z"
+  },
+  "readAt": {
+    "$date": "2025-08-05T14:52:35.910Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6892172c7488a9d028027e5f"
+  },
+  "patientId": "689214cd7488a9d028027e5e",
+  "title": "Patient Discharged",
+  "message": "The patient has been discharged on Tue Aug 05 20:07:31 IST 2025",
+  "type": "DISCHARGED",
+  "read": false,
+  "createdAt": {
+    "$date": "2025-08-05T14:37:32.603Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68923d9470be2f3989e72ec1"
+  },
+  "patientId": "689214cd7488a9d028027e5e",
+  "title": "Claim Approved",
+  "message": "Your insurance claim has been approved.",
+  "type": "CLAIM_APPROVED",
+  "read": false,
+  "createdAt": {
+    "$date": "2025-08-05T17:21:24.964Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "689240e770be2f3989e72ec3"
+  },
+  "patientId": "6892408b70be2f3989e72ec2",
+  "title": "Patient Discharged",
+  "message": "The patient has been discharged on Tue Aug 05 23:05:35 IST 2025",
+  "type": "DISCHARGED",
+  "read": false,
+  "createdAt": {
+    "$date": "2025-08-05T17:35:35.752Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6892413570be2f3989e72ec4"
+  },
+  "patientId": "6892408b70be2f3989e72ec2",
+  "title": "Claim Approved",
+  "message": "Your insurance claim has been approved.",
+  "type": "CLAIM_APPROVED",
+  "read": false,
+  "createdAt": {
+    "$date": "2025-08-05T17:36:53.981Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6892df7e1b3eb17a6e688224"
+  },
+  "notificationId": "6892de06ddd99aa83f0a649d",
+  "patientId": "6892de06ddd99aa83f0a649d",
+  "title": "Booking Approved",
+  "message": "Your booking request for Siri has been approved.",
+  "type": "BOOKING_APPROVED",
+  "read": true,
+  "createdAt": {
+    "$date": "2025-08-06T04:52:14.619Z"
+  },
+  "readAt": {
+    "$date": "2025-08-06T04:56:59.444Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6892dfc9ddd99aa83f0a649e"
+  },
+  "patientId": "6892de06ddd99aa83f0a649d",
+  "title": "Patient Discharged",
+  "message": "The patient has been discharged on Wed Aug 06 10:23:29 IST 2025",
+  "type": "DISCHARGED",
+  "read": false,
+  "createdAt": {
+    "$date": "2025-08-06T04:53:29.881Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6892e061ddd99aa83f0a649f"
+  },
+  "patientId": "6892de06ddd99aa83f0a649d",
+  "title": "Claim Approved",
+  "message": "Your insurance claim has been approved.",
+  "type": "CLAIM_APPROVED",
+  "read": false,
+  "createdAt": {
+    "$date": "2025-08-06T04:56:01.460Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "689378291b3eb17a6e688228"
+  },
+  "notificationId": "689376ceddd99aa83f0a64aa",
+  "patientId": "689376ceddd99aa83f0a64aa",
+  "title": "Booking Approved",
+  "message": "Your booking request for Ram has been approved.",
+  "type": "BOOKING_APPROVED",
+  "read": true,
+  "createdAt": {
+    "$date": "2025-08-06T15:43:37.866Z"
+  },
+  "readAt": {
+    "$date": "2025-08-06T15:46:03.516Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "689378701b3eb17a6e68822a"
+  },
+  "patientId": "689376ceddd99aa83f0a64aa",
+  "title": "Room Transfer Approved",
+  "message": "Your room transfer request from room G1-2 to room G1-3 has been approved.",
+  "type": "TRANSFER_APPROVED",
+  "read": true,
+  "createdAt": {
+    "$date": "2025-08-06T15:44:48.467Z"
+  },
+  "readAt": {
+    "$date": "2025-08-12T07:36:15.266Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6893791eddd99aa83f0a64ab"
+  },
+  "patientId": "689376ceddd99aa83f0a64aa",
+  "title": "Patient Discharged",
+  "message": "The patient has been discharged on Wed Aug 06 21:17:41 IST 2025",
+  "type": "DISCHARGED",
+  "read": false,
+  "createdAt": {
+    "$date": "2025-08-06T15:47:42.620Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68937965ddd99aa83f0a64ac"
+  },
+  "patientId": "689376ceddd99aa83f0a64aa",
+  "title": "Claim Approved",
+  "message": "Your insurance claim has been approved.",
+  "type": "CLAIM_APPROVED",
+  "read": false,
+  "createdAt": {
+    "$date": "2025-08-06T15:48:53.647Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68948296df17df106a733e5d"
+  },
+  "notificationId": "68947a459f1164491aa0585a",
+  "patientId": "68947a459f1164491aa0585a",
+  "title": "Booking Approved",
+  "message": "Your booking request for Arjun has been approved.",
+  "type": "BOOKING_APPROVED",
+  "read": true,
+  "createdAt": {
+    "$date": "2025-08-07T10:40:22.900Z"
+  },
+  "readAt": {
+    "$date": "2025-08-07T10:57:40.479Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "689483b89f1164491aa0585b"
+  },
+  "patientId": "68947a459f1164491aa0585a",
+  "title": "Patient Discharged",
+  "message": "The patient has been discharged on Thu Aug 07 16:15:12 IST 2025",
+  "type": "DISCHARGED",
+  "read": false,
+  "createdAt": {
+    "$date": "2025-08-07T10:45:12.939Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "689485c29f1164491aa0585c"
+  },
+  "patientId": "68947a459f1164491aa0585a",
+  "title": "Claim Approved",
+  "message": "Your insurance claim has been approved.",
+  "type": "CLAIM_APPROVED",
+  "read": false,
+  "createdAt": {
+    "$date": "2025-08-07T10:53:54.216Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68983482dc8619d3cf402173"
+  },
+  "notificationId": "68983384104b9795fad57993",
+  "patientId": "68983384104b9795fad57993",
+  "title": "Booking Approved",
+  "message": "Your booking request for ertyui has been approved.",
+  "type": "BOOKING_APPROVED",
+  "read": true,
+  "createdAt": {
+    "$date": "2025-08-10T05:56:18.869Z"
+  },
+  "readAt": {
+    "$date": "2025-08-10T05:57:47.709Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68983492dc8619d3cf402174"
+  },
+  "patientId": "68983384104b9795fad57993",
+  "title": "Room Transfer Approved",
+  "message": "Your room transfer request from room G1-2 to room G1-3 has been approved.",
+  "type": "TRANSFER_APPROVED",
+  "read": true,
+  "createdAt": {
+    "$date": "2025-08-10T05:56:34.861Z"
+  },
+  "readAt": {
+    "$date": "2025-08-11T08:29:17.493Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6899f7e05fbbdca1902c4180"
+  },
+  "patientId": "68983384104b9795fad57993",
+  "title": "Patient Discharged",
+  "message": "The patient has been discharged on Mon Aug 11 19:32:07 IST 2025",
+  "type": "DISCHARGED",
+  "read": false,
+  "createdAt": {
+    "$date": "2025-08-11T14:02:08.566Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6899f85f5fbbdca1902c4181"
+  },
+  "patientId": "68983384104b9795fad57993",
+  "title": "Claim Approved",
+  "message": "Your insurance claim has been approved.",
+  "type": "CLAIM_APPROVED",
+  "read": false,
+  "createdAt": {
+    "$date": "2025-08-11T14:04:15.388Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "689c28f8ad0c2f2781c46cd6"
+  },
+  "notificationId": "689c27fae1048fcbe0d2f824",
+  "patientId": "689c27fae1048fcbe0d2f824",
+  "title": "Booking Approved",
+  "message": "Your booking request for Sireesha Bobbili has been approved.",
+  "type": "BOOKING_APPROVED",
+  "read": true,
+  "createdAt": {
+    "$date": "2025-08-13T05:56:08.957Z"
+  },
+  "readAt": {
+    "$date": "2025-08-13T05:57:54.012Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "689c2951ad0c2f2781c46cd8"
+  },
+  "patientId": "689c27fae1048fcbe0d2f824",
+  "title": "Room Transfer Approved",
+  "message": "Your room transfer request from room G2-2 to room G3-2 has been approved.",
+  "type": "TRANSFER_APPROVED",
+  "read": true,
+  "createdAt": {
+    "$date": "2025-08-13T05:57:37.435Z"
+  },
+  "readAt": {
+    "$date": "2025-08-13T06:04:06.942Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "689c299ae1048fcbe0d2f825"
+  },
+  "patientId": "689c27fae1048fcbe0d2f824",
+  "title": "Patient Discharged",
+  "message": "The patient has been discharged on Wed Aug 13 11:28:49 IST 2025",
+  "type": "DISCHARGED",
+  "read": false,
+  "createdAt": {
+    "$date": "2025-08-13T05:58:50.588Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "689c2a65e1048fcbe0d2f826"
+  },
+  "patientId": "689c27fae1048fcbe0d2f824",
+  "title": "Claim Approved",
+  "message": "Your insurance claim has been approved.",
+  "type": "CLAIM_APPROVED",
+  "read": false,
+  "createdAt": {
+    "$date": "2025-08-13T06:02:13.275Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "689c2d87e1048fcbe0d2f827"
+  },
+  "patientId": "688f6db8401117897fa0ec45",
+  "title": "Patient Discharged",
+  "message": "The patient has been discharged on Wed Aug 13 11:45:35 IST 2025",
+  "type": "DISCHARGED",
+  "read": false,
+  "createdAt": {
+    "$date": "2025-08-13T06:15:35.741Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "689c2f11e1048fcbe0d2f828"
+  },
+  "patientId": "688f6db8401117897fa0ec45",
+  "title": "Claim Approved",
+  "message": "Your insurance claim has been approved.",
+  "type": "CLAIM_APPROVED",
+  "read": false,
+  "createdAt": {
+    "$date": "2025-08-13T06:22:09.515Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68a0765eab52869681f2b803"
+  },
+  "notificationId": "68a070787d2aaab52965d2d7",
+  "patientId": "68a070787d2aaab52965d2d7",
+  "title": "Booking Approved",
+  "message": "Your booking request for Krish has been approved.",
+  "type": "BOOKING_APPROVED",
+  "read": true,
+  "createdAt": {
+    "$date": "2025-08-16T12:15:26.982Z"
+  },
+  "readAt": {
+    "$date": "2025-08-16T12:17:00.706Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68a076ccab52869681f2b805"
+  },
+  "patientId": "68a070787d2aaab52965d2d7",
+  "title": "Room Transfer Approved",
+  "message": "Your room transfer request from room G1-5 to room G3-3 has been approved.",
+  "type": "TRANSFER_APPROVED",
+  "read": true,
+  "createdAt": {
+    "$date": "2025-08-16T12:17:16.886Z"
+  },
+  "readAt": {
+    "$date": "2025-08-16T12:42:39.730Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68a07969ab52869681f2b807"
+  },
+  "patientId": "68a070787d2aaab52965d2d7",
+  "title": "Room Transfer Approved",
+  "message": "Your room transfer request from room G3-3 to room G1-5 has been approved.",
+  "type": "TRANSFER_APPROVED",
+  "read": false,
+  "createdAt": {
+    "$date": "2025-08-16T12:28:25.040Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68a079b87d2aaab52965d2d8"
+  },
+  "patientId": "68a070787d2aaab52965d2d7",
+  "title": "Patient Discharged",
+  "message": "The patient has been discharged on Sat Aug 16 17:59:43 IST 2025",
+  "type": "DISCHARGED",
+  "read": false,
+  "createdAt": {
+    "$date": "2025-08-16T12:29:44.013Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68a07b967d2aaab52965d2d9"
+  },
+  "patientId": "68a070787d2aaab52965d2d7",
+  "title": "Claim Approved",
+  "message": "Your insurance claim has been approved.",
+  "type": "CLAIM_APPROVED",
+  "read": false,
+  "createdAt": {
+    "$date": "2025-08-16T12:37:42.893Z"
+  }
+}]

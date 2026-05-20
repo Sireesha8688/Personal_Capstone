@@ -1,0 +1,373 @@
+[{
+  "_id": {
+    "$oid": "68787963a601597eda9fc0c0"
+  },
+  "name": "Arjun",
+  "email": "arjun@bobbili.user",
+  "password": "Arj&n12345",
+  "aadharCardNumber": "123456789012",
+  "date_of_birth": "1990-05-15",
+  "gender": "Male",
+  "blood_group": "A+",
+  "mobile_number": "9876543210",
+  "address": {
+    "street": "123 Green Avenue",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "pincode": "560001",
+    "country": "India"
+  },
+  "bank_account_details": {
+    "bankName": "State Bank of India",
+    "accountNumber": "123456789012345",
+    "ifscCode": "SBIN0000001"
+  },
+  "policies": [
+    {
+      "policyId": "68793fed3e994f1ed3ce17ab",
+      "bought_date": "2024-01-15",
+      "expiry_date": "2025-01-14"
+    },
+    {
+      "policyId": "68793fed3e994f1ed3ce17ac",
+      "bought_date": "2025-03-01",
+      "expiry_date": "2026-02-28"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "687b5b37296823e0e0b0be78"
+  },
+  "name": "Arun",
+  "email": "arun@bobbili.user",
+  "password": "Arun@1234",
+  "aadharCardNumber": "213141315199",
+  "date_of_birth": "2025-07-07",
+  "gender": "Male",
+  "blood_group": "B+",
+  "mobile_number": "2312345678",
+  "address": {
+    "street": "7th Cross",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "pincode": "560038",
+    "country": "India"
+  },
+  "bank_account_details": {
+    "bankName": "SBI",
+    "accountNumber": "1234567865",
+    "ifscCode": "SBIN00012345"
+  },
+  "policies": [
+    {
+      "policyId": "68793fed3e994f1ed3ce17af",
+      "bought_date": "2025-07-19T08:45:30.710Z",
+      "expiry_date": "2025-08-07"
+    },
+    {
+      "policyId": "68793fed3e994f1ed3ce17b1",
+      "bought_date": "2025-07-19T08:45:36.580Z",
+      "expiry_date": "2025-08-04"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "68870557b3d48ebb31c2815c"
+  },
+  "name": "Sireesha Bobbili",
+  "email": "siri@bobbili.user",
+  "password": "Siri@12345",
+  "aadharCardNumber": "123456789000",
+  "date_of_birth": "2002-09-14",
+  "gender": "Female",
+  "blood_group": "B+",
+  "mobile_number": "9876543123",
+  "address": {
+    "street": "Indiranagar",
+    "city": "Bangalore",
+    "state": "Andhra Pradesh",
+    "pincode": "123456",
+    "country": "India"
+  },
+  "bank_account_details": {
+    "bankName": "SBI",
+    "accountNumber": "34567xcvbnrtyui456789",
+    "ifscCode": "SBI4567fgh"
+  },
+  "policies": [
+    {
+      "policyId": "68793fed3e994f1ed3ce17af",
+      "bought_date": "2025-07-28T05:04:46.822Z",
+      "expiry_date": "2025-08-28"
+    },
+    {
+      "policyId": "68793fed3e994f1ed3ce17b2",
+      "bought_date": "2025-07-28T05:05:25.256Z",
+      "expiry_date": "2025-08-25"
+    }
+  ],
+  "_class": "training.iqgateway.entities.CustomerEO"
+},
+{
+  "_id": {
+    "$oid": "688b02e7bd373e9fe81821c3"
+  },
+  "name": "Prasanthi Bobbili",
+  "email": "prasanthi@triinsurance.user",
+  "password": "Pr@su9456",
+  "aadharCardNumber": "823456098763",
+  "date_of_birth": "2025-07-31",
+  "gender": "Female",
+  "blood_group": "O+",
+  "mobile_number": "9345670987",
+  "address": {
+    "street": "Benz Circle",
+    "city": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "pincode": "456789",
+    "country": "India"
+  },
+  "bank_account_details": {
+    "bankName": "SBI",
+    "accountNumber": "SBI45678fdghj0987",
+    "ifscCode": "SBIN09846f"
+  },
+  "policies": [
+    {
+      "policyId": "68793fed3e994f1ed3ce17b1",
+      "bought_date": "2025-07-31T05:44:51.836Z",
+      "expiry_date": "2025-07-31"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "688b4e23bd373e9fe81821cc"
+  },
+  "name": "Sai",
+  "email": "sai@bobbili.user",
+  "password": "S@i56789",
+  "aadharCardNumber": "567892345678",
+  "date_of_birth": "2025-07-31",
+  "gender": "Female",
+  "blood_group": "O+",
+  "mobile_number": "8657777777",
+  "address": {
+    "street": "fghjvhbnjk",
+    "city": "fghjk",
+    "state": "gdhd",
+    "pincode": "678989",
+    "country": "dxwssaz"
+  },
+  "bank_account_details": {
+    "bankName": "dsaxz",
+    "accountNumber": "3212fdsxaz43",
+    "ifscCode": "fds323"
+  },
+  "policies": [
+    {
+      "policyId": "68793fed3e994f1ed3ce17ae",
+      "bought_date": "2025-07-31T11:05:41.843Z",
+      "expiry_date": "2025-07-31"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "688f6d75e968d4ed319f26e6"
+  },
+  "name": "Hima",
+  "email": "hima@bobbili.user",
+  "password": "H!ma12345",
+  "aadharCardNumber": "675432681345",
+  "date_of_birth": "2005-05-31",
+  "gender": "Female",
+  "blood_group": "O+",
+  "mobile_number": "9345678909",
+  "address": {
+    "street": "dfghjk",
+    "city": "ertyuio",
+    "state": "sdfghjkl",
+    "pincode": "456789",
+    "country": "sdfghjk"
+  },
+  "bank_account_details": {
+    "bankName": "HDFC",
+    "accountNumber": "2345678903456",
+    "ifscCode": "fgdhj564738290"
+  },
+  "policies": [
+    {
+      "policyId": "68793fed3e994f1ed3ce17b2",
+      "bought_date": "2025-08-03T14:08:31.144Z",
+      "expiry_date": "2025-08-03"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6890b49f9d8030cb9b3b7343"
+  },
+  "name": "Divya",
+  "email": "divya@bobbili.user",
+  "password": "Divy@1234",
+  "aadharCardNumber": "234567898765",
+  "date_of_birth": "2004-09-14",
+  "gender": "Female",
+  "blood_group": "O+",
+  "mobile_number": "9234567890",
+  "address": {
+    "street": "Stadium Road",
+    "city": "Gudivada",
+    "state": "Andhra Pradesh",
+    "pincode": "634567",
+    "country": "India"
+  },
+  "bank_account_details": {
+    "bankName": "SBI",
+    "accountNumber": "SBI456789ghjk",
+    "ifscCode": "SBIsert4567"
+  },
+  "policies": [
+    {
+      "policyId": "68793fed3e994f1ed3ce17ad",
+      "bought_date": "2025-08-04T13:24:20.027Z",
+      "expiry_date": "2026-03-04"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "689213719a591196013960b7"
+  },
+  "name": "Naveen",
+  "email": "naveen@bobbili.user",
+  "password": "N@veen@1234",
+  "aadharCardNumber": "456789345678",
+  "date_of_birth": "2006-08-11",
+  "gender": "Male",
+  "blood_group": "A+",
+  "mobile_number": "9456789321",
+  "address": {
+    "street": "indiranagar",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "pincode": "456789",
+    "country": "India"
+  },
+  "bank_account_details": {
+    "bankName": "SBI",
+    "accountNumber": "34567834567899",
+    "ifscCode": "SBINfghj5678"
+  },
+  "policies": [
+    {
+      "policyId": "68793fed3e994f1ed3ce17b2",
+      "bought_date": "2025-08-05T14:19:52.010Z",
+      "expiry_date": "2026-08-05"
+    },
+    {
+      "policyId": "68793fed3e994f1ed3ce17b1",
+      "bought_date": "2025-08-05T14:22:12.859Z",
+      "expiry_date": "2026-12-05"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6892dd889eabe275b592fe5e"
+  },
+  "name": "Siri",
+  "email": "siri@bobbili.user",
+  "password": "Siri@123456",
+  "aadharCardNumber": "345678999954",
+  "date_of_birth": "2003-09-14",
+  "gender": "Female",
+  "blood_group": "O+",
+  "mobile_number": "8765432345",
+  "address": {
+    "street": "Indiranagar",
+    "city": "Bangalore",
+    "state": "Karnataka.",
+    "pincode": "678906",
+    "country": "India"
+  },
+  "bank_account_details": {
+    "bankName": "SBI",
+    "accountNumber": "123456786753684757",
+    "ifscCode": "SBIL00001"
+  },
+  "policies": [
+    {
+      "policyId": "68793fed3e994f1ed3ce17b1",
+      "bought_date": "2025-08-06T04:40:51.782Z",
+      "expiry_date": "2026-07-06"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "689376939eabe275b592fe67"
+  },
+  "name": "Ram",
+  "email": "ram@bobbili.user",
+  "password": "R@m12345",
+  "aadharCardNumber": "234567890456",
+  "date_of_birth": "2003-09-14",
+  "gender": "Female",
+  "blood_group": "B+",
+  "mobile_number": "9876543212",
+  "address": {
+    "street": "Indiranagar",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "pincode": "567890",
+    "country": "India"
+  },
+  "bank_account_details": {
+    "bankName": "HDFC",
+    "accountNumber": "234567893434569056",
+    "ifscCode": "HDFCON4567"
+  },
+  "policies": [
+    {
+      "policyId": "68793fed3e994f1ed3ce17b1",
+      "bought_date": "2025-08-06T15:36:32.849Z",
+      "expiry_date": "2026-08-06"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "68a0702c4552cb08bf051bdf"
+  },
+  "name": "Krish",
+  "email": "krish@bobbili.user",
+  "password": "Kr!sh123456",
+  "aadharCardNumber": "234567890643",
+  "date_of_birth": "2002-10-19",
+  "gender": "Male",
+  "blood_group": "B-",
+  "mobile_number": "9876543216",
+  "address": {
+    "street": "Indiranagar",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "pincode": "234567",
+    "country": "India"
+  },
+  "bank_account_details": {
+    "bankName": "HDFC",
+    "accountNumber": "345678923456789789",
+    "ifscCode": "HDFC567"
+  },
+  "policies": [
+    {
+      "policyId": "68793fed3e994f1ed3ce17b2",
+      "bought_date": "2025-08-16T11:48:44.200Z",
+      "expiry_date": "2026-08-16"
+    }
+  ]
+}]
